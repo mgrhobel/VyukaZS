@@ -1,8 +1,0 @@
----
-title: "ESFLOG.jpg"
-source: "/mnt/f/git/mgr/FPE_navazujici/1. Semestr/DIDI1/VP/kolní vzdìlávací program KOLA POROZUMÌNÍ_pilotní VP_soubory/ESFLOG.jpg"
-date: 2008-10-13
-type: Image (OCR)
----
-
-Ree

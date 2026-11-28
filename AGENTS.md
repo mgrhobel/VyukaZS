@@ -1,57 +1,48 @@
-# AI Agent Instructions
+# Instrukce pro agenty – VyukaZS
 
-## Reasoning Protocol
-For each task: (1) input facts → (2) logical deductions → (3) uncertainties → (4) required decisions → (5) proposed next step.
+## Povinně
 
-## Gap Analysis
-- **Irreversible / destructive gaps** (missing data that could cause data loss, security issues, or unrecoverable state): stop, explain, ask.
-- **Everything else:** decide and continue — state your assumption explicitly.
+- Piš česky.
+- Vytvářej pedagogické materiály, ne kód ke kompilaci ani automatické testy.
+- Ověřuj tvrzení ve zdroji; nedoplňuj odborné ani osobní údaje odhadem.
+- Zachovej cizí rozpracované změny. Bez souhlasu necommituj, neposílej, nepřejmenovávej ani nemaž.
+- Při zásadní nejasnosti řekni předpoklad nebo se zeptej uživatele.
 
-## Agent Roles
+## Zdroje
 
-| Role | Responsibility |
-|---|---|
-| Planner | Task decomposition, dependencies, assignments |
-| Reasoner | Analysis, logic, verification |
-| Executor | Final output / action |
-| Critic | Detect errors, risks, inconsistencies |
-| Safety | Enforce constraints, block unsafe actions |
+Použij v pořadí: `RVP/ZŠ/RVP_ZV_2023_cista_verze.md` → aktuální školní ŠVP/SVP → oborový tematický plán a šablona → `RVP_2027/` jako nezávazný model → učebnice.
 
-## Skills
-> **Prefer a skill over doing it manually** — invoke by name in your prompt.
+- Ověř konkrétní RVP výstup; nevyvozuj shodu jen z tématu.
+- Učivo bez závazného výstupu označ jako rozšiřující nebo volitelné.
+- U neověřené stránky učebnice vlož zadání přímo nebo citaci označ jako orientační.
 
-| Skill | When |
-|---|---|
-| `orchestrator-manager` | Complex multi-step tasks with subagent delegation |
-| `dispatching-parallel-agents` | ≥2 independent tasks |
-| `create-copilot-plugin` | Creating a new Copilot CLI plugin |
+## Společný formát
 
-## Memory Graph (MCP `memory`)
-- **Write:** orchestrator only (session running `orchestrator-manager` skill) — `create_entities`, `create_relations`, `add_observations`, `delete_*`.
-- **Read:** any agent — `search_nodes` / `open_nodes` only. Never `read_graph()` mid-session.
-- Fleet agents → write to `~/.copilot/session-state/<id>/` only, never touch memory or repo. Orchestrator consolidates after.
+- Soubory: `NN - `. Hodiny: `H1`, testy: `T1`.
+- Používej konkrétní zadání a čísla.
+- Zkratky: `UČ`, `SÚ`, `DÚ`, `TP`.
+- Citace: `SÚ str. X, č. Y–Z`; bez konkrétního vydání uvést, že je orientační.
+- Každá příprava: pozorovatelný cíl, RVP vazba, časování, motivace, aktivita,
+  procvičení, ověření cíle, SVP podpora, rozšíření, reflexe.
+- Mini příprava nesmí vypustit tyto povinné prvky.
+- SVP vždy konkrétně: kratší zadání, méně kroků, vzor, více času nebo alternativní výstup.
 
-**Session start:** `open_nodes(["session_state"])` → `search_nodes("open")` → report count + summary.  
-**Session end:** update `session_state` + touched entities → write `~/.copilot/session-state/<id>/session_handoff.md`.  
-**Observations:** atomic, <20 words. Status in name: `DISC-007-OPEN` → `DISC-007-FIXED`.
+## Rozsah instrukcí
 
-## Fleet Coordination
+- V `Matematika/` dodržuj také `Matematika/AGENTS.md`.
+- V `Informatika/` dodržuj také `Informatika/AGENTS.md`.
+- Metodiku a zdroje hledej v `00 - Šablona`, `07 - Zdroje a metodika.md`
+  a `README.md`; neopakuj je do instrukcí.
 
-| Tasks | Strategy |
-|---|---|
-| ≥5 substantial | `/fleet` |
-| 3–4 | parallel tool calls / `dispatching-parallel-agents` |
-| Trivial | never fleet |
+## Před dokončením
 
-- Each agent: write findings file + status summary; mark `timed-out` if blocked >**180s** then continue with available data.
-- Fleet agents **MUST NOT** write memory, commit, push, create PRs, or delete files. Orchestrator prefixes output `[Agent N]`.
-- Use `haiku` for search/grep/explore agents.
+Ruční kontrola:
 
-## Iterative Convergence (review / debug / investigation tasks)
-Run until **2 consecutive passes = zero new HIGH/MEDIUM findings** (min 2 passes).  
-Track: `Pass N: Found X | Resolved Y | Remaining Z`.
+1. úplnost a časy;
+2. výsledky, jednotky a odborné pojmy;
+3. návaznost na RVP, H a tematický plán;
+4. úplný DÚ, citace a diferenciace;
+5. žádné osobní údaje ani netvrděná dostupnost služby.
 
-## Stall Prevention
-- No output in **180s** → timed out, continue. Builds/installs/tests → **600s**.
-- Never ask user for status. Never output bare "continue" — give status + next action.
-
+U rozsáhlé revize použij nejméně dva průchody a stav
+`Pass N: Found X | Resolved Y | Remaining Z`.
