@@ -6,45 +6,33 @@
 Přípravy na hodinu/
 ├── 00 - Šablona přípravy.md
 ├── 6. ročník/
+│   ├── 01 - Scratch – podmínky a logické operátory.md
+│   └── ...
 ├── 7. ročník/
+│   ├── 01 - Python – funkce, parametry a návratová hodnota.md
+│   └── ...
 ├── 8. ročník/
+│   ├── 01 - Python – soubory a ošetření chyb.md
+│   └── ...
 ├── 9. ročník/
+│   ├── 01 - Počítačové sítě – principy a web.md
+│   └── ...
 └── ⚠️ Přesah – SŠ téma (volitelné)/
-    ├── 04 - SQL SELECT          ← jasně SŠ obsah
-    └── 13 - Návrh databáze      ← jasně SŠ obsah
+    ├── 01 - SQL – výběr a filtrování dat.md
+    └── 02 - Databáze – návrh a ER diagram.md
 ```
 
-Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
+Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy. Číslo souboru je pořadové číslo v rámci daného ročníku a začíná od `01`. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
 
 ## Klasifikace všech příprav
 
-| # | Soubor | Ročník | Klasifikace | Poznámka |
-|---|--------|--------|-------------|---------|
-| 01 | Scratch podmínky | 6. r. | ✅ **ZŠ** | Blokové programování – jádro ZŠ |
-| 02 | Python funkce | 7. r. | ⚠️ **Hranice** | `def`/`return` přijatelné, ale Python je pokročilý |
-| 03 | Python soubory a chyby | 8. r. | ⚠️ **Blíže SŠ** | `open`, `with`, `try/except` – volitelné/nadaní žáci |
-| 04 | SQL SELECT | 9. r. | 🔴 **SŠ** | → přesunuto do `⚠️ Přesah – SŠ téma` |
-| 05 | Kódování dat, binární soustava | 6. r. | ✅ **ZŠ** | Konceptuální – RVP ZV 2023 |
-| 06 | Hardware a software | 7. r. | ✅ **ZŠ** | Digitální gramotnost |
-| 07 | Excel vzorce a grafy | 8. r. | ✅ **ZŠ** | Tabulkový procesor |
-| 08 | Digitální bezpečnost | 6. r. | ✅ **ZŠ** | Povinná ZŠ témata – kyberšikana, bezpečnost |
-| 09 | Sítě a web | 9. r. | ⚠️ **Částečně** | Konceptuální ZŠ, Wireshark/tracert volitelně |
-| 10 | Vývojové diagramy | 6. r. | ✅ **ZŠ** | Algoritmizace – jádro ZŠ |
-| 11 | Debugging (Scratch) | 6. r. | ✅ **ZŠ** | Ladění v Scratchi – ZŠ |
-| 12 | Interpretace dat | 7. r. | ✅ **ZŠ** | Datová gramotnost |
-| 13 | Návrh databáze, ER diagram | 8. r. | 🔴 **SŠ** | → přesunuto do `⚠️ Přesah – SŠ téma` |
-| 14 | Informační systémy | 9. r. | ⚠️ **Hranice** | Konceptuální přehled OK, implementace = SŠ |
-| 15 | Správa souborů, cloud | 7. r. | ✅ **ZŠ** | |
-| 16 | Modelování grafů a schémat | 7. r. | ✅ **ZŠ** | |
-| 17 | Tvorba prezentace | 6. r. | ✅ **ZŠ** | |
-| 18 | Fotografování a postprodukce | 8. r. | ✅ **ZŠ** | Mediální gramotnost |
-| 19 | 3D modelování a 3D tisk | 9. r. | ✅ **ZŠ** | Volitelné / technický zájem |
-| 20 | Micro:bit LED a tlačítka | 8. r. | ⚠️ **Rozšíření** | Protokoly a simulátor nebo fyzická deska |
-| 21 | Micro:bit senzory a robotika | 8. r. | ⚠️ **Rozšíření** | Volitelný projekt, alternativa bez rádia |
-| 22 | Základy Pythonu — proměnné a vstup | 8. r. | ⚠️ **Rozšíření** | Doplnkový diagnostický materiál; soubor `22 - Základy Pythonu — proměnné a vstup.md`. Téma není totožné s H5 tematického plánu (comprehensions). |
-| 23 | Návrh a ověřování evidence dat | 8. r. | ✅ **ZŠ** | Tabulka bez SQL; vazba I-9-3-03 a I-9-3-04 |
-| 24 | Porovnání a ladění algoritmu | 7. r. | ✅ **ZŠ** | Vhodný postup, úprava vstupu a zdůvodnění volby; vazba I-9-2-03 |
-| 25 | Typické závady digitálních zařízení | 9. r. | ✅ **ZŠ** | Diagnostická kontrola, offline varianta; vazba I-9-4-04 |
+| Ročník | Čísla | Témata |
+|--------|--------|--------|
+| 6. r. | 01–06 | Scratch a podmínky; kódování a binární soustava; digitální bezpečnost; vývojové diagramy; debugging; prezentace |
+| 7. r. | 01–06 | Python funkce; hardware a software; datová gramotnost; soubory a cloud; grafy a schémata; porovnání a ladění algoritmu |
+| 8. r. | 01–07 | Python soubory a chyby; Excel; fotografie; Micro:bit LED a tlačítka; Micro:bit senzory; Python proměnné a vstup; evidence dat |
+| 9. r. | 01–04 | Sítě a web; informační systémy; 3D modelování; typické závady digitálních zařízení |
+| SŠ přesah | 01–02 | SQL; návrh databáze |
 
 ## Co patří kde
 
