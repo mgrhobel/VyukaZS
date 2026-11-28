@@ -6,23 +6,32 @@
 Přípravy na hodinu/
 ├── 00 - Šablona přípravy.md
 ├── 6. ročník/
-│   ├── 01 - Scratch – podmínky a logické operátory.md
-│   └── ...
+│   ├── 00 - Tematický plán.md
+│   ├── 00 - Sekvence hodin.md
+│   ├── 00 - Testy a projekty/
+│   ├── 01 - Kódování dat/
+│   ├── 02 - Digitální bezpečnost/
+│   ├── 03 - Vývojové diagramy/
+│   ├── 04 - Scratch a algoritmizace/
+│   └── 05 - Tvorba prezentace/
 ├── 7. ročník/
-│   ├── 01 - Python – funkce, parametry a návratová hodnota.md
+│   ├── 00 - Testy a projekty/
+│   ├── 01 - Python/
 │   └── ...
 ├── 8. ročník/
-│   ├── 01 - Python – soubory a ošetření chyb.md
+│   ├── 00 - Testy a projekty/
+│   ├── 01 - Python pokročile/
 │   └── ...
 ├── 9. ročník/
-│   ├── 01 - Počítačové sítě – principy a web.md
+│   ├── 00 - Testy a projekty/
+│   ├── 01 - Sítě a web/
 │   └── ...
 └── ⚠️ Přesah – SŠ téma (volitelné)/
     ├── 01 - SQL – výběr a filtrování dat.md
     └── 02 - Databáze – návrh a ER diagram.md
 ```
 
-Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy. Číslo souboru je pořadové číslo v rámci daného ročníku a začíná od `01`. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
+Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy a dále podle tematického celku z tematického plánu. Číslo přípravy je pořadové číslo uvnitř tematického celku a začíná od `01`. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
 
 ## Klasifikace všech příprav
 
