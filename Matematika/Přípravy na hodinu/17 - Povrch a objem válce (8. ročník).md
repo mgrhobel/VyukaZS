@@ -179,7 +179,10 @@ Paměťová pomůcka:
   Povrch = 2 podstavy + plášť
 ```
 
-**Domácí úkol:** SÚ str. (dle učebnice) – povrch a objem válce, 5–8 příkladů
+**Domácí úkol:**
+1. Válec má `r = 3 cm`, `v = 10 cm`. Vypočítej povrch a objem. (`S = 78π ≈ 245,04 cm²`; `V = 90π ≈ 282,60 cm³`)
+2. Odvoď, kolikrát se zvětší objem válce, zdvojnásobí-li se jeho poloměr při stejné výšce. (4krát)
+3. (Rozšíření) Plechovka má objem `1 l` a výšku `20 cm`. Odhadni její poloměr. (`r ≈ 3,99 cm`)
 
 **Exit ticket:**
 ```

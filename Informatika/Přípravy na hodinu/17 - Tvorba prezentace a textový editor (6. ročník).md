@@ -31,7 +31,7 @@ TÉMA HODINY:     Tvorba prezentace a základy textového editoru
 - Žák samostatně vytvoří prezentaci o min. 4 snímcích na zadané téma
 - Žák naformátuje text v textovém editoru (nadpis, odstavec, tučně, kurzíva, seznam)
 
-**Vazba na RVP ZV 2023 / ŠVP 4. ZŠ Plzeň:** I-9-4-02 (tvorba prezentace, práce s textovým editorem)
+**RVP vazba:** Hodina podpůrně rozvíjí tvorbu digitálního obsahu a práci s daty. Přímý závazný výstup ZŠ ověřit podle ŠVP a přiřadit konkrétně; kód I-9-4-02 zajišťuje ukládání a správu dat, nikoli sám tvorbu prezentace či textového editoru.
 
 ---
 

@@ -175,7 +175,10 @@ b) Objem úložného prostoru: 100 × 50 × 40 = 200 000 cm³
 - Krychle: S = 6a², V = a³
 - 1 dm³ = 1 litr
 
-**Domácí úkol:** SÚ str. (dle učebnice), úlohy na povrch a objem kvádru
+**Domácí úkol:**
+1. Kvádr má rozměry `3 cm × 5 cm × 8 cm`. Vypočítej povrch a objem. (`S = 158 cm²`; `V = 120 cm³`)
+2. Akvárium má rozměry `40 cm × 25 cm × 30 cm`. Kolik litrů vody pojme při naplnění po okraj? (`30 litrů`)
+3. (Rozšíření) Nádoba má objem `24 cm³`. Najdi dva možné různé celocíselné trojice rozměrů. (`např. 2×3×4 cm`, `1×3×8 cm`)
 
 **Exit ticket:**
 ```

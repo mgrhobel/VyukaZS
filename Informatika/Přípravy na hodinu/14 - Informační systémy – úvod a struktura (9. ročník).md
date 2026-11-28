@@ -41,7 +41,7 @@ TÉMA HODINY:     Co je informační systém? Prvky, vztahy, rizika – analýza
 
 ## VÝCHOZÍ ZNALOSTI
 
-- Databáze: tabulka, SQL, relace (8. ročník)
+- Evidence dat: tabulka, záznamy a pravidla (SQL a relační modelování jsou volitelné rozšíření)
 - Uživatelský účet, přihlašování, práva (6./7. ročník)
 - Bezpečnost dat (8. ročník)
 

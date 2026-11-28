@@ -2,13 +2,13 @@
 
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
-| Informatika | 8. ročník | Základy Pythonu — proměnné a vstup | H5 |
+| Informatika | 8. ročník | Základy Pythonu — proměnné a vstup | Doplnková diagnostická hodina H1 |
 
 | Dotace | Cíle | RVP kód | Metody | Pomůcky |
 |---:|---|---|---|---|
 | 45 minut | - Žák rozumí pojmu proměnná v Pythonu a typu základních hodnot (int, float, str).
 - Žák umí načíst vstup pomocí input() a převést na číslo.
-- Žák umí napsat jednoduchý program, který sčítá dvě čísla z uživatelského vstupu. | Inf-8-1-01 | motivace, demonstrační demo, samostatná práce na PC v párech, prezentace | počítače s Thonny/VSC, projektor, zadání v textovém souboru |
+- Žák umí napsat jednoduchý program, který sčítá dvě čísla z uživatelského vstupu. | I-9-2-06 – ověří správnost postupu, najde a opraví chybu | motivace, demonstrační demo, samostatná práce na PC v párech, prezentace | počítače s Thonny/VSC, projektor, zadání v textovém souboru |
 
 ---
 
@@ -56,14 +56,24 @@ Vysvětlení: rozdíl mezi int(), float(), str() a chybami při špatném převo
 
 Dále žáci vytvoří jednoduchý skript, který: načte dvě čísla (např. 12 a 5), vypíše jejich součet a průměr (průměr = (12+5)/2 = 8.5).
 
-## SHRNUTÍ (40–43 min)
-Krátké zopakování: co je proměnná, jak načteme vstup, proč převádíme typy. 1–2 žáci ukážou své programy stručně projekcí.
+## PREZENTACE A SHRNUTÍ (40–43 min)
+Krátké zopakování: co je proměnná, jak načteme vstup, proč převádíme typy.
+Prezentují 2 dvojice; každá ukáže konkrétní vstup, očekávaný výstup a jeden opravený případ špatného vstupu.
+Reflexní otázky:
+- Proč `input()` vrací řetězec?
+- Kdy použít `int()`, kdy `float()`?
+- Co má program udělat, když uživatel zadá text místo čísla?
+Uložení: soubor pojmenují `D1_soucet_JMENO.py`, uloží do školní složky `Informatika/D1` a vytvoří zálohu podle školního postupu.
 
-## DOMÁCÍ ÚKOL (43–45 min)
+## DOMÁCÍ ÚKOL
 Počet úkolů: 3
-- Úkol 1 (praktický): Napiš program, který načte dvě čísla (např. 9 a 6) a vypíše jejich součet a rozdíl. (2 výpočty)
-- Úkol 2 (popsaný příklad): Vysvětli v 3 větách, proč musíme převádět výstup input() na int() při sčítání čísel. (krátká písemná odpověď)
-- Úkol 3 (rozšíření pro zájemce): Uprav program tak, aby počítal průměr tří čísel (zadej konkrétní čísla 4, 5, 7 → průměr = 5.333...). (1 program)
+- Úkol 1 (praktický): Napiš program, který načte čísla `9` a `6` a vypíše součet `15` i rozdíl `3`.
+- Úkol 2 (popsaný příklad): Vysvětli v 3 větách, proč výstup `input()` převádíme na `int()` při sčítání čísel.
+- Úkol 3 (rozšíření pro zájemce): Vypočítej průměr čísel `4`, `5` a `7`. Výsledek musí být `5.333333333333333` nebo zaokrouhleně `5.33`.
+
+## Uložení a reflexe (43–45 min)
+- Ulož každou dvojici soubor jako `D1_soucet_JMENO1_JMENO2.py` do `Informatika/D1` a vytvoř zálohu podle školního postupu.
+- Krátká reflexe: jedna věta k tomu, který krok byl nejtěžší, a jedna věta k opravené chybě.
 
 ---
 

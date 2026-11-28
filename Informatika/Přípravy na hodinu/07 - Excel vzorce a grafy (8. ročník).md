@@ -76,9 +76,11 @@ Sloupce: Jméno | Matematika | Čeština | Angličtina | Informatika | Průměr
 ```
 =SUM(B2:E2)       → součet všech předmětů jednoho žáka
 =AVERAGE(B2:E2)   → průměr předmětů
-=MAX(B2:B31)      → nejlepší zn. z matiky
-=MIN(B2:B31)      → nejhorší zn. z matiky
+=MIN(B2:B31)      → nejvyšší známka, pokud 1 značí nejlepší
+=MAX(B2:B31)      → nejnižší známka, pokud 5 značí nejhorší
 ```
+
+Poznámka: význam `MIN` a `MAX` závisí na tom, zda vyšší číslo znamená lepší nebo horší výsledek. Ve známkování 1–5 se čísla interpretují opačně než u bodového hodnocení.
 
 **Krok 2 – Podmíněná funkce IF:**
 

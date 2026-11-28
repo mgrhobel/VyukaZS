@@ -29,7 +29,7 @@ TÉMA HODINY:     Počítačové sítě a web – IP, DNS, HTTP, klient-server, 
 **Kognitivní:**
 - Žák **vysvětlí**, co je IP adresa a jak ji přiděluje DHCP
 - Žák **popíše** princip DNS (překlad domény na IP adresu)
-- Žák **rozliší** HTTP a HTTPS a zdůvodní, proč záleží na zeleném zámku
+- Žák **rozliší** HTTP a HTTPS a přečte stav bezpečného připojení v indikátoru prohlížeče
 - Žák **vysvětlí** model klient–server na konkrétním příkladu
 - Žák **uvede** příklady cloudových aplikací a jejich výhody/nevýhody
 
@@ -79,13 +79,13 @@ TÉMA HODINY:     Počítačové sítě a web – IP, DNS, HTTP, klient-server, 
 ```
 IP adresa (IPv4):  192.168.1.105   ← přidělena dynamicky (DHCP), může se měnit
 IP adresa (IPv6):  2001:0db8:85a3::8a2e:0370:7334  ← budoucnost
-MAC adresa:        00:1A:2B:3C:4D:5E  ← pevná (výrobce → karta)
+MAC adresa:        00:1A:2B:3C:4D:5E  ← lokátor síťového rozhraní; fyzická i softwarová konfigurace i randomizace adresy jsou možné
 
 Veřejná IP = adresa routeru (vidí ji internet)
 Privátní IP = adresa v domácí síti (192.168.x.x)
 ```
 
-**Analogie:** IP adresa = poštovní adresa, MAC adresa = rodné číslo zařízení
+**Analogie:** IP adresa = poštovní adresa sítě; MAC adresa = identifikátor síťového rozhraní, nikoli osobní údaj
 
 #### Model klient–server
 
@@ -119,20 +119,19 @@ Hierarchie DNS:
 
 ```
 HTTP  = data cestují jako čitelný text (nebezpečné!)
-HTTPS = data jsou šifrovaná (TLS/SSL) – zelený zámek v prohlížeči
+HTTPS = data spojení jsou šifrována (TLS); indikátor zámku nebo „zabezpečené" ukazuje stav aktuálního připojení a odkaz umožňuje zobrazit podrobnosti certifikátu.
 
-Certifikát = potvrzení, že server je opravdu ten, za koho se vydává
-           vydávají ho certifikační autority (Let's Encrypt, Comodo...)
+Certifikát potvrzuje vazbu domény na kryptografický klíč ověřenou certifikační autoritou. HTTPS samo o sobě nepotvrzuje důvěryhodnost obsahu ani autora webu.
 ```
 
 ---
 
 ### 20–33 min: PRAKTICKÁ AKTIVITA – Příkazový řádek
 
-**Žáci otevřou cmd.exe nebo PowerShell**
+**Demo učitele nebo žáci pouze při povoleném provozu školní sítě:**
 
 ```bash
-# Zjistit vlastní IP adresu
+# Zjistit konfiguraci lokálního připojení
 ipconfig                    # Windows
 # nebo
 ip a                        # Linux / macOS
@@ -150,16 +149,18 @@ nslookup zsbolevec.cz
 nslookup google.com
 ```
 
-**Žáci zaznamenají výsledky:**
+**V pracovním listu žáci zaznamenají výsledky jen z fiktivního nebo anonymizovaného příkladu; vlastní IP adresu nesdílejí:**
 
 ```
 Pracovní list:
-1. Moje IP adresa v lokální síti: _____________
+1. Příklad privátní IP adresy: 192.168.1.__
 2. Odezva na google.com: _____ ms
 3. Kolik hopů projde tracert k google.com? _____
 4. Jaká je IP adresa google.com? _____________
 5. Co se stalo, když jsi pingoval neexistující doménu? (ping xyznexistuje123.cz)
 ```
+
+Pokud je příkazový řádek nebo internet blokován, použij offline kartu s ukázkami výsledků `ping`, `tracert` a `nslookup`. Žáci doplní interpretaci a nezapisují žádnou skutečnou osobní ani síťovou adresu.
 
 ---
 
@@ -208,8 +209,8 @@ Nevýhody: závislost na internetu, soukromí, cena
 
 - *„Jak se liší veřejná a privátní IP adresa?"*
 - *„Co dělá DNS a proč ho potřebujeme?"*
-- *„Proč je HTTPS bezpečnější než HTTP?"*
-- Domácí úkol: Nainstaluj rozšíření prohlížeče „HTTPS Everywhere" nebo zkontroluj, zda tvoje oblíbené stránky mají HTTPS.
+- *„Co HTTPS šifruje a co nepotvrzuje o obsahu stránky?"*
+- Domácí úkol: Na libovolné známé stránce otevři indikátor připojení, zkontroluj HTTPS a zapiš název domény bez dalších osobních údajů. Na podezřelém odkazu vyhodnoť pravopis domény, přítomnost HTTPS a žádost o heslo; neotevírej ho a nevyplňuj údaje.
 
 ---
 
@@ -217,8 +218,8 @@ Nevýhody: závislost na internetu, soukromí, cena
 
 | Úroveň | Aktivita |
 |---|---|
-| **Základní** | ping, nslookup, pracovní list s vyplněnými otázkami |
-| **Střední** | tracert + DevTools analýza |
+| **Základní** | Offline pracovní list s ukázkami `ping`/`nslookup` |
+| **Střední** | Demonstrovat `tracert` jen při dostupnosti; jinak DevTools analýza |
 | **Rozšíření** | Nastavení vlastního DNS (1.1.1.1 Cloudflare), rozdíl TCP vs UDP |
 
 ---

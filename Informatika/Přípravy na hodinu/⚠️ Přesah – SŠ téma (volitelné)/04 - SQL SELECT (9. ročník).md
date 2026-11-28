@@ -54,6 +54,8 @@ Promítnout tabulku `zaci` (viz níže) a zeptat se: *„Jak bychom v Excelu vyb
 
 ## DATABÁZE PRO HODINU
 
+> Všechny názvy, třídy, místa a kontaktní údaje v ukázkové databázi jsou fiktivní. Sada slouží výhradně k procvičení SQL a nesmí být nahrazena daty skutečných žáků.
+
 Jednoduchá školní databáze (SQL skript – spustit v sqliteonline.com):
 
 ```sql

@@ -118,7 +118,7 @@ když je stisknuto B:
 
 ### 4. Bezdrátová komunikace – Radio (8 min)
 
-> 💡 **Bez fyzických desek:** Otevři MakeCode ve 2 záložkách prohlížeče. Nebo simuluj jednosměrně: odesílač pošle → příjemce zobrazí.
+> 💡 **Bez fyzických desek:** Ověř dostupnost dvou simulovaných Micro:bitů ve zvolené verzi MakeCode. Pokud simulace dvou zařízení nebo rádiové komunikace není dostupná, použij náhradní model: odesílatel nastaví proměnnou a příjemce ji přečte po kliknutí na tlačítko; funkci lze vysvětlit i bez rádiového přenosu.
 
 **Odesílač (Micro:bit A):**
 ```

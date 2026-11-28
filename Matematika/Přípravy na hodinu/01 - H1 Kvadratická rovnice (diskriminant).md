@@ -8,7 +8,7 @@
 |---:|---|---|---|---|
 | 45 minut | - Žák umí spočítat diskriminant D a určit počet reálných kořenů.
 - Žák umí spočítat kořeny pomocí vzorce.
-- Žák rozpozná tvar kvadratické rovnice a aplikuje řešení na konkrétní příklady. | M-9-1-01 | výklad, demonstrační řešení příkladů, řízené procvičování, samostatná práce | tabule, projektor, pracovní list, kalkulačka, SÚ |
+- Žák rozpozná tvar kvadratické rovnice a aplikuje řešení na konkrétní příklady. | Rozšiřující nad RVP ZV; ověřit přiřazení podle aktuálního ŠVP/SVP | výklad, demonstrační řešení příkladů, řízené procvičování, samostatná práce | tabule, projektor, pracovní list, kalkulačka |
 
 ---
 
@@ -43,10 +43,10 @@ Krátké připomenutí tvaru kvadratické rovnice ax^2 + bx + c = 0 a proč disk
 
 ## DOMÁCÍ ÚKOL (43–45 min)
 Počet úkolů: 4
-- Úkol 1 (výpočtový): SÚ str. X, č. 1 a 2 — spočítat D a kořeny pro dvě rovnice. (2 příklady)
-- Úkol 2 (aplikace): Najdi u tabulky tři kvadratické rovnice s D>0, D=0, D<0 a uveď jejich kořeny nebo důvod neexistence. (1 příklad + vysvětlení)
-- Úkol 3 (grafické): Narýsuj přibližnou podobu paraboly pro x^2 - 5x + 6 a označ průsečíky s osou x. (1 graf)
-- Úkol 4 (kontrolní): Jeden příklad na exit-ticket zopakovat.
+- Úkol 1: Vypočítej diskriminant a kořeny rovnice `x² - 7x + 10 = 0`. (D = 9; kořeny 5 a 2)
+- Úkol 2: Urči počet reálných kořenů a kořeny rovnice `x² + 4x + 4 = 0`. (D = 0; jeden dvojnásobný kořen -2)
+- Úkol 3: U rovnice `x² + 1 = 0` urči D a počet reálných kořenů. (D = -4; žádný reálný kořen)
+- Úkol 4 (rozšiřující): Narýsuj přibližnou podobu paraboly `y = x² - 5x + 6` a označ průsečíky s osou x. (průsečíky 2 a 3)
 
 ---
 

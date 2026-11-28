@@ -169,7 +169,10 @@ S_trávník = π×5² − π×2² = 25π − 4π = 21π ≈ 65,94 m²
 - Obsah kruhu: S = πr²
 - π ≈ 3,14 (nebo necháme jako π v přesném výsledku)
 
-**Domácí úkol:** SÚ str. dle ročníku, úlohy na O kružnice a S kruhu (dle učebnice)
+**Domácí úkol:**
+1. Kruhový záhon má poloměr `r = 4 m`. Vypočítej obvod a obsah. (`O = 8π ≈ 25,12 m`; `S = 16π ≈ 50,24 m²`)
+2. Obsah kruhu je `78,5 cm²` při `π ≈ 3,14`. Urči poloměr. (`r = 5 cm`)
+3. (Rozšíření) Kruhový stůl má průměr `1,4 m`; vypočítej obvod desky. (`O = 1,4π ≈ 4,40 m`)
 
 **Exit ticket:**
 ```

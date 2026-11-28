@@ -31,7 +31,7 @@ TÉMA HODINY:     3D modelování v Tinkercad a principy 3D tisku
 - Žák vytvoří jednoduchý 3D model v prostředí Tinkercad (min. ze 3 tvarů)
 - Žák exportuje model jako `.stl` soubor a popíše postup přípravy pro tisk
 
-**Vazba na RVP ZV 2023 / ŠVP 4. ZŠ Plzeň:** I-9-4-02 (3D model a 3D tisk)
+**RVP vazba:** Volitelné rozšiřující učivo. Může podpůrně rozvíjet I-9-1-03 (modelování situace) a I-9-4-02 (správné ukládání a přenos 3D souborů); kód I-9-4-02 není samostatný výstup pro 3D modelování.
 
 ---
 
@@ -51,7 +51,7 @@ TÉMA HODINY:     3D modelování v Tinkercad a principy 3D tisku
 - ✓ Projektor – demo učitele v Tinkercad
 - ✓ Ukázky 3D vytištěných předmětů (přinést z kabinetu nebo ukázat foto)
 - ✓ (Volitelně) 3D tiskárna nebo video tisku
-- 🔗 Tinkercad: tinkercad.com (registrace zdarma školním e-mailem)
+- 🔗 Tinkercad: tinkercad.com (pouze po potvrzení dostupnosti, ochrany údajů a školní možnosti účtu)
 - 🔗 Slicer demo: prusaslicer.com (zdarma), nebo Ultimaker Cura
 - 🔗 Hotové modely: thingiverse.com (inspirace a stahování)
 - 🔗 Video: *„How Does a 3D Printer Work?"* (YouTube, 3 min)
@@ -92,7 +92,7 @@ TÉMA HODINY:     3D modelování v Tinkercad a principy 3D tisku
 | Pojem | Vysvětlení |
 |-------|-----------|
 | **Filament** | Materiál tisku – vlákno plastu (PLA, ABS, PETG) |
-| **Infill** | Výplň předmětu (20% = dutý, 100% = plný) |
+| **Infill** | Hustota výplně (například 20 %); předmět může mít duté části i při jiné hodnotě, výsledná struktura závisí na sliceru, stěnách a podpěrách |
 | **Layer height** | Výška vrstvy – 0,1 mm (detailní) až 0,3 mm (rychlý) |
 | **Support** | Podpora pro převisující části (pak se odstraní) |
 | **Slicer** | Software, který připraví model pro tiskárnu |
@@ -108,8 +108,8 @@ TÉMA HODINY:     3D modelování v Tinkercad a principy 3D tisku
 ### 15–35 min: DEMO + SAMOSTATNÁ PRÁCE – Tinkercad
 
 **Registrace / přihlášení:**
-- tinkercad.com → Přihlásit se (Google nebo e-mail)
-- Nebo: učitel vytvoří třídní projekt (třídní přihlášení bez e-mailu žáků)
+- Použij jen školou schválený postup přihlášení. Tinkercad nespouštěj bez ověření dostupnosti, věkových podmínek a ochrany osobních údajů.
+- Offline alternativa: připravený `.stl` model, papírový model a pracovní list o posloupnosti od návrhu k G-kódu.
 
 **Demo učitele (5 min):**
 
@@ -139,7 +139,7 @@ TÉMA HODINY:     3D modelování v Tinkercad a principy 3D tisku
 - Text 3D: levý panel → Text → přetáhnout → napsat iniciály → Seskupit se základem
 - Otvor: jakýkoliv tvar označit jako „Hole" → Seskupit s plným tvarem
 - Zrcadlit: vybrat → Zrcadlit (ikona v nástrojové liště)
-- Vrátit zpět: Ctrl+Z (neomezeně!)
+- Vrátit zpět: Ctrl+Z (do dostupných kroků historie dané verze Tinkercadu)
 
 ---
 
@@ -245,10 +245,10 @@ Exportoval/a jsem STL: ☐ Ano  ☐ Ne
 
 | Pojem | Definice |
 |-------|---------|
-| Filament | Instrukce pro pohyb tiskové hlavy |
-| Slicer | Výplň předmětu (v %) |
-| G-kód | Software, který připraví model pro tisk |
-| Infill | Plastové vlákno – materiál tisku |
+| Filament | Plastové vlákno – materiál tisku |
+| Slicer | Software, který připraví model pro tisk |
+| G-kód | Instrukce pro pohyb tiskové hlavy |
+| Infill | Hustota výplně modelu ve sliceru, například 20 % |
 | STL | Formát 3D modelu |
 
 ### Kde se 3D tisk využívá?
@@ -268,6 +268,6 @@ Napiš alespoň 3 příklady:
 │  Slicer   →  G-kód + nastavení tisku                   │
 │  Tisk     →  vrstva po vrstvě (FDM: filament)          │
 │  Filament →  PLA (nejběžnější), ABS, PETG, flexibilní  │
-│  Infill   →  15–20 % = funkční, 100 % = plný (těžký)  │
+│  Infill   →  15–20 % není totéž jako „dutý"; stěny, plochy a slicer  │
 └────────────────────────────────────────────────────────┘
 ```

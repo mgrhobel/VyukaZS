@@ -22,6 +22,8 @@ TÉMA HODINY:     Návrh databázové struktury – tabulky, atributy, primárn�
 
 ## CÍLE HODINY
 
+> Ukázkový scénář používá pouze fiktivní jména a data. V reálné třídě nepoužívejte seznamy skutečných žáků, osobní údaje ani přihlašovací informace.
+
 **Kognitivní:**
 - Žák **vymezí problém** a určí, jaká data bude třeba evidovat
 - Žák **navrhne strukturu tabulky** (sloupce, datové typy, primární klíč)
@@ -52,6 +54,7 @@ TÉMA HODINY:     Návrh databázové struktury – tabulky, atributy, primárn�
 - ✓ sqliteonline.com (databáze v prohlížeči – bez instalace)
 - ✓ Pracovní list – zadání tří scénářů (viz příloha)
 - ✓ Sdílená složka: `H14_pujcovna.sql` (hotová struktura k inspiraci)
+- ✓ Offline alternativa: připravený SQL skript na USB nebo papírový ER diagram bez připojení
 
 ---
 

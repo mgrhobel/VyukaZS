@@ -4,7 +4,7 @@
 
 ```
 Přípravy na hodinu/
-├── 01–19  ← ZŠ přípravy (1–17 plně ZŠ, 2–3 s poznámkou)
+├── 01–22  ← ZŠ přípravy a volitelné rozšíření
 └── ⚠️ Přesah – SŠ téma (volitelné)/
     ├── 04 - SQL SELECT          ← jasně SŠ obsah
     └── 13 - Návrh databáze      ← jasně SŠ obsah
@@ -33,6 +33,9 @@ Přípravy na hodinu/
 | 17 | Tvorba prezentace | 6. r. | ✅ **ZŠ** | |
 | 18 | Fotografování a postprodukce | 8. r. | ✅ **ZŠ** | Mediální gramotnost |
 | 19 | 3D modelování a 3D tisk | 9. r. | ✅ **ZŠ** | Volitelné / technický zájem |
+| 20 | Micro:bit LED a tlačítka | 8. r. | ⚠️ **Rozšíření** | Protokoly a simulátor nebo fyzická deska |
+| 21 | Micro:bit senzory a robotika | 8. r. | ⚠️ **Rozšíření** | Volitelný projekt, alternativa bez rádia |
+| 22 | Základy Pythonu — proměnné a vstup | 8. r. | ⚠️ **Rozšíření** | Soubor `22 - H5 Základy Pythonu — proměnné a vstup.md`; doplnkový materiál H1, protože H5 v tematickém plánu 8. ročníku patří comprehensions |
 
 ## Co patří kde
 
@@ -48,6 +51,7 @@ Obsah, který RVP ZV 2023 explicitně uvádí pro 2. stupeň ZŠ:
 - Networking – princip internetu (konceptuálně)
 - Mediální gramotnost (fotografování, postprodukce)
 - 3D modelování jako kreativní vyjádření
+ - RVP ZV 2023 zahrnuje evidenci dat, tabulky, filtrování a vizualizaci
 
 ### 🔴 SŠ (Střední škola) – RVP SOŠ Informatika / Gymnázia
 Obsah, který standardně začíná na SŠ:

@@ -11,9 +11,9 @@ PŘÍPRAVA NA VYUČOVACÍ HODINU – INFORMATIKA
 
 Datum:          _______________
 Třída:          8.
-Hodiny č.:      H4–H5  (dvouhodinový blok nebo dvě navazující hodiny)
+Hodiny č.:      doplňkový blok mimo H4–H5 hlavního tematického plánu
 Časová dotace:  2 × 45 minut (nebo 1 × 45 min – viz poznámka)
-                → Při jedné hodině: jen H4 (soubory), H5 příště
+                → Při jedné hodině: soubory; try/except je rozšiřující část pro další hodinu
 
 NÁSTROJ:   ✓ Python – Thonny IDE
 

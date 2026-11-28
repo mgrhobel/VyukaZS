@@ -96,7 +96,7 @@ při spuštění:
 ```
 *Proč se číslo scrolluje, ale krátký text skoro ne? (závisí na délce)*
 
-**Diskuse:** Jak je na 5×5 LED uložen obrázek? → každá LED = 1 bit (0 = zhasnuto, 1 = svítí) → 25 bitů = ~3 bajty. Odkaz na BLOK 0 (H0a–H0b z 6. ročníku)
+**Diskuse:** Displej má 25 LED. U obrázku lze každou LED chápat jako zapnutou nebo vypnutou, ale skutečná paměťová reprezentace závisí na formátu dat a verzi MakeCode. Zapisovat neopodstatněný údaj „25 LED = 25 bitů = 3 bajty"; důležité je vysvětlení, že jde o binární matici 5×5 a konkrétní reprezentaci mapuje software.
 
 ---
 
