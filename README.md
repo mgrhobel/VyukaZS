@@ -28,10 +28,10 @@ VyukaZS/
 │   │
 │   ├── Přípravy na hodinu/           ← plné přípravy na konkrétní hodiny
 │   │   ├── 00 - Šablona přípravy.md  ← master šablona (formální + mini + inf. varianta)
-│   │   ├── 01 - Znaky dělitelnosti (6. ročník).md
-│   │   ├── 02 - Procenta výpočet základu (7. ročník).md
-│   │   ├── 03 - Lineární funkce graf (8. ročník).md
-│   │   └── 04 - Kvadratická rovnice diskriminant (9. ročník).md
+│   │   ├── 6. ročník/
+│   │   ├── 7. ročník/
+│   │   ├── 8. ročník/
+│   │   └── 9. ročník/
 │   │
 │   └── Testy/                        ← písemky s klíči, jedna sada na ročník
 │       ├── 6. ročník - Testy.md      ← 6 testů + závěrečný
@@ -43,9 +43,17 @@ VyukaZS/
     ├── 05 - 6.-7. ročník.md          ← tematický plán (RVP 2023, Scratch → HTML/CSS)
     ├── 06 - 8.-9. ročník.md          ← tematický plán (Python OOP, JS, API, AI)
     │
-    └── Sekvence hodin/
-        ├── 6.-7. ročník.md           ← H1–H58: Scratch, algoritmy, Excel, HTML/CSS, bezpečnost
-        └── 8.-9. ročník.md           ← H1–H58: Python pokročile, SQLite, JS, matplotlib, závěrečný projekt
+    ├── Sekvence hodin/
+    │   ├── 6.-7. ročník.md           ← H1–H58: Scratch, algoritmy, Excel, HTML/CSS, bezpečnost
+    │   └── 8.-9. ročník.md           ← H1–H58: Python pokročile, SQLite, JS, matplotlib, závěrečný projekt
+    │
+    └── Přípravy na hodinu/
+        ├── 00 - Šablona přípravy.md
+        ├── 6. ročník/
+        ├── 7. ročník/
+        ├── 8. ročník/
+        ├── 9. ročník/
+        └── ⚠️ Přesah – SŠ téma (volitelné)/
 ```
 
 ---
@@ -77,7 +85,7 @@ VyukaZS/
 
 - ✅ Tematické plány Mat 6–9 a Inf 6–9
 - ✅ Sekvence hodin (hodinu po hodině s příklady a DÚ) pro všechny ročníky
-- ✅ 4 vzorové přípravy na hodinu + master šablona
+- ✅ 28 příprav z matematiky a 23 příprav z informatiky, rozdělené podle ročníků, + master šablony
 - ✅ 19 testů s klíči + JPZ simulace
 - ✅ Průvodce učebnicemi a procvičovacími aktivitami
 - ✅ Klíče v testech prošly kontrolou (rubber duck review – chyby opraveny)

@@ -4,11 +4,17 @@
 
 ```
 Přípravy na hodinu/
-├── 01–22  ← ZŠ přípravy a volitelné rozšíření
+├── 00 - Šablona přípravy.md
+├── 6. ročník/
+├── 7. ročník/
+├── 8. ročník/
+├── 9. ročník/
 └── ⚠️ Přesah – SŠ téma (volitelné)/
     ├── 04 - SQL SELECT          ← jasně SŠ obsah
     └── 13 - Návrh databáze      ← jasně SŠ obsah
 ```
+
+Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
 
 ## Klasifikace všech příprav
 
