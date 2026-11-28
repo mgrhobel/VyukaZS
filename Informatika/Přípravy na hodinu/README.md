@@ -35,7 +35,10 @@ Přípravy na hodinu/
 | 19 | 3D modelování a 3D tisk | 9. r. | ✅ **ZŠ** | Volitelné / technický zájem |
 | 20 | Micro:bit LED a tlačítka | 8. r. | ⚠️ **Rozšíření** | Protokoly a simulátor nebo fyzická deska |
 | 21 | Micro:bit senzory a robotika | 8. r. | ⚠️ **Rozšíření** | Volitelný projekt, alternativa bez rádia |
-| 22 | Základy Pythonu — proměnné a vstup | 8. r. | ⚠️ **Rozšíření** | Soubor `22 - H5 Základy Pythonu — proměnné a vstup.md`; doplnkový materiál H1, protože H5 v tematickém plánu 8. ročníku patří comprehensions |
+| 22 | Základy Pythonu — proměnné a vstup | 8. r. | ⚠️ **Rozšíření** | Doplnkový diagnostický materiál; soubor `22 - Základy Pythonu — proměnné a vstup.md`. Téma není totožné s H5 tematického plánu (comprehensions). |
+| 23 | Návrh a ověřování evidence dat | 8. r. | ✅ **ZŠ** | Tabulka bez SQL; vazba I-9-3-03 a I-9-3-04 |
+| 24 | Porovnání a ladění algoritmu | 7. r. | ✅ **ZŠ** | Vhodný postup, úprava vstupu a zdůvodnění volby; vazba I-9-2-03 |
+| 25 | Typické závady digitálních zařízení | 9. r. | ✅ **ZŠ** | Diagnostická kontrola, offline varianta; vazba I-9-4-04 |
 
 ## Co patří kde
 

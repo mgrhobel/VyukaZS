@@ -8,7 +8,7 @@
 | **Předmět** | Matematika |
 | **Ročník** | 7. |
 | **Téma hodiny** | Procenta – výpočet základu (ze zadaného procenta a hodnoty) |
-| **Číslo hodiny v sekvenci** | H21 (ze Sekvence 7. ročník) |
+| **Číslo hodiny v sekvenci** | H16 (ze Sekvence 7. ročník) |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák vypočítá základ (celek) ze zadaného procentního dílu; aplikuje v slovních úlohách |
 | **Výstup RVP ZV** | M-9-1-06 Procenta – aplikační úlohy |

@@ -2,13 +2,13 @@
 
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
-| Informatika | 8. ročník | Základy Pythonu — proměnné a vstup | Doplnková diagnostická hodina H1 |
+| Informatika | 8. ročník | Základy Pythonu — proměnné a vstup | Doplnková diagnostická hodina |
 
 | Dotace | Cíle | RVP kód | Metody | Pomůcky |
 |---:|---|---|---|---|
 | 45 minut | - Žák rozumí pojmu proměnná v Pythonu a typu základních hodnot (int, float, str).
 - Žák umí načíst vstup pomocí input() a převést na číslo.
-- Žák umí napsat jednoduchý program, který sčítá dvě čísla z uživatelského vstupu. | I-9-2-06 – ověří správnost postupu, najde a opraví chybu | motivace, demonstrační demo, samostatná práce na PC v párech, prezentace | počítače s Thonny/VSC, projektor, zadání v textovém souboru |
+- Žák umí napsat jednoduchý program, který sčítá dvě čísla z uživatelského vstupu. | I-9-2-05 – přehledný program s proměnnými; I-9-2-06 – ověření správnosti a oprava chyby; toto je doplnkový diagnostický blok, nikoli označení H5 tematického plánu | motivace, demonstrační demo, samostatná práce na PC v párech, prezentace | počítače s Thonny/VSC, projektor, zadání v textovém souboru |
 
 ---
 

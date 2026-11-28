@@ -7,7 +7,7 @@ PŘÍPRAVA NA VYUČOVACÍ HODINU – INFORMATIKA
 
 Datum:          _______________
 Třída:          6.
-Hodina č.:      H4–H5  (celkové pořadí v tematickém plánu; blok DIM)
+Hodina č.:      H0a–H0c  (celkové pořadí v sekvenci; blok DIM)
 Časová dotace:  45 minut × 2 (nebo 1 × 45 min pro zkrácený úvod)
 
 NÁSTROJ:   ✓ Papír a tužka (binární karty)

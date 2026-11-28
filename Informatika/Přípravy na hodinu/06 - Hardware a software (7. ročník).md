@@ -7,7 +7,7 @@ PŘÍPRAVA NA VYUČOVACÍ HODINU – INFORMATIKA
 
 Datum:          _______________
 Třída:          7.
-Hodina č.:      H36  (celkové pořadí v tematickém plánu; blok DT)
+Hodina č.:      H2  (celkové pořadí v sekvenci; blok DT)
 Časová dotace:  45 minut
 
 NÁSTROJ:   ✓ Prohlížeč (Google, Speccy online nebo CPU-Z screenshot)

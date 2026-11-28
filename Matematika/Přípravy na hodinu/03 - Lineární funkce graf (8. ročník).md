@@ -8,7 +8,7 @@
 | **Předmět** | Matematika |
 | **Ročník** | 8. |
 | **Téma hodiny** | Lineární funkce – sestrojení grafu, stoupající/klesající funkce |
-| **Číslo hodiny v sekvenci** | H19 (ze Sekvence 8. ročník) |
+| **Číslo hodiny v sekvenci** | H9–H16 (ze Sekvence 8. ročník) |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák sestrojí graf lineární funkce z předpisu; rozliší stoupající/klesající/konstantní; určí předpis z grafu |
 | **Výstup RVP ZV** | M-9-2-04 Závislosti, vztahy a práce s daty – lineární funkce |

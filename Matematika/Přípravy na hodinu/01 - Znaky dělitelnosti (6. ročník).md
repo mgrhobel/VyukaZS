@@ -8,7 +8,7 @@
 | **Předmět** | Matematika |
 | **Ročník** | 6. |
 | **Téma hodiny** | Znaky dělitelnosti (2, 3, 5, 9, 10) |
-| **Číslo hodiny v sekvenci** | H12 (z Sekvence 6. ročník) |
+| **Číslo hodiny v sekvenci** | H6–H8 (ze Sekvence 6. ročník) |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák určí, zda je číslo dělitelné 2/3/5/9/10 bez dělení; žák zdůvodní proč |
 | **Výstup RVP ZV** | M-9-1-03 Dělitelnost přirozených čísel |
