@@ -1,4 +1,10 @@
 # Příprava na hodinu – Statistika: průměr, medián, modus
+
+
+> **Návaznost na tematický plán:** rozšíření/cílený přesah do 9. ročníku · ROZŠÍŘENÍ – mimo povinnou sekvenci 7. ročníku
+> **RVP/ŠVP:** ŠVP zařazuje statistiku do 9. ročníku. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 7. ročník | Příprava č. 08
 
 ---
@@ -190,3 +196,4 @@ d) Variační rozpětí? (5)
 | Časové zvládnutí | /5 |
 | Zapojení žáků | /5 |
 | Srozumitelnost výkladu | /5 |
+

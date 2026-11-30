@@ -8,13 +8,13 @@
 | **Předmět** | Matematika |
 | **Ročník** | 8. |
 | **Téma hodiny** | Pythagorova věta – odvození, výpočet přepony a odvěsny |
-| **Číslo hodiny v sekvenci** | H7 (ze Sekvence 8. ročník) |
-| **Časová dotace** | 45 minut |
+| **Číslo hodiny v sekvenci** | Modul H63–H74; tato ukázková příprava je pro H64–H68 |
+| **Časová dotace** | 5 × 45 minut; každá H používá část výkladu a samostatné procvičení |
 | **Cíle hodiny** | Žák zformuluje Pythagorovu větu; vypočítá přeponu i odvěsnu; rozpozná pravoúhlý trojúhelník |
 | **Výstup RVP ZV** | M-9-3-07 Geometrie v rovině a prostoru – Pythagorova věta a její užití |
 | **Metody** | Vizuální odvození, výklad, frontální procvičování, skupinová aktivita |
 | **Pomůcky** | Tabule, čtvercový papír (1 arch na žáka), nůžky, pravítko, kalkulačky |
-| **Návaznost** | Předchozí: H5–H6 – druhá mocnina a odmocnina. Příští: H8 – Pythagorova věta: vzdálenost a aplikace |
+| **Návaznost** | Předchozí: H63 – opakování pravoúhlého trojúhelníku. Následuje H69–H74 – podobnost trojúhelníků. |
 
 ---
 

@@ -1,20 +1,22 @@
 # Příprava na hodinu – Soustava lineárních rovnic
-## Matematika 8. ročník | Příprava č. 07
+
+> **Zařazení:** propedeutika nebo rozšíření. V použitých osnovách jsou soustavy dvou rovnic zařazeny do 9. ročníku; tato příprava není součástí povinné sekvence H1–H140 8. ročníku.
+## Matematika 9. ročník | přesahový materiál uložený v 8. ročníku
 
 ---
 
 | Položka | Hodnota |
 |---|---|
 | **Předmět** | Matematika |
-| **Ročník** | 8. |
+| **Ročník** | 9. – mimo povinnou sekvenci 8. ročníku |
 | **Téma hodiny** | Soustava dvou lineárních rovnic – substituční a sčítací metoda |
-| **Číslo hodiny v sekvenci** | H20 (ze Sekvence 8. ročník) |
+| **Číslo hodiny v sekvenci** | Mimo H1–H140; zařadit až do sekvence 9. ročníku |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák řeší soustavu 2 rovnic o 2 neznámých substitucí i sčítáním; ověří výsledek; aplikuje v slovní úloze |
 | **Výstup RVP ZV** | M-9-1-08 Číslo a proměnná – formuluje a řeší reálnou situaci pomocí rovnic a jejich soustav |
 | **Metody** | Výklad s odvozením, frontální procvičování, diferenciovaná samostatná práce |
 | **Pomůcky** | Tabule, pracovní list |
-| **Návaznost** | Předchozí: H19 – lineární rovnice; grafická interpretace soustavy (H20 úvod). Příští: H21–H22 slovní úlohy se soustavou |
+| **Návaznost** | Zařadit až po opakování lineárních rovnic v 9. ročníku; předběžné H 8. ročníku nepoužívat. |
 
 ---
 

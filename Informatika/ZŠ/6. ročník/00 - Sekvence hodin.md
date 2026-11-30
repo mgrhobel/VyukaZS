@@ -1,517 +1,80 @@
-# Informatika 6. ročník – Sekvence hodin
-## Co učit kterou hodinu – celý školní rok
-
-**Hodinová dotace:** 1 h/týden · ~34 týdnů = ~34 hodin celkem  
-**Učebnice:** Informatika pro ZŠ (Nová škola / SciLab) + Scratch scratch.mit.edu + CS Unplugged
-
-> 📌 **RVP 2023 reforma:** Informatika = výpočetní myšlení + programování + algoritmy.  
-> NENÍ to Office suite. Scratch → algoritmy → Python přechod v 8.–9. ročníku.
-
----
-
-## 6. ROČNÍK (~34 hodin)
-
-> 🏫 **ŠVP Starkov – soulad:** BLOK 0 odpovídá tematickému celku *Kódování a šifrování dat a informací* (RVP okruh DIM). BLOK 3 (data+tabulky) odpovídá *Práce s daty* a *Informační systémy*.
-
----
-
-### BLOK 0 – Kódování dat a informací [RVP: DIM] (3 hodiny)
-
-> 📚 **Zdroj:** [Základy informatiky pro 2. stupeň ZŠ – imysleni.cz](https://imysleni.cz/ucebnice/zaklady-informatiky-pro-zakladni-skoly)  
-> Hodiny se dají zařadit PŘED Scratch (doporučeno) nebo jako samostatný blok v průběhu roku.
-
-#### H0a – Binární soustava a znakové sady
-```
-Cíl: Žák převede číslo 0–15 z desítkové do binární soustavy a zpět; popíše, jak počítač ukládá text
-
-Učivo:
-  Bit a bajt – základní jednotky informace
-  Binární soustava: každé číslo jako součet mocnin 2
-    0001 = 1,  0010 = 2,  0100 = 4,  1000 = 8
-  Příklady: binární karty (CS Unplugged)
-  Znakové sady: ASCII – každé písmeno = číslo
-    'A' = 65 = 01000001₂
-
-Aktivity:
-  1. Binární karty (fyzické nebo https://binary.numbermonk.com/):
-     Žáci zakódují svá jména jako binární čísla
-  2. Tajná zpráva: každé písmeno → číslo → binárně zapsat
-  3. Diskuse: proč počítač "nerozumí" textu přímo?
-
-Příprava: 05 – Kódování dat a binární soustava
-```
-
-#### H0b – Kódování barev a obrázků
-```
-Cíl: Žák vysvětlí, jak počítač reprezentuje barvu a obrázek; rozliší vektorovou a rastrovou grafiku
-
-Učivo:
-  Barevný model RGB:
-    Každá barva = 3 hodnoty (R, G, B), každá 0–255
-    Červená = rgb(255, 0, 0) = #FF0000
-    Bílá = rgb(255, 255, 255), Černá = rgb(0, 0, 0)
-  Pixel a rastr:
-    Obrázek = mřížka pixelů; rozlišení 800×600 = 480 000 pixelů
-    Každý pixel = 3 bajty (RGB) = celkem 1,4 MB
-  Vektorová grafika (SVG):
-    Obrázek = matematické příkazy (kresli čáru od A do B)
-    Výhoda: škáluje bez ztráty kvality
-  Komprese: proč .jpg je menší než .bmp?
-    Ztrátová (jpg): odstraní detaily, které oko nevnímá
-    Bezztrátová (png): kóduje opakující se vzory
-
-Aktivity:
-  1. Pixel art: žáci nakreslí emoji 8×8 pixelů na papír, zakódují jako tabulku 0/1
-  2. Barvoměr: zadej hex kód → co za barvu to je? (htmlcolorcodes.com)
-  3. Porovnat: táž fotka ve formátu .bmp vs .jpg → jak velký soubor?
-```
-
-#### H0c – Šifrování a kódování zpráv
-```
-Cíl: Žák zašifruje a dešifruje zprávu jednoduchými šiframi; vysvětlí rozdíl mezi kódováním a šifrováním
-
-Učivo:
-  Kódování vs. šifrování:
-    Kódování = změna reprezentace (binárně, morse…) – není tajné
-    Šifrování = transformace s klíčem – bez klíče nelze přečíst
-  Cesarova šifra: každé písmeno posunout o N pozic
-    "AHOJ" posunem +3 → "DKRM"
-  Vigenerova šifra: klíčové slovo určí posuny
-  Moderní kryptografie (konceptuálně):
-    Symetrické šifrování (stejný klíč pro šifrování i dešifrování)
-    Asymetrické (veřejný klíč / soukromý klíč) – základ HTTPS
-
-Aktivity:
-  1. Tajná zpráva: žáci šifrují vzkazy Cesarovou šifrou a předávají spolužákovi k dešifrování
-  2. Hádanka: Kdo byl prapůvodní "hacker"? (Alan Turing + Enigma – 3 min video)
-  3. Reflexe: Proč i bez moderní kryptografie si HTTPS prohlížeč ověřuje certifikát?
-
-Zdroj: imysleni.cz – Kódování a šifrování (Základy informatiky 2. stupeň ZŠ)
-```
-
----
-
-### BLOK 1 – Digitální svět (5 hodin)
-
-#### H1 – Úvod: Co je informatika a výpočetní myšlení
-```
-Cíl: Pochopit, že informatika ≠ práce s počítačem, ale způsob myšlení
-
-Aktivity:
-1. Anketa: Co si představíte pod slovem "informatika"? (lístečky)
-2. Výpočetní myšlení – 4 pilíře:
-   - Dekompozice (rozložit problém na části)
-   - Abstrakce (zjednodušit, ignorovat nepodstatné)
-   - Rozpoznávání vzorů (hledat opakující se struktury)
-   - Algoritmizace (zapsat postup krok po kroku)
-3. Příklad: Recept na palačinky = algoritmus!
-4. CS Unplugged: Nepočítačová aktivita – seřadit čísla metodou bubble sort
-```
-
-#### H2 – Hardware a software: co je uvnitř počítače
-```
-Hardware: CPU, RAM, HDD/SSD, GPU, základní deska, periferie
-Software: OS, aplikace, firmware
-
-Aktivity:
-- Puzzle: obrázky součástek → žáci pojmenují a přiřadí funkci
-- Co se stane, když odstraním RAM? (diskuse)
-- Rozdíl: rám kola (HW) vs. jízdní řád (SW) – analogie
-```
-
-#### H3 – Soubory, složky, souborový systém
-```
-Hierarchická struktura souborů
-Přípony: .docx, .jpg, .mp3, .exe, .py
-Praktické: organizace souboru → žáci vytvoří strukturu složek pro svůj projekt
-
-Cvičení: Najdi v souborovém manažeru soubor "skrytý.txt" (nastavit zobrazení skrytých)
-```
-
-#### H4 – Internet: jak funguje, IP adresy, DNS
-🧩 **PT: MV · VDO** – Mediální výchova: rozpoznávání důvěryhodných zdrojů (HTTPS vs. HTTP); VDO: právo na soukromí v síti
-```
-IP adresa = adresa v síti (jako domovní adresa)
-DNS = telefonní seznam internetu (název → IP)
-HTTP/HTTPS, URL, doménová jména
-
-Nepočítačová demonstrace: Žáci = uzly sítě, posílají zprávy na lístečcích
-Diskuse: Proč je HTTPS bezpečnější než HTTP?
-```
-
-#### H5 – Digitální stopa a bezpečnost
-🧩 **PT: MV · VDO · OSV** – Mediální výchova: phishing, manipulace online; VDO: práva uživatele, GDPR úvod; OSV: osobní bezpečnost a odpovědné chování
-```
-Témata:
-- Digitální stopa (co po nás zůstane na internetu)
-- Silná hesla: délka > složitost; passphrase
-- Phishing: jak poznat podvodný e-mail
-- Soukromí a GDPR (základní pojem)
-
-Aktivita: Test hesla na howsecureismypassword.net (ukázka – BEZ reálných hesel!)
-Roleplay: Přišel ti e-mail "Vyhral jsi iPhone, klikni sem" – co uděláš?
-```
-
----
-
-#### 🧩 PT aktivita – Osobnostní a sociální výchova: „Digitální pohoda" (OSV)
-> *Vhodné zařadit v návaznosti na H5 nebo jako samostatný blok na konci BLOK 1.*
-
-**Cíl:** Žáci reflektují svůj vztah k digitálním technologiím, rozpoznají rizika nadměrného užívání a vytvoří si vlastní „Digitální kodex".
-
-**Průběh (45 min):**
-1. **Rozehřívací diskuse (10 min):** Kolik hodin denně strávíš na telefonu/počítači? Co nejčastěji děláš? Kdy ti to vadí (výuka, spánek, rodina)?
-2. **Pojmy (10 min):** screen time, FOMO (fear of missing out), notifikační smyčka, deepfake, kyberšikana – žáci vysvětlí vlastními slovy
-3. **Případové studie (10 min):** 3 situace v páru – žáci navrhnou řešení:
-   - Jana dostává zprávy od neznámého, jsou stále agresivnější.
-   - Tomáš zveřejnil fotku spolužáka bez dovolení – ten ho prosí, aby ji smazal.
-   - Lenka hraje hry 5 hodin denně, nestíhá DÚ, ale nemůže přestat.
-4. **Individuální práce (10 min):** Každý žák napíše svůj „Digitální kodex" (5 pravidel pro zdravé užívání internetu)
-5. **Sdílení + reflexe (5 min):** Dobrovolníci přečtou pravidlo, které je pro ně nejdůležitější
-
-**Výstup:** Digitální kodex (vyvěsit ve třídě nebo v EduPage)
-
----
-
-### BLOK 2 – Algoritmy a programování v Scratch (20 hodin)
-
-#### H6 – Scratch: prostředí a první projekt
-```
-Platforma: scratch.mit.edu (bez registrace nebo s školní)
-Orientace:
-  - Scéna, postavy (sprites), kostýmy, skripty
-  - Blokové kategorie: Pohyb, Vzhled, Zvuk, Události, Řízení, Snímání, Operátory, Proměnné
-
-Úkol: Rozhýbej postavu – klikni, chodí po scéně
-Domácí: Přidej druhý kostým a animuj chůzi
-```
-
-#### H7 – Sekvence příkazů a debugging
-🧩 **PT: OSV** – spolupráce v párech, rozvoj schopnosti sdílení práce a vzájemného hodnocení
-```
-Algoritmus = přesný postup = sekvence
-
-Příklad: Nakresli čtverec (strana 100)
-  otoč se o 90° → jdi 100 → otoč se 90° → jdi 100 → ... (4×)
-
-Debugging – co když udělám špatný krok?
-  - Záměrná chyba: otoč o 45° místo 90° → co se stane?
-  - Práce v párech: jeden píše, druhý debuguje
-```
-
-#### H8 – Smyčka „opakuj N-krát"
-```
-Problém: Čtverec = 4× stejný kód → SMYČKA
-  opakuj 4 krát: jdi 100; otoč se 90°
-
-Rozšíření:
-  - Pravidelný pětiúhelník (otoč o 72°), šestiúhelník (60°)
-  - Spirála: každé opakování jdi o trochu dál
-
-Projekt: Nakresli domeček (obdélník + trojúhelník střecha)
-```
-
-#### H9 – Větvení (podmínka „pokud")
-```
-Pseudokód:
-  POKUD <podmínka>: dělej X
-  JINAK: dělej Y
-
-V Scratch:
-  pokud <klávesa mezerník stisknuta?> → skoč
-  pokud <dotýkáš se barvy červené?> → zastavit vše
-
-Projekt: Hra – postava utíká, při dotyku překážky – stop
-```
-
-#### H10 – Smyčka „opakuj dokud" + nekonečná smyčka
-```
-Opakuj dokud <podmínka>:
-  → hledání v textu, kontrola vstupu
-
-Nekonečná smyčka + větvení = základ herní logiky
-  opakuj vždy:
-    pokud <klávesa doleva>: otoč se, jdi 10
-    pokud <klávesa doprava>: otoč se, jdi 10
-
-Projekt: Ovládaná postava + vyhýbání se překážkám
-```
-
-#### H11 – Proměnné
-```
-Proměnná = pojmenovaná krabička na hodnotu
-Vytvoření v Scratch: Data → Vytvoř proměnnou → "skóre"
-
-skóre = 0 (inicializace)
-opakuj vždy:
-  pokud <dotýkáš se hvězdy?>:
-    zvyš skóre o 1
-    hraj zvuk
-
-Projekt: Collector game – sbírej hvězdy, vyhýbej se démonům, počítej skóre
-```
-
-#### H12 – Mini projekt č. 1: Jednoduchá hra
-```
-Zadání: Vytvoř hru, která má:
-  ✓ Pohybující se postavu (šipky)
-  ✓ Překážku nebo cíl
-  ✓ Proměnnou skóre nebo životy
-  ✓ Herní cyklus (začátek → konec)
-
-Hodnocení (rubrika):
-  2b – hra funguje
-  2b – použita podmínka
-  2b – použita proměnná
-  2b – hra má smysl (lze ji hrát a porazit)
-  2b – komentáře ve skriptech
-  Max: 10 b
-```
-
-#### H13 – Vývojové diagramy
-```
-Symboly:
-  ◯ Start / Konec
-  ▭ Operace / Příkaz
-  ◇ Podmínka (výběr, větvení)
-  → Šipky (tok řízení)
-
-Příklady:
-  1. Vývojový diagram: "Vstanu ráno a jdu do školy"
-  2. Jak ATM vydá peníze?
-  3. Jak funguje if-else v Scratch → nakresli diagram
-
-Aktivita: Žáci dostanou hotový diagram → naprogramují v Scratch
-```
-
-#### H14 – Parametry, klony (Scratch pokročile)
-```
-Klonování: jedna postava → mnoho kopií (nepřátelé ve hře)
-  opakuj 5 krát: vytvoř klon
-
-Zprávy (messages): komunikace mezi postavami
-  pošli zprávu "startuj" → jiná postava reaguje
-
-Projekt: Asteroid game – hráč střílí, klony asteroidů se pohybují
-```
-
-#### H15 – Práce s textem a scénáře
-```
-Proměnné pro text: ptej se → odpověď
-Interaktivní příběh s větvením
-
-Projekt: Dobrodružná hra (textová) – postava se ptá, hráč odpovídá, větví se příběh
-Vazba na Čj: Žáci nejprve napíší scénář na papír, pak kódují
-```
-
-#### H16–H17 – Projekt č. 2: Scratch – volné téma + peer review
-🧩 **PT: OSV** – prezentační dovednosti, vzájemné hodnocení (peer review), konstruktivní zpětná vazba
-```
-Žáci vytvoří projekt dle volby (hra, animace, interaktivní příběh, kvíz)
-
-H16: Vývoj + průběžná kontrola (učitel obchází)
-H17: Prezentace projektů: 2 min ukázka + co bylo nejtěžší
-Peer review: každý hodnotí 2 spolužáky dle rubriky
-```
-
-#### H18 – Algoritmizace: třídění a vyhledávání
-```
-Nepočítačová demonstrace – CS Unplugged:
-  Bubble sort: žáci jako čísla, přehazujeme sousedy
-  Selection sort: najdi nejmenší, přesuň na začátek
-  Binary search: hledáme ve slovníku – proč otevřít uprostřed?
-
-Diskuse: Proč záleží na efektivnosti algoritmu?
-```
-
-#### H19–H20 – Scratch: Matematické projekty
-```
-H19: Kreslení geometrických tvarů pomocí Scratch
-  - Pythagorova spirála (smyčka + rotace)
-  - Koch snowflake pomocí smyčky (opakování úsečky + otočení – BEZ rekurze)
-  - Animace: pohybující se sprite kreslí vzor
-  📎 Pozn.: Rekurzivní fraktály (funkce volající sebe) jsou SŠ téma → složka Střední Škola/
-
-H20: Scratch jako kalkulačka
-  - Vstup: 2 čísla, operace
-  - Výstup: výsledek
-  - Rozšíření: ošetření dělení nulou
-```
-
-#### H21 – Písemka / Test č. 1 – Algoritmy a Scratch
-```
-ČÁST A – Teorie (8 b):
-1. (2b) Pojmenuj 4 pilíře výpočetního myšlení a každý stručně vysvětli.
-2. (2b) Co je algoritmus? Uveď příklad z každodenního života.
-3. (2b) Jaký je rozdíl mezi smyčkou "opakuj N-krát" a "opakuj dokud"?
-4. (2b) Načrtni vývojový diagram pro: "Dokud nejsem doma, jdu dál."
-
-ČÁST B – Scratch (6b):
-5. (3b) Scratch skript sbírá hvězdy. Skript je zobrazen. 
-        Popiš, co dělá (3 věty).
-6. (3b) Oprav chybu: spirála se kreslí špatně – kde je bug?
-
-ČÁST C – Bonus (2b):
-7. Navrhuješ hru. Popiš algoritmus slovně (min. 5 kroků).
-Max: 14 + 2 b
-```
-
----
-
-### BLOK 3 – Tabulkový procesor a data (8 hodin)
-
-#### H22 – Excel/Calc: buňky, vzorce, reference
-```
-Prostředí: LibreOffice Calc nebo MS Excel (dle školy)
-  Buňka A1, B2... ; řádky, sloupce
-  Vzorec: =A1+B1; =SUM(A1:A10); =AVERAGE(...)
-  Absolutní reference: $A$1 (při kopírování se nemění)
-
-Cvičení: Třídní statistika výsledků testu
-  - Průměr třídy
-  - Nejlepší výsledek (MAX)
-  - Počet nad průměrem (COUNTIF)
-```
-
-#### H23 – Grafy v tabulkovém procesoru
-🧩 **PT: MV** – Mediální výchova: kritické myšlení o grafech v médiích, manipulace s osou Y
-```
-Typy grafů a kdy je použít:
-  Sloupcový: porovnání kategorií
-  Spojnicový: vývoj v čase
-  Koláčový: podíly z celku
-
-Projekt: Žáci vytvoří graf z reálných dat (počasí, ceny potravin, výsledky her)
-Diskuse: Jak lhát s grafy? (manipulace s osami)
-```
-
-#### H24 – Podmíněné formátování a funkce IF
-```
-=IF(podmínka; hodnota_true; hodnota_false)
-=IF(A1>50; "Splnil"; "Nesplnil")
-
-Podmíněné formátování: buňka červená pokud <50, zelená pokud >80
-Projekt: Klasifikační arch – průměr + automatické known
-```
-
-#### H25–H26 – Projekt: Analýza reálných dat
-🧩 **PT: MV · EV** – Mediální výchova: interpretace dat, volba vhodného grafu; EV: možnost zvolit enviro téma (teploty, spotřeba, odpady)
-```
-Data: žáci si sami vyberou téma (doporučení):
-  - Počasí posledního měsíce (rain, temp z meteo.cz)
-  - Cenová srovnání produktů ve 3 obchodech
-  - Výsledky oblíbeného sportu (tabulka ligy)
-
-H25: Zpracování dat a vzorce
-H26: Grafy, interpretace, prezentace (ústní, 3 min)
-
-Hodnocení:
-  2b – správné vzorce
-  2b – vhodný graf
-  2b – interpretace (co data říkají)
-  2b – úprava a přehlednost
-  Max: 8 b
-```
-
-#### H27 – Digitální bezpečnost a autorská práva
-🧩 **PT: MV · VDO · OSV** – MV: mediální výchova a kritické uvažování o obsahu; VDO: autorský zákon, Creative Commons, práva a povinnosti; OSV: bezpečné chování, kyberšikana
-```
-Opakování + rozšíření:
-  Bezpečné chování online (ne osobní info, ne setkání s cizinci)
-  Kyberšikana – jak reagovat (říct dospělé, nereagovat, uložit důkaz)
-  Creative Commons – co smíme použít a jak
-  Citace obrázku z internetu
-
-Aktivita: Žáci dostanou 5 situací → rozhodni "co udělám?"
-```
-
-#### H27b – Informační systémy [RVP: IS] *(ŠVP Starkov)*
-> 📚 Zdroj: [imysleni.cz – Informační systémy](https://imysleni.cz/ucebnice/zaklady-informatiky-pro-zakladni-skoly)
-```
-Cíl: Žák popíše školní IS, pojmenuje role uživatelů a jejich práva
-
-Učivo:
-  Co je informační systém (IS)?
-    Systém, který sbírá, ukládá, zpracovává a poskytuje informace
-    Příklady: Bakaláři (žákovská knížka), knihovní katalog, e-shop, Instagram
-
-  Struktura IS:
-    Prvky: uživatelé, data, aplikace, hardware
-    Vztahy: kdo může co vidět, měnit, mazat
-
-  Role a přístupová práva:
-    Žák: vidí vlastní výsledky, nevidí ostatní
-    Učitel: zadává hodnocení, nevidí mzdové informace
-    Ředitel: přístup ke statistikám tříd
-    Admin: spravuje celý systém
-
-Aktivity:
-  1. Mapování: nakreslete schéma "jak Bakaláři fungují"
-     (žák → přihlásí se → vidí své hodnocení → učitel zadal)
-  2. Diskuse: Co kdyby žák mohl měnit vlastní hodnocení? Co kdyby někdo ukradl přihlašovací údaje?
-  3. Mini úkol: Vymysli IS pro školní bufet (co potřebuje ukládat? kdo má přístup?)
-
-Vazba na BLOK 0: Informace v IS jsou uložena jako zakódovaná data (H0a–H0c)
-```
-
-#### H28 – Závěrečné opakování 6. ročník
-```
-Kvíz (Kahoot nebo písemný):
-  - Výpočetní myšlení
-  - Algoritmy (vývojové diagramy)
-  - Scratch (jak fungují bloky)
-  - Excel (funkce, grafy)
-  - Bezpečnost
-
-Žáci sestaví vlastní otázku do kvízu – nejlepší se použijí!
-```
-
-#### H29 – Tvorba prezentace a textový editor
-🧩 **PT: VDO · MV** – VDO: respektování licencí Creative Commons; MV: pravidla přesvědčivé komunikace, práce s informacemi
-```
-Aplikace: LibreOffice Impress / MS PowerPoint + Writer / Word
-
-PREZENTACE:
-  - Rozdíl mezi prezentací a dokumentem
-  - Pravidla dobré prezentace (max. 7 slov na snímek, vysoký kontrast, 1 myšlenka/snímek)
-  - Přechody, animace – kdy ANO, kdy NE
-  - Vkládání obrázků s respektem k licenci (Creative Commons)
-
-TEXTOVÝ EDITOR:
-  - Styly nadpisů (H1, H2, H3) a proč je používat
-  - Obsah generovaný automaticky
-  - Práce s tabulkou v dokumentu
-
-PROJEKT – Tvorba prezentace (Projekt č. 3):
-  Zadání: Vytvoř prezentaci (6–8 snímků) na téma "Jak funguje [technologie dle výběru žáka]"
-  Hodnocení dle rubriky (viz Projekty a testy 6.r.)
-
-Návaznost: → 7. ročník začíná H30 (Diagnostika a opakování)
-```
-
----
-
-## NÁPADY NA PROCVIČOVÁNÍ – Informatika 6. ročník
-
-| Aktivita | Téma | Popis |
-|---|---|---|
-| **Code.org / Hour of Code** | Algoritmy | Zdarma, gamifikovaná cvičení, česky |
-| **Scratch párová práce** | Scratch | Jeden kóduje, druhý diktuje z diagramu |
-| **Debug challenge** | Scratch | Předpiš program s 3 chybami – kdo první opraví? |
-| **Programovací maratón** | Vše | 20 min: co nejzajímavější program |
-| **Robot bez přítele** | Algoritmy | Žák = robot, spolužák = programátor; slovní instrukce = kód |
-| **Kahoot** | Vše | Online kvíz (vlastní otázky nebo hotové) |
-
----
-
-## DOPORUČENÉ UČEBNICE A ONLINE ZDROJE
-
-| Zdroj | Použití |
-|---|---|
-| scratch.mit.edu | Scratch (zdarma, v prohlížeči) |
-| thonny.org | Python IDE pro žáky |
-| code.org | Algoritmická cvičení |
-| cs.unplugged.org | Nepočítačové aktivity (přeloženy do ČJ) |
-| khan academy computing | Video tutoriály |
-| Informatics pro ZŠ (Nová škola) | Učebnice |
-| SciLab – Informatika 6 | Alternativní učebnice |
+# Informatika 6. ročník – Sekvence H1–H70
+
+**Dotace:** H1–H35 je povinné jádro pro 1 hodinu týdně; H36–H70 je rozšíření pro 2 hodiny týdně. Každá položka je samostatná 45minutová hodina.
+
+> **Pravidla:** žádná služba ani instalace není podmínkou. Online aktivitu lze nahradit připravenými kartami, lokálním souborem nebo papírem. Všechna data jsou fiktivní. **SVP:** kratší sada, ukázkový krok, méně položek nebo více času; výstup může být ústní, papírový či praktický.
+
+| H | Stav | Téma | RVP | Konkrétní vstup, výstup a testovací případ | Ověření cíle |
+|---|---|---|---|---|---|
+| H1 | povinná | Pravidla a pracovní cyklus v učebně | I-9-4-04, I-9-4-05 | Vstup: situace s otevřeným souborem. Výstup: uložený soubor v určené složce a bezpečný postup. | Případ: po vypnutí programu obnoví soubor z posledního uložení. |
+| H2 | povinná | Data, informace a výpočetní myšlení | I-9-1-01, I-9-2-02 | Vstup: 6 tvrzení o třídě. Výstup: 4 informace a rozdělená otázka na podúkoly. | Žák správně zařadí alespoň 3 z 4 položek a popíše 3 podúkoly. |
+| H3 | povinná | Hardware a periferie | I-9-4-01 | Vstup: 8 obrázků zařízení. Výstup: schéma vstup–zpracování–výstup. | Žák správně přiřadí 7 z 8 zařízení a vysvětlí CPU, RAM a úložiště. |
+| H4 | povinná | Operační systém a spouštění aplikací | I-9-4-01, I-9-4-04 | Vstup: 3 pracovní situace. Výstup: vybraná aplikace a postup při nereagující aplikaci. | Případ: aplikace nereaguje; žák uloží možné změny, ukončí ji bezpečně a znovu spustí. |
+| H5 | povinná | Soubory, složky a názvy | I-9-4-02 | Vstup: 12 nepořádných souborů. Výstup: strom 4 složek a srozumitelné názvy. | Kontrola: všechny soubory jsou dohledatelné a žádný nemá osobní údaj v názvu. |
+| H6 | povinná | Formáty souborů a další zpracování | I-9-4-02 | Vstup: text, foto a tabulka. Výstup: výběr formátu pro otevření, úpravu a přenos. | Test: žák volí ODT/CSV/JPEG či ekvivalent a zdůvodní jednu možnost. |
+| H7 | povinná | Hesla a dvoufaktorové ověření | I-9-4-05 | Vstup: 4 fiktivní přihlašovací situace. Výstup: bezpečné pravidlo pro každou. | Ověření: nepoužije skutečné heslo a správně vybere dlouhou frázi a 2FA. |
+| H8 | povinná | Phishing, podvodné zprávy a postup nahlášení | I-9-4-05 | Vstup: 3 připravené zprávy. Výstup: označení 2 podezřelých znaků a bezpečný postup. | Test: zpráva s naléhavostí a falešnou adresou je označena bez otevření odkazu. |
+| H9 | povinná | Kyberšikana a ochrana spolužáků | I-9-4-05 | Vstup: 3 modelové situace. Výstup: checklist zastavit–uložit důkaz–říct dospělému. | Žák pro každou situaci zvolí jeden bezpečný krok a ochranu soukromí. |
+| H10 | povinná | Školní informační systém: prvky a role | I-9-3-01 | Vstup: model školního IS se čtyřmi rolemi. Výstup: schéma uživatel–data–právo–riziko. | Test: žák správně přiřadí 4 role a pojmenuje riziko sdíleného účtu. |
+| H11 | povinná | Bit, bajt a jednotky | I-9-1-01, I-9-1-02 | Vstup: 8 bitů a soubor 2048 B. Výstup: 1 B a 2 KiB. | Ověření: převod 2× a vysvětlení, že 8 bitů tvoří jeden bajt. |
+| H12 | povinná | Binární kód čísel 0–15 | I-9-1-02 | Vstup: 5, 9, 12. Výstup: 0101, 1001, 1100 a zpětný převod. | Případ: 1010₂ = 10₁₀; žák má alespoň 5 ze 6 převodů správně. |
+| H13 | povinná | Kódování textu a znaků | I-9-1-01, I-9-1-02 | Vstup: slovo AHOJ podle připravené tabulky. Výstup: číselný kód a dekódovaná zpráva. | Test: kód 65 72 79 74 se správně přeloží na AHOJ. |
+| H14 | povinná | Kódování rastrového obrázku | I-9-1-02 | Vstup: obrázek 8×8 a legenda 0/1. Výstup: bitová matice a obnovený obraz. | Případ: chybný 1 bit změní jeden pixel; žák chybu najde. |
+| H15 | povinná | Porovnání způsobů kódování | I-9-1-02, I-9-1-04 | Vstup: stejná zpráva textově, číselně a obrázkem. Výstup: srovnání délky a čitelnosti. | Žák vybere způsob pro přenos do tabletu a uvede 2 důvody. |
+| H16 | povinná | Jednoduché šifry a limity | I-9-1-02, I-9-4-05 | Vstup: AHOJ, posun 3. Výstup: DKRM a zpětný převod. | Test: DKRM posunem −3 = AHOJ; žák uvede, že kódování není totéž co bezpečné šifrování. |
+| H17 | povinná | Vlastnosti algoritmu | I-9-2-01, I-9-2-02 | Vstup: neúplný postup přípravy čaje. Výstup: konečný a jednoznačný algoritmus 6 kroků. | Ověření: spolužák podle postupu dosáhne stejného výsledku. |
+| H18 | povinná | Dekompozice úlohy | I-9-2-02 | Vstup: zadání sběru 5 hvězd. Výstup: vstup, 3 dílčí kroky, výstup. | Test: plán obsahuje pohyb, sběr, skóre a konec hry. |
+| H19 | povinná | Vývojový diagram: sekvence a vstup–výstup | I-9-2-01, I-9-2-02 | Vstup: sečti 4 a 7. Výstup: správný diagram se vstupy a výsledkem 11. | Kontrola symbolů a jednoznačného toku. |
+| H20 | povinná | Vývojový diagram: podmínka | I-9-2-01, I-9-2-02 | Vstup: číslo 8. Výstup: větev ANO pro sudé, NE pro liché. | Případ: pro 8 je výstup „sudé“, pro 7 „liché“. |
+| H21 | povinná | Scratch: prostředí a událost | I-9-2-05 | Vstup: prázdná scéna. Výstup: postava se po zelené vlajce pohne 100 kroků. | Případ: po startu se x změní o 100; projekt se uloží offline nebo lokálně. |
+| H22 | povinná | Sekvence příkazů ve Scratchi | I-9-2-05, I-9-2-06 | Vstup: zadání čtverce. Výstup: sekvence 8 příkazů bez cyklu. | Test: postava se vrátí na start a otočí čtyřikrát. |
+| H23 | povinná | Cyklus opakuj 4krát | I-9-2-05 | Vstup: čtverec ze 4 stejných kroků. Výstup: program s jedním cyklem. | Případ: 4× pohyb 100 a otočka 90 nakreslí čtverec. |
+| H24 | povinná | Cyklus opakuj dokud | I-9-2-05, I-9-2-06 | Vstup: postava 30 kroků od cíle. Výstup: pohyb do zarážky a zastavení. | Test: při startu 30 kroků skončí po 3 opakováních po 10 krocích. |
+| H25 | povinná | Podmínka pokud–pak–jinak | I-9-2-05 | Vstup: náhodné číslo 1–10. Výstup: zpráva „větší než 5“ nebo „nejvýše 5“. | Testovací vstupy: 8 → první větev, 3 → druhá větev. |
+| H26 | povinná | Logická podmínka | I-9-2-05 | Vstup: číslo 6 a 12. Výstup: řešení, zda je číslo sudé a dělitelné třemi. | Případ: 6 a 12 jsou ANO; 9 je NE. |
+| H27 | povinná | Proměnná a změna hodnoty | I-9-2-05, I-9-2-06 | Vstup: 3 sebrané předměty. Výstup: skóre 0→1→2→3. | Ověření: proměnná se nastaví jednou a poté jen mění o 1. |
+| H28 | povinná | Vstup, výstup a test programu | I-9-2-05, I-9-2-06 | Vstup: odpovědi 4 a 7. Výstup: 8 pro dvojku zadaného čísla nebo vypočtený výsledek dle zadání. | Testovací tabulka obsahuje 0, 4 a 10 a očekávané výstupy. |
+| H29 | povinná | T1 – čtení a ladění Scratch programu | I-9-2-01, I-9-2-06 | Vstup: 3 krátké skripty, jeden se záměrnou chybou. Výstup: vysvětlení a oprava. | Klíč: správně vysvětlené 2 skripty a 1 opravovaná chyba z 1 možného testu. |
+| H30 | povinná | Mini projekt: plán a rozdělení úlohy | I-9-2-02, I-9-2-03 | Vstup: zadání kvízu nebo sběra. Výstup: 4 dílčí úkoly, volba algoritmu a 2 testy. | Kontrola plánu: cílový stav a alespoň 1 hraniční případ. |
+| H31 | povinná | Mini projekt: tvorba funkční verze | I-9-2-05, I-9-2-06 | Vstup: schválený plán. Výstup: hra s cyklem, podmínkou a proměnnou. | Test: start, sběr a konec hry fungují ve 3 pokusech. |
+| H32 | povinná | Mini projekt: testování a ladění | I-9-2-06, I-9-4-04 | Vstup: program s jednou chybou. Výstup: protokol 3 testů a opravovaná verze. | Případ hranice: skóre nesmí při opakovaném startu zůstat z minulého běhu. |
+| H33 | povinná | Mini projekt: prezentace a peer feedback | I-9-2-05, I-9-4-02 | Vstup: funkční projekt. Výstup: 2minutová ukázka a 2 věty k použitým blokům. | Každý pár vysvětlí vstup, pravidlo a výstup; projekt se uloží bez účtu offline. |
+| H34 | povinná | Text a prezentace jako podpůrný výstup | I-9-4-02 | Vstup: 8 vět a 2 soubory. Výstup: 5 snímků a textová kostra se zdroji. | Kontrola: správný formát, nedefinované předměty nemají osobní data a soubory se otevřou offline. |
+| H35 | povinná | T2 – souhrnné ověření a reflexe | I-9-1-02, I-9-2-06, I-9-4-05 | Vstup: kódování, diagram, Scratch bug a bezpečnostní situace. Výstup: 4 správná řešení. | Úspěch: min. 3 správné oblasti; reflexe uvádí jednu chybu a způsob opravy. |
+| H36 | rozšíření | Rozšíření: tabulka a datové typy | I-9-3-02 | Vstup: 8 záznamů knih. Výstup: tabulka s textem, číslem a datem. | Test: 8 řádků je správně roztříděno; místo chybějící aplikace použij papírovou tabulku. |
+| H37 | rozšíření | Rozšíření: formátování tabulky | I-9-3-02 | Vstup: neformátovaná tabulka 10 záznamů. Výstup: čitelná hlavička a jednotný formát. | Kontrola: 10 z 10 řádků zachová data a typ. |
+| H38 | rozšíření | Rozšíření: jednoduché vzorce SUMA a PRŮMĚR | I-9-3-02 | Vstup: 4, 6, 8, 10. Výstup: součet 28 a průměr 7. | Případ: změna 10 na 14 přepočte součet na 32 a průměr na 8. |
+| H39 | rozšíření | Rozšíření: MIN, MAX a COUNT | I-9-3-02 | Vstup: 3, 7, 2, 9, 5. Výstup: MIN 2, MAX 9, počet 5. | Test: přidání 12 změní MAX i počet a nechá MIN. |
+| H40 | rozšíření | Rozšíření: relativní odkaz | I-9-3-02 | Vstup: cena a 2 kusy na každém řádku. Výstup: 3 správné součty po kopírování vzorce. | Kontrola: každý vzorec používá vlastní řádek. |
+| H41 | rozšíření | Rozšíření: řazení dat | I-9-3-02 | Vstup: 12 fiktivních názvů a hodnot. Výstup: sestupné řazení bez rozbití řádků. | Test: záznam s hodnotou 91 zůstane spojen se správným názvem. |
+| H42 | rozšíření | Rozšíření: filtrování dat | I-9-3-02 | Vstup: 12 záznamů, filtr nad 75 bodů. Výstup: 4 vyhovující záznamy. | Kontrola: při zrušení filtru je znovu 12 řádků. |
+| H43 | rozšíření | Rozšíření: sloupcový graf | I-9-3-02, I-9-1-03 | Vstup: 5 kategorií a počty 3, 5, 2, 8, 4. Výstup: popsaný sloupcový graf. | Test: nejvyšší sloupec odpovídá hodnotě 8. |
+| H44 | rozšíření | Rozšíření: koláčový graf a podíly | I-9-3-02, I-9-1-04 | Vstup: podíly 40, 30, 20, 10. Výstup: koláč 100 % se správnou legendou. | Kontrola: součet hodnot je 100 %; varování před použitím u časové řady. |
+| H45 | rozšíření | Rozšíření: interpretace grafu | I-9-1-01, I-9-1-04 | Vstup: 2 stejné datové sady, jeden graf se zkrácenou osou. Výstup: rozpoznání zkreslení. | Žák uvede 2 následky chybného grafu a opraví popis osy. |
+| H46 | rozšíření | Rozšíření: Scratch – klony | I-9-2-05 | Vstup: 1 objekt. Výstup: 5 klonů v různých pozicích bez nekonečné tvorby. | Test: po zastavení zůstane 5 klonů; po restartu původní klony zmizí. |
+| H47 | rozšíření | Rozšíření: zprávy mezi postavami | I-9-2-05 | Vstup: dvě postavy. Výstup: postava B reaguje na zprávu START od A. | Případ: START odešle jednou a reakce nastane jednou. |
+| H48 | rozšíření | Rozšíření: vlastní blok v Scratchi | I-9-2-05 | Vstup: čtyři shodné úseky. Výstup: vlastní blok s parametrem 5. | Test: vlastní blok s parametry 4 a 6 nakreslí správné tvary. |
+| H49 | rozšíření | Rozšíření: druhý algoritmus řešení | I-9-2-03 | Vstup: seřazení 5 čísel. Výstup: dva postupy a porovnání počtu kontrol. | Žák zdůvodní vhodnější postup pro 5 a 100 čísel. |
+| H50 | rozšíření | Rozšíření: vyhledávání v seřazeném seznamu | I-9-2-03 | Vstup: 1, 4, 7, 12, 20; hledané 12. Výstup: pozice 4. | Případ: po 2 kontrolách najde hodnotu 12 v binárně prohledaném seznamu. |
+| H51 | rozšíření | Rozšíření: textový dokument | I-9-4-02 | Vstup: nečleněný odstavec. Výstup: dokument s 3 nadpisy a automatickým obsahem. | Kontrola: dokument se otevře po přenosu a obsah odkazy na 3 nadpisy. |
+| H52 | rozšíření | Rozšíření: licence a citace zdrojů | I-9-4-02, I-9-4-05 | Vstup: 3 ukázky obrázků s licencemi. Výstup: 2 použitelné zdroje s citací. | Test: CC-BY je vybrán jen s uvedením autora; zcela nejasná licence je odmítnuta. |
+| H53 | rozšíření | Rozšíření: zvuk a video jako datový formát | I-9-1-02, I-9-4-02 | Vstup: 30 s nahrávky a dva formáty. Výstup: popis komprese a volba pro přenos. | Žák uvede rozdíl kvalita–velikost a soubor otevře lokálně. |
+| H54 | rozšíření | Rozšíření: data v mapě a jednoduchém schématu | I-9-1-03 | Vstup: 6 míst a 7 vztahů. Výstup: orientovaný nebo neorientovaný graf. | Test: graf má přesně 6 uzlů a 7 hran odpovídajících zadání. |
+| H55 | rozšíření | Rozšíření: kompletnost datového modelu | I-9-1-04 | Vstup: evidence s 2 chybějícími poli. Výstup: doplněná pole a zdůvodnění. | Kontrola: doplní identifikátor a stav bez osobních údajů. |
+| H56 | rozšíření | Rozšíření: tabulková evidence školní knihy | I-9-3-03 | Vstup: 8 fiktivních knih. Výstup: 5 polí a 2 pravidla záznamu. | Test: nečíselný rok je odmítnut a č. knihy je jedinečné. |
+| H57 | rozšíření | Rozšíření: ověření evidence | I-9-3-04 | Vstup: 3 testovací záznamy. Výstup: protokol platné–hraniční–chybné hodnoty. | Případ: prázdný název je odmítnut; běžný záznam přijat. |
+| H58 | rozšíření | Rozšíření: cloud a záloha bez nutnosti účtu | I-9-4-02, I-9-4-05 | Vstup: 3 soubory. Výstup: lokální kopie a plán zálohy. | Test: po simulovaném smazání se obnoví 3 ze 3 souborů; online účet není nutný. |
+| H59 | rozšíření | Rozšíření: typové závady a checklist | I-9-4-04 | Vstup: 4 závadové scénáře. Výstup: pořadí diagnózy bez zásahu do neznámého nastavení. | Test: u chybného zvuku žák zkontroluje kabel, hlasitost a správné zařízení. |
+| H60 | rozšíření | Rozšíření: mini IS pro výpůjčky | I-9-3-01, I-9-3-03 | Vstup: 3 role a 10 fiktivních záznamů. Výstup: schéma rolí, dat a práv. | Ověření: čtenář nesmí měnit celkovou evidenci. |
+| H61 | rozšíření | Rozšíření: Scratch – vlastní projekt A | I-9-2-05 | Vstup: zadání s 3 požadavky. Výstup: první funkční verze se vstupem a výstupem. | Test: všechny 3 požadavky jsou splněny ve dvojici pokusů. |
+| H62 | rozšíření | Rozšíření: projekt A – testování | I-9-2-06 | Vstup: 1 normální a 1 hraniční hodnota. Výstup: testovací tabulka a oprava. | Případ: prázdný vstup neshodí program. |
+| H63 | rozšíření | Rozšíření: projekt A – prezentace | I-9-2-05, I-9-4-02 | Vstup: funkční projekt. Výstup: demonstrace a uložený soubor. | Kontrola: projekt lze otevřít bez přihlášení a autor popíše algoritmus. |
+| H64 | rozšíření | Rozšíření: datový projekt B – sběr | I-9-1-03, I-9-3-03 | Vstup: zadání 12 fiktivních měření. Výstup: tabulka 4 polí bez osobních údajů. | Ověření: 12 řádků, jeden typ dat v každém sloupci. |
+| H65 | rozšíření | Rozšíření: datový projekt B – výpočty | I-9-3-02 | Vstup: 12 hodnot. Výstup: průměr, minimum, maximum a filtr. | Testovací výpočet je ručně ověřen aspoň pro 2 záznamy. |
+| H66 | rozšíření | Rozšíření: datový projekt B – graf | I-9-3-02, I-9-1-04 | Vstup: výsledky z H65. Výstup: jeden vhodný graf se závěrem. | Ověření: nadpis, osy a jednotky odpovídají datům. |
+| H67 | rozšíření | Rozšíření: datový projekt B – kontrola kvality | I-9-1-04, I-9-3-04 | Vstup: tabulka s jedním chybným záznamem. Výstup: chyba nalezena a pravidlo opraveno. | Případ: hodnota 500 v rozsahu 0–100 je odmítnuta. |
+| H68 | rozšíření | Rozšíření: opakování algoritmů | I-9-2-01 až I-9-2-06 | Vstup: 4 krátké úlohy. Výstup: diagram, bloky, test a oprava. | Úspěch: alespoň 3 ze 4 úloh správně. |
+| H69 | rozšíření | Rozšíření: T3 a obhajoba výstupu | I-9-3-02, I-9-2-06 | Vstup: tabulka, graf a kratší program. Výstup: řešení a vysvětlení jednoho rozhodnutí. | Kontrola: výstupy odpovídají konkrétním vstupům a bez servisních účtů. |
+| H70 | rozšíření | Rozšíření: závěrečný offline projekt a reflexe | I-9-1-04, I-9-2-06, I-9-4-05 | Vstup: projektový soubor a checklist. Výstup: archiv, 3 testy a reflexe. | Případ: po znovuotevření běží 3 testy; žák popíše 1 bezpečnostní a 1 vývojovou poučku. |
+
+**Kontrola posloupnosti:** 70 řádků; H1–H35 povinně, H36–H70 rozšíření; žádné H0/H27b ani globální číslování.

@@ -1,14 +1,16 @@
 # PŘÍPRAVA NA VYUČOVACÍ HODINU
 
+> **Zařazení:** propedeutika nebo rozšíření. V použitých osnovách je lineární funkce zařazena do 9. ročníku; tato příprava není součástí povinné sekvence H1–H140 8. ročníku.
+
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
-| Matematika | 8. ročník | Lineární funkce | H12 |
+| Matematika | 9. ročník | Lineární funkce | Mimo H1–H140 |
 
 | Dotace | Cíle | RVP kód | Metody | Pomůcky |
 |---:|---|---|---|---|
 | 45 minut | - Žák zná tvar lineární funkce y = kx + q.
 - Žák umí určit směrnici k a posun q z grafu a z dvojice bodů.
-- Žák umí najít průsečík dvou lineárních funkcí. | M-8-1-01 | výklad, práce s grafem, skupinová a samostatná práce | tabule, grafický papír, pravítko, kalkulačka, SÚ |
+- Žák umí najít průsečík dvou lineárních funkcí. | M-9-2-04 | výklad, práce s grafem, skupinová a samostatná práce | tabule, grafický papír, pravítko, kalkulačka, SÚ |
 
 ---
 

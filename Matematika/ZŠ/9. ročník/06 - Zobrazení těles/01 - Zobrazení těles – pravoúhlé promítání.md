@@ -1,5 +1,11 @@
 # PŘÍPRAVA NA VYUČOVACÍ HODINU – MATEMATIKA
 
+
+> **Návaznost na tematický plán:** H90–H111 · povinná část
+> **RVP/ŠVP:** M-9-3-12; ŠVP 9. GRP – zobrazení těles. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
+
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
 | Matematika | 9. ročník | Zobrazení těles v rovině | H53 |
@@ -33,3 +39,4 @@ Načrtni válec, kužel a kouli. U kužele vyznač poloměr podstavy a výšku; 
 ## SHRNUTÍ A REFLEXE (40–45 min)
 SVP: předrýsovaná podstava a krokovaná instrukce.
 Nadaní: načrtni těleso složené z válce a polokoule a popiš viditelné hraniční prvky.
+

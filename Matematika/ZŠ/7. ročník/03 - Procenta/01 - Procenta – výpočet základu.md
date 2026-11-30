@@ -1,4 +1,10 @@
 # Příprava na hodinu – Procenta: výpočet základu
+
+
+> **Návaznost na tematický plán:** H41–H62 · povinná část
+> **RVP/ŠVP:** M-9-1-06; ŠVP 7. ČaP – procenta. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 7. ročník | Příprava č. 02
 
 ---
@@ -149,3 +155,4 @@ SÚ str. 45, č. 1–6 (výpočet základu)
 **Co příště změním:**
 
 **Upozornění pro příští hodinu** (typy úloh, které dělaly problémy):
+

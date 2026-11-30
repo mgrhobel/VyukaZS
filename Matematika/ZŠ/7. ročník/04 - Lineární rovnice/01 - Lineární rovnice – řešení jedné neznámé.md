@@ -1,4 +1,10 @@
 # Příprava na hodinu – Lineární rovnice s jednou neznámou
+
+
+> **Návaznost na tematický plán:** rozšíření/cílený přesah do 8. ročníku · ROZŠÍŘENÍ – mimo povinnou sekvenci 7. ročníku
+> **RVP/ŠVP:** ŠVP zařazuje rovnice do 8. ročníku. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 7. ročník | Příprava č. 13
 
 ---
@@ -207,3 +213,4 @@ Vyřeš rovnici a ověř výsledek:
 | Časové zvládnutí | /5 |
 | Zapojení žáků | /5 |
 | Srozumitelnost výkladu | /5 |
+

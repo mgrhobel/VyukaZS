@@ -1,4 +1,10 @@
 # Příprava na hodinu – Příprava na JPZ / CERMAT
+
+
+> **Návaznost na tematický plán:** H125–H131 · JPZ blok, neobsahuje nový povinný výstup
+> **RVP/ŠVP:** syntéza povinných RVP výstupů; CERMAT jen H131. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 9. ročník | Příprava č. 22
 
 ---
@@ -226,3 +232,4 @@ Typické chyby žáků: _________________________________
 | Přijímačky.cz | prijimacky.cz – interaktivní procvičování |
 | Didaktické testy – rozbory | youtube.com (search: „JPZ matematika rozbor") |
 | Cvičení po tématech | khanova-skola.cz |
+

@@ -1,455 +1,152 @@
-# Matematika 9. ročník – Sekvence hodin
-## Co učit kterou hodinu – celý školní rok
-
-**Hodinová dotace:** 4 h/týden · ~35 týdnů · ~140 hodin  
-**Učebnice:** Prometheus – Matematika 9 + Sbírka úloh (SÚ) + testy JPZ z cermat.cz
-
-> ⚠️ **9. ročník:** Nová látka do konce února, od března převaha přípravy na JPZ.
-
----
-
-## TÝDNY 1–3 – Lomené výrazy (14 hodin)
-
-### H1 – Diagnostika + Lomené výrazy: úvod
-**Diagnostická písemka:**
-```
-1. Vyřeš soustavu: 2x+3y=11; x−y=3
-2. Rozlož: a) x²−9   b) x²+6x+9   c) 3x²−12x
-3. Procentní: Zboží zdražilo o 20 % na 840 Kč. Původní cena?
-4. Pravděpodobnost: Hod 2 kostkami. P(součet = 7)?
-5. Válec r=5 cm, v=8 cm: povrch a objem.
-```
-
-**Lomené výrazy – úvod:**
-```
-Lomený výraz: a/b kde b je výraz s proměnnou
-Podmínka existence: b ≠ 0
-
-(x+2)/(x−3): definováno pro x ≠ 3
-(x+1)/(x²−4) = (x+1)/((x+2)(x−2)): def. pro x ≠ 2 a x ≠ −2
-```
-
----
-
-### H2 – Krácení lomených výrazů
-```
-KLÍČ: Nejdříve ROZLOŽIT čitatel i jmenovatel na součin, pak zkrátit!
-
-(x²−9)/(x+3) = (x+3)(x−3)/(x+3) = x−3  (x ≠ −3)
-
-(6x²−4x)/(2x) = 2x(3x−2)/(2x) = 3x−2  (x ≠ 0)
-
-(x²−x−6)/(x²+x−2):
-  Čitatel: x²−x−6 = (x−3)(x+2)
-  Jmenovatel: x²+x−2 = (x+1)(x−2)  ← tyto nelze zkrátit → výsledek je zlomek
-```
-
-**DÚ:** SÚ str. 5, č. 1–12
-
----
-
-### H3 – Rozšiřování lomených výrazů + Sčítání a odčítání
-```
-Sčítání: převést na společného jmenovatele (NSN výrazů)
-
-1/x + 2/(x+1) = (x+1)/(x(x+1)) + 2x/(x(x+1)) = (x+1+2x)/(x(x+1)) = (3x+1)/(x(x+1))
-
-3/(x−2) − 1/(x+2) = 3(x+2)/((x−2)(x+2)) − (x−2)/((x−2)(x+2))
-                   = (3x+6 − x+2) / ((x−2)(x+2))
-                   = (2x+8) / (x²−4)
-                   = 2(x+4) / (x²−4)
-```
-
-**DÚ:** SÚ str. 6, č. 13–24
-
----
-
-### H4–H5 – Násobení, dělení a smíšené příklady
-```
-(a/b) × (c/d) = ac/bd
-(a/b) ÷ (c/d) = (a/b) × (d/c) = ad/bc
-
-(x²−4)/(x+1) × (x+1)/(x−2) = (x+2)(x−2)/(x+1) × (x+1)/(x−2) = x+2
-```
-
-### H6 – Písemka č. 1 – Lomené výrazy
-```
-1. (2 b) Urči podmínky existence: (3x−1)/(x²−5x+6)
-2. (4 b) Zkrať: a) (x²−16)/(x+4)   b) (2x²+6x)/(x²−9)
-3. (4 b) Vypočítej:
-   a) 2/x + 3/(x+1)
-   b) 4/(x−3) − 2/(x+3)
-4. (4 b) Vypočítej:
-   a) (x+2)/(x−1) × (x²−1)/(x+2)
-   b) (x²−4)/(x+1) ÷ (x−2)/((x+1)²)
-5. (2 b) Zjednodušši: (x+3)/(x²+5x+6) × (x+2)/(x−1)
-Max. 16 b.
-```
-
----
-
-## TÝDNY 4–6 – Kvadratické rovnice (18 hodin)
-
-### H7 – Kvadratická rovnice: definice a neúplné typy
-```
-Kvadratická rovnice: ax² + bx + c = 0  (a ≠ 0)
-Typy:
-  Neúplná typ 1: ax² = 0  → x = 0
-  Neúplná typ 2: ax² + c = 0 → x² = −c/a → x = ±√(−c/a) (nutno −c/a ≥ 0)
-  Neúplná typ 3: ax² + bx = 0 → x(ax + b) = 0 → x = 0 nebo x = −b/a
-  Úplná: ax² + bx + c = 0 → diskriminant
-
-Příklady neúplných:
-3x² − 48 = 0 → x² = 16 → x = ±4
-2x² + 3x = 0 → x(2x+3) = 0 → x = 0 nebo x = −3/2
-```
-
-**DÚ:** SÚ str. 20, č. 1–10
-
----
-
-### H8 – Diskriminant a vzorec pro kořeny
-```
-Diskriminant: D = b² − 4ac
-
-D > 0: dva různé reálné kořeny  x₁,₂ = (−b ± √D) / (2a)
-D = 0: jeden dvojnásobný kořen  x₁ = x₂ = −b / (2a)
-D < 0: žádný reálný kořen
-
-Příklad: 2x² − 5x + 3 = 0
-D = 25 − 4×2×3 = 25 − 24 = 1
-x₁ = (5 + 1) / 4 = 6/4 = 3/2
-x₂ = (5 − 1) / 4 = 4/4 = 1
-Ověření: 2×(3/2)² − 5×(3/2) + 3 = 9/2 − 15/2 + 3 = 0 ✓
-```
-
-**DÚ:** SÚ str. 21, č. 11–20
-
----
-
-### H9 – Cvičení: kvadratické rovnice všech typů
-```
-10 rovnic stupňující obtížnosti:
-1. x² − 9 = 0                    → x = ±3
-2. 3x² + 12 = 0                  → D < 0, žádné řešení
-3. 5x² − 3x = 0                  → x = 0 nebo x = 3/5
-4. x² − 5x + 6 = 0               → (x−2)(x−3)=0 → x=2, x=3
-5. 2x² + 7x + 3 = 0              → D = 49−24 = 25; x=−1/2, x=−3
-6. x² − 4x + 4 = 0               → D = 0; x₁=x₂=2
-7. 3x² − 2x + 5 = 0              → D = 4−60 < 0; ∅
-8. (x+1)(x−3) = 5                → x²−2x−3 = 5 → x²−2x−8 = 0 → x=4, x=−2
-9. x/2 + 3/x = 2 (× 2x)         → x² + 6 = 4x → x²−4x+6=0 → D<0 → ∅
-10. (x−2)² = 3x − 2              → x²−4x+4 = 3x−2 → x²−7x+6=0 → x=1, x=6
-```
-
----
-
-### H10–H11 – Ověření kořenů a slovní úlohy
-
-**H10 – Ověření kořenů dosazením:**
-```
-Kořeny vždy ověřujeme dosazením zpět do původní rovnice.
-Příklad: x² − 5x + 6 = 0, kořeny x=2 a x=3
-  Ověření x=2: 4 − 10 + 6 = 0 ✓
-  Ověření x=3: 9 − 15 + 6 = 0 ✓
-
-Procvičení – ověřte dosazením:
-  1. x²−7x+10=0; x₁=2, x₂=5
-  2. 2x²−5x−3=0; x₁=3, x₂=−1/2
-  3. x²+4x+4=0; x₁=x₂=−2
-```
-
-> 📎 *Pokročilé vlastnosti kořenů (Viètovy vzorce): viz složka Střední Škola/.*
-
-**H11 – Slovní úlohy vedoucí na kvadratické rovnice:**
-```
-Typ 1 – Geometrický: Obdélník má obvod 36 cm. Obsah 80 cm². Rozměry?
-  2(a+b) = 36 → a+b = 18 → b = 18−a
-  a × (18−a) = 80 → 18a − a² = 80 → a² − 18a + 80 = 0
-  D = 324 − 320 = 4; a = (18±2)/2 → a=10 nebo a=8 → strany 10 cm a 8 cm ✓
-
-Typ 2 – Pohybový: Vlak ujel 240 km. Kdybychom zvýšili rychlost o 20 km/h, 
-                  trvalo by to o 1 hodinu méně. Původní rychlost?
-  t = 240/v; t−1 = 240/(v+20) → 240/v − 240/(v+20) = 1
-  → rovnice vede na v² + 20v − 4800 = 0 → v = 60 km/h
-```
-
----
-
-### H12 – Písemka č. 2 – Kvadratické rovnice
-```
-1. Vyřeš: a) 4x² − 100 = 0   b) 3x² + 5x = 0   c) x² − 6x + 9 = 0
-2. Vyřeš (diskriminant): a) 2x² − 7x + 3 = 0   b) x² + 3x + 5 = 0
-3. Kořeny jsou 5 a −2. Napiš rovnici x² + bx + c = 0. *(Nápověda: (x−5)(x+2)=0)*
-4. Slovní: Zahrada ve tvaru obdélníku má obvod 40 m a obsah 96 m². 
-           Jaké jsou rozměry zahrady?
-5. Slovní: Číslo zvětšíme o 3. Součin původního a zvětšeného čísla je 88. 
-           Jaké je původní číslo?
-Max. 18 b.
-```
-
----
-
-## TÝDNY 7–8 – Kvadratická funkce (10 hodin)
-
-### H13 – Funkce y = ax²
-```
-a > 0: parabola otevřená nahoru (∪); vrchol V = [0, 0]
-a < 0: parabola otevřená dolů (∩)
-|a| větší: parabola užší; |a| menší: parabola širší
-
-Tabulka pro y = x²:
-x: −3, −2, −1, 0, 1, 2, 3
-y:  9,  4,  1, 0, 1, 4, 9
-```
-
----
-
-### H14 – Funkce y = a(x − m)² + n  (vrcholový tvar)
-```
-Vrchol: V = [m, n]; osa souměrnosti: x = m
-
-y = 2(x − 3)² + 1: V = [3, 1]; osa: x = 3; otevřena nahoru (a=2>0)
-y = −(x + 2)² + 5: V = [−2, 5]; osa: x = −2; otevřena dolů (a=−1<0)
-```
-
----
-
-### H15 – Obecný tvar ↔ vrcholový tvar
-```
-y = x² − 6x + 5 → doplnění na čtverec:
-  y = (x² − 6x + 9) − 9 + 5
-  y = (x − 3)² − 4  → V = [3, −4]
-
-Alternativně: m = −b/(2a) = 6/2 = 3; n = f(3) = 9−18+5 = −4 → V = [3,−4]
-```
-
----
-
-### H16 – Průsečíky paraboly s osami + vlastnosti
-```
-Průsečík s osou y: x=0 → y = c → bod [0, c]
-Průsečíky s osou x: y=0 → ax²+bx+c=0 → diskriminant → nulové body
-
-y = x² − 4x + 3:
-  S osou y: [0, 3]
-  S osou x: x²−4x+3=0 → (x−1)(x−3)=0 → [1,0] a [3,0]
-  Vrchol: m=2, n=−1 → V=[2,−1]
-```
-
----
-
-## TÝDNY 9–10 – Podobnost trojúhelníků (12 hodin)
-
-### H17 – Podobnost: definice a koeficient
-```
-Dva trojúhelníky jsou podobné (△ABC ~ △DEF), pokud:
-1. Jejich úhly jsou shodné (stejné úhly)
-2. Poměry odpovídajících stran jsou stejné (koeficient podobnosti k)
-
-k = DE/AB = EF/BC = DF/AC
-```
-
-### H18 – Věty o podobnosti
-```
-Věty (analogie ke shodnosti, ale méně dat potřeba):
-ss: poměry dvou stran jsou stejné A jimi sevřený úhel je shodný
-uu: dva úhly jsou shodné (třetí je pak automaticky také)
-sss: poměry všech tří stran jsou stejné
-
-Pozor: uu stačí! (třetí úhel je dán jako 180° − α − β)
-```
-
-### H19–H20 – Výpočty ze podobnosti
-```
-△ABC ~ △DEF, k = 3/2
-AB = 6 cm → DE = 6 × 3/2 = 9 cm
-Obsah: Poměr obsahů = k² = 9/4
-
-Praktická úloha: Výška stromu pomocí stínu.
-Stín stromu = 8 m; stín tyče 2 m (výška tyče 1,5 m)
-Výška stromu / 1,5 = 8 / 2 → výška = 6 m
-```
-
-### H21 – Podobnost a Thaletova věta
-```
-Thaletova věta: Přímky rovnoběžné s podstavou trojúhelníku dělí boční strany v shodném poměru.
-
-Využití: výpočet neznámé délky z rovnoběžných řezů
-```
-
----
-
-## TÝDNY 11–12 – Trigonometrie pravoúhlého trojúhelníku (12 hodin)
-
-### H22 – Sin, cos, tan: definice
-```
-V pravoúhlém trojúhelníku (pravý úhel u vrcholu C):
-  sin α = protilehlá odvěsna / přepona = a / c
-  cos α = přilehlá odvěsna / přepona  = b / c
-  tan α = protilehlá / přilehlá       = a / b
-
-Mnemotechnika: SOH-CAH-TOA (anglicky)
-  Sin = Opposite/Hypotenuse
-  Cos = Adjacent/Hypotenuse  
-  Tan = Opposite/Adjacent
-```
-
-### H23 – Výpočty stran z úhlu
-```
-Příklad: α = 35°, přepona c = 10 cm. Najdi a a b.
-  sin 35° = a/10 → a = 10 × sin 35° ≈ 10 × 0,574 = 5,74 cm
-  cos 35° = b/10 → b = 10 × cos 35° ≈ 10 × 0,819 = 8,19 cm
-
-Tabulky nebo kalkulačka (v JPZ jsou tabulky povoleny!)
-```
-
-### H24 – Výpočty úhlů ze stran
-```
-Příklad: a = 6 cm, c = 10 cm. Najdi α.
-  sin α = 6/10 = 0,6 → α = arcsin(0,6) ≈ 36,87° ≈ 37°
-
-Goniometrická tabulka: hledáme hodnotu 0,6 ve sloupci sin → odečteme úhel
-```
-
-### H25–H26 – Aplikace trigonometrie
-```
-Úloha 1 (výška objektu): Pozorovatel ve vzdálenosti 50 m od budovy vidí střechu pod 
-  úhlem 40° nad horizontem (a očima 1,7 m nad zemí).
-  tan 40° = výška_nad_očima / 50
-  výška_nad_očima = 50 × tan 40° ≈ 42 m → celková výška ≈ 43,7 m
-
-Úloha 2 (sklon svahu): Silnice překonává výškový rozdíl 120 m na délce 900 m.
-  sin α = 120/900 = 2/15 → α ≈ 7,7°
-```
-
-### H27 – Písemka č. 3 – Trigonometrie + Podobnost
-```
-1. V pravoúhlém △ je α = 52°, přepona c = 15 cm. Urči a, b.
-2. V pravoúhlém △ je a = 8, b = 15. Urči c, α, β.
-3. △ABC ~ △DEF, k = 5/3. AB = 9, AC = 12. Urči DE a DF.
-4. Strom vrhá stín 6 m. Ve stejnou dobu tyč 1,2 m vrhá stín 0,8 m. Výška stromu?
-5. Vzdálenost A–B je 120 m (vodorovně). Z A vidíme vrchol kopce B pod úhlem 28°.
-   Výška kopce? (tan 28° ≈ 0,532)
-```
-
----
-
-## TÝDNY 13–35 – Příprava na JPZ + zbylá témata
-
-### H28–H30 – Pravděpodobnost
-
-🧩 **PT: OSV · VDO** – Osobnostní a sociální výchova: kvantifikace rizika a nejistoty pomáhá žákům racionálně rozhodovat v osobním životě; VDO: porozumění pravděpodobnosti je klíčové pro kritické čtení volebních průzkumů a mediálních předpovědí.
-
-```
-Základní pravděpodobnost: P(A) = |A| / |Ω|
-  |A| = počet příznivých výsledků
-  |Ω| = celkový počet možných výsledků
-
-Pravidlo součtu: A nebo B (disjunktní jevy)
-  P(A∪B) = P(A) + P(B)
-  Příklad: hod kostkou, P(1 nebo 6) = 1/6 + 1/6 = 2/6 = 1/3
-
-Pravidlo součinu: A a B (nezávislé jevy)
-  P(A∩B) = P(A) × P(B)
-  Příklad: hod dvěma kostkami, P(obě sudé) = 3/6 × 3/6 = 1/4
-
-Opak jevu: P(Ā) = 1 − P(A)
-  Příklad: P(aspoň jeden šestka) = 1 − P(žádná šestka) = 1 − (5/6)²
-
-Geometrická pravděpodobnost (přehled):
-  P = plocha příznivé oblasti / celková plocha
-```
-
-> 📎 *Permutace (n!) a kombinace C(n,k): viz složka Střední Škola/ – jsou součástí SŠ výuky.*
-
-### H31 – Statistika: shrnutí a datová analýza
-
-🧩 **PT: MV · VMEGS** – Mediální výchova: žáci identifikují, jak média vizuálně manipulují s daty (ořezaná osa Y, chybná škála, 3D efekty); VMEGS: interpretace dat v globálním kontextu (mezinárodní srovnávací tabulky, grafy z EU institucí).
-
-```
-Opakování: průměr, medián, modus, variační rozpětí
-Relativní četnost; histogram
-Čtení a interpretace dat z grafů (pro JPZ klíčové!)
-```
-
----
-
-#### 🧩 PT aktivita – Mediální výchova: „Klamavé grafy v médiích" (MV)
-
-**Cíl:** Žáci kriticky analyzují skutečné nebo modelové mediální grafy, identifikují zkreslení a navrhují korektní alternativu.
-
-**Průběh (45 min):**
-1. (10 min) Ukázka „špatných grafů" (promítnout nebo tisknout):
-   - **Graf A:** Sloupcový graf s osou Y začínající na 95 místo 0 – zdánlivě dramatický pokles
-   - **Graf B:** Koláčový graf s 3D perspektivou – vzdálený výsek vypadá větší
-   - **Graf C:** Čárový graf – dvě osy Y s různou škálou, zdánlivá korelace
-   - **Graf D:** Průměr prezentovaný bez mediánu (velmi nerovnoměrné rozložení)
-2. (15 min) Skupinová analýza – každá skupina dostane jeden graf:
-   - Popiš, co graf „říká" na první pohled
-   - Najdi zkreslení (co je špatně?)
-   - Jak by měl graf vypadat správně?
-3. (10 min) Prezentace – každá skupina představí závěr
-4. (10 min) Vlastní tvorba – žáci nakreslí korektní verzi svého grafu na papír
-
-**Výstup:** „Správný" graf nakreslený žáky + věta vysvětlující zkreslení v originálu.
-
----
-
-## PŘÍPRAVA NA JPZ – Sekvence (H32–H80, tj. ~50 hodin = od března)
-
-### Blok 1 – Čísla a výpočty (8 h)
-- H32: Přirozená čísla, dělitelnost, NSD, NSN – rychloopakovací test
-- H33: Celá čísla, zlomky, desetinná čísla – cvičení
-- H34: Procenta, promile, jednoduché úrokování – JPZ příklady
-- H35: Poměr, úměrnosti – JPZ příklady
-- H36–H37: Smíšené příklady z čísla; výběr JPZ testových úloh
-- H38: Mini test č. 1 (25 min) + rozbor
-
-### Blok 2 – Rovnice a funkce (8 h)
-- H39: Lineární rovnice (i s lomenými výrazy) – rychloopakovací
-- H40: Soustava rovnic – procvičení nejčastějších typů v JPZ
-- H41: Kvadratické rovnice – rychloopakovací + JPZ typy
-- H42: Grafy funkcí (lin., kvadr.) – čtení z grafu v JPZ
-- H43–H44: Smíšené úlohy s rovnicemi a funkcemi
-- H45: Mini test č. 2 + rozbor
-
-### Blok 3 – Geometrie rovinná (8 h)
-- H46: Trojúhelník (úhly, věty o shodnosti, obsah, obvod) – JPZ
-- H47: Čtyřúhelníky, kruh – JPZ příklady
-- H48: Pythagorova věta – aplikace v JPZ
-- H49: Podobnost, trigonometrie – JPZ příklady
-- H50–H51: Smíšené JPZ úlohy z geometrie
-- H52: Mini test č. 3 + rozbor
-
-### Blok 4 – Tělesa (6 h)
-- H53: Hranol, jehlan – JPZ příklady
-- H54: Válec, kužel, koule – JPZ příklady
-- H55–H56: Kombinované slovní úlohy s tělesy
-- H57: Mini test č. 4 + rozbor
-
-### Blok 5 – Celé JPZ testy (10 h)
-- H58–H59: JPZ test 2022 (50 min) + rozbor chyb
-- H60–H61: JPZ test 2023 (50 min) + rozbor chyb
-- H62–H63: JPZ test 2024 (50 min) + rozbor chyb
-- H64–H66: Procvičení nejhůře zvládnutých oblastí dle výsledků
-- H67: Strategie zkoušky (jak číst zadání, odhadovat, kontrolovat čas)
-
-### H68–H75 – Závěrečné opakování a slovní úlohy
-- Kombinované slovní úlohy; slovní úlohy s vícekrokovým řešením
-- Procvičování slabých míst konkrétní třídy
-
-### H76 – Závěrečná písemka (celý rok)
-### H77–H80 – Motivační a obohacující hodiny
-
----
-
-## NÁPADY NA PROCVIČOVÁNÍ – 9. ROČNÍK
-
-| Aktivita | Téma | Popis |
-|---|---|---|
-| **JPZ simulace** | JPZ | Celý test v reálném čase, pak rozbor |
-| **Chyba hledej** | Vše | Na tabuli je příklad s chybou; žáci ji najdou a opraví |
-| **Reverzní výuka** | Kvadr. rovnice | Žáci připraví příklad + řešení pro spolužáka |
-| **Fotografie + trigonometrie** | Trigonometrie | Zvýšení budovy na fotce + reálná vzdálenost → výpočet výšky |
-| **Excel analýza dat** | Statistika | Reálná data (počasí, ceny), výpočet průměru, medián, grafy |
+# Matematika – 9. ročník ZŠ
+## Sekvence H1–H140
+
+**Dotace:** 4 h/týden, 140 h · každá položka H odpovídá jedné vyučovací hodině (45 min).
+**Podklad:** RVP ZV 2023 a konkrétní řádky M_osnovy.md použití ŠVP 4. ZŠ; Prometheus a SÚ jsou uváděny pouze orientačně, protože nebylo ověřeno vydání.
+Kvadratické rovnice/funkce, systematická trigonometrie a kombinatorika nejsou v použitém ŠVP povinné a jsou označeny jako rozšíření. JPZ blok je součást pouze H125–H131; CERMAT formát používá jen tato simulace.
+
+| H | Téma a pozorovatelný výstup | RVP / ŠVP | Ověření cíle (výstup žáka) | DÚ |
+|---:|---|---|---|---|
+| H1 | **Diagnostika číselných oborů** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H2 | **Přirozená, celá, racionální a reálná čísla** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H3 | **Odhad výsledku** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H4 | **Kalkulačka jako kontrola** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H5 | **Finanční procenta** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H6 | **Jednoduchý úrok** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H7 | **Sleva a zdražení** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H8 | **Měnový kurz** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H9 | **Složitá slovní úloha s procenty** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H10 | **Diagnostika číselných oborů – opakování/prohloubení 2** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H11 | **Přirozená, celá, racionální a reálná čísla – opakování/prohloubení 2** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H12 | **Odhad výsledku – opakování/prohloubení 2** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H13 | **Kalkulačka jako kontrola – opakování/prohloubení 2** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H14 | **Finanční procenta – opakování/prohloubení 2** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H15 | **Jednoduchý úrok – opakování/prohloubení 2** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | 12 000 Kč po slevě 15 %=10 200 Kč; úrok 20 000 Kč při 3 % p.a. za 2 roky=1 200 Kč. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H16 | **T1 – finanční matematika a číselné obory (20 b)** — zařadí číslo, účelně odhadne výsledek a vyřeší finanční situaci | M-9-1-01, M-9-1-02, M-9-1-06; ŠVP: 9. roč. ČaP, číselné obory a finanční matematika | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: SÚ str. 3, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H17 | **Lomený výraz: podmínka existence** — určí zakázanou hodnotu z původního jmenovatele a zachová ji po krácení | M-9-1-07; ŠVP: 9. roč. ČaP 9-1-04, lomený výraz a podmínky řešitelnosti | (x²−9)/(x+3)=x−3 pro x≠−3; po krácení zůstává x≠−3. | DÚ: podmínky pro (x²−4)/(x−2) a 7/(x+1); výsledky x≠2 a x≠−1. |
+| H18 | **Podmínka existence** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H19 | **Krácení lomeného výrazu** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H20 | **Rozšiřování lomeného výrazu** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H21 | **Sčítání a odčítání lomených výrazů** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H22 | **Násobení lomených výrazů** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H23 | **Dělení lomených výrazů** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H24 | **Rovnice s neznámou ve jmenovateli** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H25 | **Kontrola zakázaných hodnot** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H26 | **Slovní úloha vedoucí k lomené rovnici** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H27 | **Lomený výraz – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H28 | **Podmínka existence – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H29 | **Krácení lomeného výrazu – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H30 | **Rozšiřování lomeného výrazu – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H31 | **Sčítání a odčítání lomených výrazů – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H32 | **Násobení lomených výrazů – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H33 | **Dělení lomených výrazů – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H34 | **Rovnice s neznámou ve jmenovateli – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H35 | **Kontrola zakázaných hodnot – opakování/prohloubení 2** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | (x²−9)/(x+3)=x−3, x≠−3; 2/(x−1)=1 má kořen x=3 a podmínku x≠1. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H36 | **T2 – lomené výrazy a rovnice se jmenovatelem (25 b)** — upraví lomený výraz a vyřeší rovnici s vyloučením neplatných kořenů | M-9-1-04, M-9-1-08; ŠVP: 9. roč. ČaP, lomené výrazy a rovnice | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: SÚ str. 18, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H37 | **Soustava lineárních rovnic substitucí** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H38 | **Soustava lineárních rovnic sčítací metodou** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H39 | **Slovní úloha na dvě neznámé** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H40 | **Společná práce a pohyb** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H41 | **Lineární rovnice a soustavy v syntetické úloze** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H42 | **Kontrola řešení dosazením** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H43 | **Soustava lineárních rovnic substitucí – opakování/prohloubení 2** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H44 | **Soustava lineárních rovnic sčítací metodou – opakování/prohloubení 2** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H45 | **Slovní úloha na dvě neznámé – opakování/prohloubení 2** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H46 | **Společná práce a pohyb – opakování/prohloubení 2** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H47 | **Lineární rovnice a soustavy v syntetické úloze – opakování/prohloubení 2** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H48 | **Kontrola řešení dosazením – opakování/prohloubení 2** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H49 | **Soustava lineárních rovnic substitucí – opakování/prohloubení 3** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H50 | **Soustava lineárních rovnic sčítací metodou – opakování/prohloubení 3** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H51 | **Slovní úloha na dvě neznámé – opakování/prohloubení 3** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H52 | **Společná práce a pohyb – opakování/prohloubení 3** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | 2x+y=7, x−y=2 → x=3, y=1; dosazení potvrdí obě rovnice. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H53 | **T3 – soustavy rovnic (20 b)** — sestaví a vyřeší soustavu dvou lineárních rovnic a provede zkoušku | M-9-1-08; ŠVP: 9. roč. ČaP, soustavy rovnic | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: SÚ str. 36, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H54 | **Soustava souřadnic** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H55 | **Funkce a tabulka** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H56 | **Definiční obor a obor hodnot** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H57 | **Předpis lineární funkce** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H58 | **Směrnice a průsečíky** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H59 | **Graf lineární funkce** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H60 | **Přímá úměrnost jako funkce** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H61 | **Nepřímá úměrnost** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H62 | **Matematizace reálné situace** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H63 | **Čtení grafu** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H64 | **Soustava souřadnic – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H65 | **Funkce a tabulka – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H66 | **Definiční obor a obor hodnot – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H67 | **Předpis lineární funkce – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H68 | **Směrnice a průsečíky – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H69 | **Graf lineární funkce – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H70 | **Přímá úměrnost jako funkce – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H71 | **Nepřímá úměrnost – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H72 | **Matematizace reálné situace – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H73 | **Čtení grafu – opakování/prohloubení 2** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H74 | **Soustava souřadnic – opakování/prohloubení 3** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H75 | **Funkce a tabulka – opakování/prohloubení 3** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | y=2x−4: průsečíky [2;0], [0;−4]; y(3)=2; graf má správnou směrnici. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H76 | **T4 – funkce (20 b)** — přepne mezi tabulkou, rovnicí a grafem a vyhodnotí reálnou situaci | M-9-2-04, M-9-2-05; ŠVP: 9. roč. ZaPrD, funkce a nepřímá úměrnost | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: SÚ str. 52, č. 1–7 (orientační SÚ, bez ověřeného vydání). |
+| H77 | **Statistický soubor** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H78 | **Četnost a relativní četnost** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H79 | **Aritmetický průměr, medián a modus** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H80 | **Statistické šetření** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H81 | **Sloupcový a kruhový diagram** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H82 | **Kritické čtení grafu** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H83 | **Vyhodnocení závěru z dat** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H84 | **Statistický soubor – opakování/prohloubení 2** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H85 | **Četnost a relativní četnost – opakování/prohloubení 2** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H86 | **Aritmetický průměr, medián a modus – opakování/prohloubení 2** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H87 | **Statistické šetření – opakování/prohloubení 2** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H88 | **Sloupcový a kruhový diagram – opakování/prohloubení 2** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Pro 2,4,4,5,10: průměr 5, medián 4, modus 4; graf popsaný jednotkami. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H89 | **T5 – statistika (20 b)** — navrhne šetření, zpracuje data a obhájí výběr ukazatele | M-9-2-01; ŠVP: 9. roč. ZaPrD, statistika | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: SÚ str. 67, č. 1–5 (orientační SÚ, bez ověřeného vydání). |
+| H90 | **Jehlan – vlastnosti** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H91 | **Síť jehlanu** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H92 | **Zobrazení jehlanu** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H93 | **Povrch a objem jehlanu** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H94 | **Kužel – vlastnosti** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H95 | **Síť a zobrazení kuželu** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H96 | **Povrch a objem kuželu** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H97 | **Koule – povrch a objem** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H98 | **Kombinovaná úloha s tělesem** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H99 | **Jehlan – vlastnosti – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H100 | **Síť jehlanu – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H101 | **Zobrazení jehlanu – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H102 | **Povrch a objem jehlanu – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H103 | **Kužel – vlastnosti – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H104 | **Síť a zobrazení kuželu – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H105 | **Povrch a objem kuželu – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H106 | **Koule – povrch a objem – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H107 | **Kombinovaná úloha s tělesem – opakování/prohloubení 2** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H108 | **Jehlan – vlastnosti – opakování/prohloubení 3** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H109 | **Síť jehlanu – opakování/prohloubení 3** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H110 | **Zobrazení jehlanu – opakování/prohloubení 3** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Jehlan S=25 cm², v=6 cm: V=50 cm³; koule r=3 cm: V≈113,04 cm³. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H111 | **T6 – jehlan, kužel a koule (20 b)** — sestrojí síť/náčrt a vypočítá povrch nebo objem s jednotkou | M-9-3-09, M-9-3-10, M-9-3-11, M-9-3-12; ŠVP: 9. roč. GRP, jehlan, kužel, koule | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: SÚ str. 82, č. 1–6 (orientační SÚ, bez ověřeného vydání). |
+| H112 | **Množiny bodů dané vlastnosti** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H113 | **Osa úsečky** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H114 | **Osa úhlu** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H115 | **Kružnice jako množina bodů** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H116 | **Průnik množin bodů** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H117 | **Thaletova kružnice** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H118 | **Konstrukční úloha: rozbor** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H119 | **Zápis konstrukce, konstrukce a diskuse** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H120 | **Množiny bodů dané vlastnosti – opakování/prohloubení 2** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H121 | **Osa úsečky – opakování/prohloubení 2** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H122 | **Osa úhlu – opakování/prohloubení 2** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H123 | **Kružnice jako množina bodů – opakování/prohloubení 2** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Sestrojí ΔABC: |AB|=8 cm, ∠ACB=90° a C na kružnici s průměrem AB; rozezná dvě řešení. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H124 | **T7 – množiny bodů a konstrukce (20 b)** — použije průnik množin bodů a provede úplnou konstrukční úlohu | M-9-3-01, M-9-3-05; ŠVP: 9. roč. GRP, množiny bodů a Thaletova kružnice | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: SÚ str. 101, č. 1–4 (orientační SÚ, bez ověřeného vydání). |
+| H125 | **JPZ – čísla a dělitelnost** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H126 | **JPZ – procenta a poměr** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H127 | **JPZ – rovnice a funkce** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H128 | **JPZ – rovinná geometrie** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H129 | **JPZ – tělesa** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H130 | **JPZ – statistika** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H131 | **T8 – JPZ simulace CERMAT, 50 b, 70 min, bez kalkulačky** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H132 | **Rozbor častých chyb** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H133 | **Závěrečné shrnutí** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H134 | **Logická a finanční projektová úloha** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H135 | **JPZ – čísla a dělitelnost – opakování/prohloubení 2** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H136 | **JPZ – procenta a poměr – opakování/prohloubení 2** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H137 | **JPZ – rovnice a funkce – opakování/prohloubení 2** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H138 | **JPZ – rovinná geometrie – opakování/prohloubení 2** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H139 | **T9 – závěrečný standardní test (30 b)** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | Zadání testu, individuální výsledek a oprava chyb podle klíče ve stejném testovém souboru. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+| H140 | **JPZ – statistika – opakování/prohloubení 2** — vyřeší úlohu v časovém limitu, ukáže postup a zdůvodní výsledek | M-9-1-01 až M-9-1-08, M-9-2-01 až M-9-2-05, M-9-3-01 až M-9-3-13, M-9-4-01, M-9-4-02; ŠVP: 9. roč. syntéza; povinné výstupy | JPZ hodiny používají 50bodový formát; ostatní ověření jsou jednou konkrétní úlohou s kontrolou. | DÚ: UČ/SÚ: 4 úlohy z tematického okruhu H, bez neověřeného odkazu. (orientační SÚ, bez ověřeného vydání). |
+
+### Společný rámec každé přípravy
+V každé hodině: **ÚVOD (5 min) → VÝKLAD/PRÁCE S MODELEM (12 min) → PROCVIČENÍ (23 min) → Ověření cíle (3 min) → SHRNUTÍ a DÚ (2 min)**. Testové hodiny: 35–40 min test, 5–10 min první sebekontrola. **SVP:** kratší zadání o 2–3 krocích, předtištěný vzor nebo méně příkladů a o 10 min více času. **Rozšíření:** kvalitativně těžší úloha, nikdy náhrada za povinný výstup. **Reflexe:** Co žák zvládl, v čem se spletl, jaký další krok zvolit.

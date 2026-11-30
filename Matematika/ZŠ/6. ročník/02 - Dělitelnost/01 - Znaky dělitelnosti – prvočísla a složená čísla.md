@@ -1,4 +1,10 @@
 # Příprava na hodinu – Znaky dělitelnosti
+
+
+> **Návaznost na tematický plán:** H25–H38 · povinná část
+> **RVP/ŠVP:** M-9-1-03; ŠVP 6. ČaP – dělitelnost. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 6. ročník | Příprava č. 01
 
 ---
@@ -147,3 +153,4 @@ Napište číslo, které je dělitelné 3 i 5, ale není dělitelné 2 ani 9.
 | Časové zvládnutí | /5 |
 | Zapojení žáků | /5 |
 | Srozumitelnost výkladu | /5 |
+

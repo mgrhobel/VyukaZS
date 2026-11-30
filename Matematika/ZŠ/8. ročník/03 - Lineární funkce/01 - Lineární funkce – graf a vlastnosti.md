@@ -1,14 +1,16 @@
 # Příprava na hodinu – Lineární funkce: sestrojení grafu
-## Matematika 8. ročník | Příprava č. 03
+
+> **Zařazení:** propedeutika nebo rozšíření. V použitých osnovách je lineární funkce zařazena do 9. ročníku; tato příprava není součástí povinné sekvence H1–H140 8. ročníku.
+## Matematika 9. ročník | přesahový materiál uložený v 8. ročníku
 
 ---
 
 | Položka | Hodnota |
 |---|---|
 | **Předmět** | Matematika |
-| **Ročník** | 8. |
+| **Ročník** | 9. – mimo povinnou sekvenci 8. ročníku |
 | **Téma hodiny** | Lineární funkce – sestrojení grafu, stoupající/klesající funkce |
-| **Číslo hodiny v sekvenci** | H9–H16 (ze Sekvence 8. ročník) |
+| **Číslo hodiny v sekvenci** | Mimo H1–H140; zařadit až do sekvence 9. ročníku |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák sestrojí graf lineární funkce z předpisu; rozliší stoupající/klesající/konstantní; určí předpis z grafu |
 | **Výstup RVP ZV** | M-9-2-04 Závislosti, vztahy a práce s daty – lineární funkce |

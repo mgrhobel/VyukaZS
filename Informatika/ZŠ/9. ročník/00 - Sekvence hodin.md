@@ -1,368 +1,80 @@
-# Informatika 9. ročník – Sekvence hodin
-## Co učit kterou hodinu – celý školní rok
-
-**Hodinová dotace:** 1 h/týden · ~34 týdnů = ~34 hodin celkem  
-**Prostředí:** Python (Thonny / VS Code), requests, HTML/CSS/JS
-
-> 📌 **9. ročník:** Závěrečný rok ZŠ – pokročilý Python (API, datová analýza v Excelu), závěrečný projekt,  
-> kybernetická bezpečnost a reflexe celého cyklu. Žáci opouštějí ZŠ digitálně gramotní.
-
-> **Hranice povinného učiva:** síťové pojmy, bezpečnost, zálohování, typické závady, 3D modelování dle ŠVP 4. ZŠ a závěrečný praktický projekt tvoří jádro. API, pokročilé knihovny a pokročilá síťová diagnostika jsou rozšíření. Každá hodina má offline alternativu.
-
----
-
-## 9. ROČNÍK (~34 hodin)
-
-### BLOK 1 – Pokročilý Python + API (10 hodin)
-
-#### H31 – Diagnostika + Python review
-```
-Test (20 min): slovníky, funkce, comprehensions, web/HTML – co si pamatuješ z 8.r.?
-Plán roku: API a práce s daty, závěrečný projekt 9. ročníku, kariéra a etika
-```
-
-#### H32 – Knihovny třetích stran (pip) + první API
-```
-Instalace v terminálu:
-  pip install requests
-
-Python – první API volání:
-  import requests
-
-  odpoved = requests.get("https://api.open-meteo.com/v1/forecast?latitude=50.07&longitude=14.42&current_weather=true")
-  data = odpoved.json()   # data je slovník – žáci ho znají!
-  print("Teplota v Praze:", data["current_weather"]["temperature"], "°C")
-  print("Vítr:", data["current_weather"]["windspeed"], "km/h")
-
-  # Přístup k vnořeným slovníkům – opakování 8.r.
-  print(type(data))      # <class 'dict'>
-  print(data.keys())     # přehled klíčů
-
-Pojmy: API, JSON, HTTP request, endpoint
-Analogie: API = objednávka v restauraci (nevíš jak se vaří, dostaneš výsledek)
-📎 Pozn.: Vizualizace pomocí matplotlib → složka Střední Škola/ (SŠ téma)
-```
-
-#### H33 – Python: statistiky a datové analýzy bez externích knihoven
-```python
-import requests
-
-# Stažení týdenní předpovědi počasí
-url = "https://api.open-meteo.com/v1/forecast?latitude=50.07&longitude=14.42&daily=temperature_2m_max,temperature_2m_min&timezone=Europe/Prague&forecast_days=7"
-r = requests.get(url)
-data = r.json()
-
-dny = data["daily"]["time"]
-max_t = data["daily"]["temperature_2m_max"]
-min_t = data["daily"]["temperature_2m_min"]
-
-# Výpis jako textová tabulka (bez matplotlib)
-print(f"{'Den':<12} {'Min':>6} {'Max':>6}")
-print("-" * 26)
-for den, t_min, t_max in zip(dny, min_t, max_t):
-    print(f"{den:<12} {t_min:>5}°C {t_max:>5}°C")
-
-# Statistiky v paměti (bez souborů, bez externích knihoven)
-prumer = sum(max_t) / len(max_t)
-print(f"\nPrůměrné max. teploty: {prumer:.1f} °C")
-print(f"Nejtepleji: {max(max_t)} °C, Nejchladněji: {min(min_t)} °C")
-
-# Bonus: seřadit dny dle teploty
-serazene = sorted(zip(max_t, dny), reverse=True)
-print("\nDny seřazené od nejteplejšího:")
-for t, d in serazene:
-    print(f"  {d}: {t} °C")
-
-# Aktivita: Žáci stáhnou data svého města → porovnají s Prahou
-# Výstup: textová tabulka + zkopírovat do Excelu → graf v Excelu
-# 📎 Grafy přímo z Pythonu (matplotlib) → složka Střední Škola/ (SŠ 1.r. téma)
-```
-
-#### H34 – Zpracování dat: JSON a otevřená API
-```python
-import requests
-
-# JSON = formát dat – stejná struktura jako Python slovník
-# {
-#   "daily": {
-#     "time": ["2024-01-01", ...],
-#     "temperature_2m_max": [5.2, ...]
-#   }
-# }
-
-# Příklad 1: počasí – přístup k vnořeným klíčům
-url = "https://api.open-meteo.com/v1/forecast?latitude=50.07&longitude=14.42&daily=temperature_2m_max,temperature_2m_min&timezone=Europe/Prague&forecast_days=7"
-r = requests.get(url)
-data = r.json()
-
-dny = data["daily"]["time"]
-max_t = data["daily"]["temperature_2m_max"]
-min_t = data["daily"]["temperature_2m_min"]
-
-for den, t_min, t_max in zip(dny, min_t, max_t):
-    print(f"{den}: {t_min}°C – {t_max}°C")
-
-# Příklad 2: data v paměti jako seznam slovníků (bez souborů)
-zaci = [
-    {"jmeno": "Anna", "body": 85, "trida": "9A"},
-    {"jmeno": "Bořek", "body": 62, "trida": "9B"},
-    {"jmeno": "Cecílie", "body": 91, "trida": "9A"},
-]
-
-# Filtrování a analýza – čistě v paměti
-uspesni = [z for z in zaci if z["body"] > 70]
-print(f"Úspěšných: {len(uspesni)}")
-
-trida_9a = [z["body"] for z in zaci if z["trida"] == "9A"]
-print(f"Průměr 9A: {sum(trida_9a)/len(trida_9a):.1f} b")
-
-# Aktivita: Žáci si vyberou libovolné otevřené API (catfacts, open-meteo, …)
-# a zpracují data v Pythonu – výstup jako textová tabulka nebo počítaná statistika
-
-# Pojmy: JSON struktura, vnořené slovníky, zip(), list comprehension z API dat
-# 📎 Ukládání dat do souborů (open/with + json.dump) → složka Střední Škola/ (SŠ téma)
-```
-
-#### H35–H36 – Projekt: Datový průzkum
-```
-Žáci stáhnou reálná data (počasí, kurzy, sporty) pomocí API
-→ Zpracují v Pythonu (statistiky, filtrování, řazení) – vše v paměti
-→ Výsledky vyexportují jako text / zkopírují do Excelu → udělají graf v Excelu
-→ Interpretují (co data říkají? co tě překvapilo?)
-
-H35: Sběr a zpracování dat – výběr API + Python analýza
-H36: Vizualizace v Excelu/Google Sheets + prezentace (5 min, grafy na obrazovce)
-
-Doporučená API (bez klíče):
-  - open-meteo.com (počasí)
-  - open.fda.gov (jídlo, léky – zjednodušeně)
-  - api.agify.io (průměrný věk dle jména – humorné)
-  - catfact.ninja/facts (fakta o kočkách – zábavné)
-```
-
-#### H37 – Umělá inteligence: jak to funguje
-🧩 **PT: MV · VMEGS · VDO** – MV: bias v AI a zkreslení mediálních informací o AI; VMEGS: globální dopady AI na práci a společnost; VDO: regulace AI jako politická otázka (EU AI Act)
-```
-Témata:
-  - Co je strojové učení (ML): trénink na datech vs. naprogramovaná pravidla
-  - Neuronové sítě: vstupy → vrstvy → výstup
-  - Klasifikace vs. regrese vs. generování
-  - Bias v datech → bias v AI
-
-Demo: teachablemachine.withgoogle.com (trénink modelu v prohlížeči)
-  Žáci trénují rozpoznávač gest nebo obrázků
-
-Diskuse: Je ChatGPT programátor? Co umí AI, co ne?
-```
-
-#### H38 – Etika v informatice + kariéra
-🧩 **PT: EV · VDO · OSV** – EV: e-waste, ekologická stopa cloudových služeb; VDO: open source jako demokratická volba; OSV: plánování kariéry a vlastní rozvoj
-
-```
-Témata:
-  - Autorská práva na kód (open source, licence, GPL, MIT)
-  - Soukromí a GDPR pro vývojáře
-  - Kariéry v IT: programátor, datový analytik, UX designér, kybernetická bezpečnost
-  - Jak se naučit sám: roadmapy, projekty, portfolio, GitHub
-
-Aktivita: Žáci prozkoumají 1 IT kariéru a představí ji (3 min)
-```
-
----
-
-#### 🧩 PT aktivita – Environmentální výchova: „Ekologická stopa technologií" (EV)
-> *Zařadit jako součást H38 (Etika v informatice) nebo jako samostatnou hodinu.*
-
-**Cíl:** Žáci si uvědomí environmentální dopad digitálních technologií a porovnají ho s jinými oblastmi každodenního života.
-
-**Průběh (45 min):**
-1. **Startovací provokace (5 min):** „Myslíte, že streamování videa 1 hodinu je ekologičtější než jízda autem 1 km?"
-   - Odpovědi bez googling → pak odhalit reálná data.
-2. **Fakta o digitálním ekologickém otisku (15 min):**
-
-| Aktivita | CO₂ ekvivalent |
-|----------|---------------|
-| 1 hodina video streamování | ~36 g CO₂ |
-| 1 e-mail s přílohou (1 MB) | ~4 g CO₂ |
-| Vyrobit smartphone | ~60–80 kg CO₂ |
-| Provoz 1 datového centra (ročně) | srovnatelné s leteckým průmyslem |
-| AI trénink (velký model) | ~100–300 tun CO₂ |
-
-   - Kde skončí starý smartphone? (e-waste do Ghany, Číny – ukázka fotky)
-   - PUE (Power Usage Effectiveness) datacenter – co měří?
-
-3. **Skupinová analýza (15 min):** Skupiny dostanou kartu s technologickým produktem nebo službou a zjistí:
-   - Z jakých materiálů je vyrobený? Kde se těží?
-   - Jak se zpracovává na konci životnosti?
-   - Má výrobce veřejný enviro report (Apple, Google, Samsung)?
-
-4. **Diskuse a reflexe (10 min):**
-   - Co mohu udělat já jako spotřebitel? (déle používat telefon, repasované zboží, WiFi vs. mobilní data)
-   - Co mohu udělat jako vývojář? (efektivnější kód = méně výpočetního výkonu)
-
-**Výstup:** infografika „5 digitálních návyků pro planetu" (na nástěnku nebo do EduPage)
-
-### BLOK 2 – Závěrečný projekt (12 hodin)
-
-#### H39 – Zadání závěrečného projektu + brainstorming
-```
-Závěrečný projekt 9. ročníku:
-  Žáci pracují SAMI nebo ve dvojicích
-  Téma: volné, ale musí řešit reálný problém
-
-Příklady úspěšných projektů:
-  - Aplikace na správu kapesného (Python + slovníky v paměti)
-  - Web s recenzemi knih (HTML + CSS + JS)
-  - Bot na analýzu sportovních výsledků (Python + API)
-  - Interaktivní výuková hra (Python turtle nebo webová)
-  - Deník počasí s přehledem (Python + API + textový výstup + Excel graf)
-
-H39: Výběr tématu → schválení učitelem → zahájení
-```
-
-#### H40–H46 – Vývoj projektu
-```
-H40: Analýza + návrh (schéma, pseudokód, datový model)
-H41–H44: Kódování (učitel konzultuje, poskytuje zpětnou vazbu)
-H45: Testování a ladění
-H46: Dokumentace (README, komentáře, uživatelská příručka)
-```
-
-#### H47–H50 – Prezentace projektů
-```
-Každý žák/pár má 7 minut:
-  - 3 min: demo (ukázka funkčnosti)
-  - 2 min: kód (co bylo nejzajímavější)
-  - 2 min: Q&A (spolužáci + učitel)
-
-Hodnocení (veřejná rubrika):
-  5b – funkčnost (funguje? bez pádu?)
-  4b – technická úroveň (funkce, slovníky/listy/API, zpracování dat)
-  3b – nápad a originalita
-  3b – dokumentace a čitelnost kódu
-  3b – prezentace
-  2b – odpovědi na otázky
-  Max: 20 b
-```
-
-### BLOK 3 – Bezpečnost a závěr (8 hodin)
-
-#### H51 – Kybernetická bezpečnost
-🧩 **PT: VDO · MV · OSV** – VDO: kybernetická bezpečnost jako občanská odpovědnost; MV: rozpoznávání manipulativních technik; OSV: chránit sebe i ostatní online
-```
-Témata:
-  - Typy útoků: phishing, malware, ransomware, social engineering
-  - XSS (cross-site scripting) – základní pojem bez kódu
-  - Šifrování: symetrické vs. asymetrické (RSA princip – klíče)
-  - Dvoufaktorová autentizace (2FA) – jak funguje, proč ji používat
-
-Demo: Analýza phishingového e-mailu (reálný příklad – co prozradí podvodný e-mail?)
-  → Žáci identifikují znaky phishingu: URL, odesílatel, chyby, naléhavost
-  → Diskuse: Co bych udělal/a? Jak ověřím?
-
-Aktivita: Žáci vymyslí vlastní phishingový e-mail (jako cvičení detekce!)
-  → Třída hlasuje, kdo by naletěl → diskuse o taktikách sociálního inženýrství
-
-Bezpečnostní checklist:
-  ✅ Silné heslo (délka > složitost)
-  ✅ Různé heslo pro každou službu
-  ✅ 2FA všude kde lze
-  ✅ Pravidelné aktualizace
-  ✅ Ověřovat URL před kliknutím
-```
-
-#### H52 – Sítě a protokoly
-```
-OSI model (základní přehled 7 vrstev – konceptuálně, bez memorování)
-TCP/IP model
-Protokoly: HTTP(S), FTP, SSH, SMTP, DNS – k čemu slouží
-Firewall, VPN – principy
-
-Demo: DevTools → Network tab → sledovat HTTP požadavky
-  Žáci otevřou libovolnou stránku, prohlédnou requesty v Network záložce
-  → Co posílám? Co dostávám? Proč HTTPS?
-
-Diskuse:
-  - Proč HTTP ≠ HTTPS? Kdo může číst nešifrovaný provoz?
-  - Co je VPN? Kdy ho použít?
-  - Veřejná WiFi – co je bezpečné, co ne?
-```
-
-#### H53–H54 – Opakování a reflexe celého cyklu ZŠ
-🧩 **PT: OSV** – OSV: sebereflexe, zpětný pohled na vlastní vývoj za 4 roky, vědomí vlastního pokroku
-```
-H53: Myšlenková mapa "Co vím o informatice" vs. 6. ročník
-  Témata: algoritmy, programování, datová analýza, web, bezpečnost, AI
-
-H54: "Dopis budoucímu žákovi 6. ročníku"
-  Každý žák napíše: Co bys poradil/a sobě ze 6. třídy?
-  Co tě překvapilo? Co bylo nejzajímavější? Co tě čeká dál?
-  (Archivováno, předčítáno novým šestákům)
-```
-
-#### H55–H58 – Rezerva + volitelná témata
-```
-H55–H56: Dle zájmu třídy:
-  Option A: Kryptografie a šifry v Pythonu (Caesar, Vigenère, RSA princip, hash)
-  Option B: Mobilní vývoj (MIT App Inventor)
-  Option C: Herní vývoj (Pygame základy)
-  Option D: Pokročilé API projekty (více zdrojů, kombinování dat)
-H57–H58: Závěrečné hodiny
-  Kahoot: nejlepší otázky z celého ZŠ cyklu
-  Diplomy za projekty, fotka třídy u práce, doporučení pro SŠ
-```
-
----
-
-## PÍSEMKA č. 2 – Databáze a Web (9. ročník)
-
-> ⚠️ **Poznámka:** Část A (Databáze, SQL) navazuje na volitelný BLOK 2 z 8.r. Pokud BLOK 2 nebyl probírán, část A vynechejte nebo nahraďte datovou gramotností / Excelem. Část B (JavaScript) je ZŠ-vhodná.
-
-```
-ČÁST A – Databáze (8b):
-1. (2b) Co je primární klíč? Proč musí být unikátní?
-2. (3b) Napiš SQL dotaz: z tabulky zaci (id, jmeno, trida, vek)
-         vypiš jméno a věk všech žáků třídy "9A" seřazených podle věku sestupně.
-3. (3b) Vysvětli JOIN: máme tabulky zaci a hodnoceni. 
-         Nakresli schéma a napiš JOIN dotaz pro průměrnou známku každého žáka.
-
-ČÁST B – JavaScript (6b):
-4. (3b) Co udělá tento kód? (Ukázka: addEventListener na tlačítko, mění innerHTML)
-5. (3b) Napiš JS funkci zkontroluj(heslo) která vrátí true pokud má heslo 
-         alespoň 8 znaků A obsahuje číslo.
-
-Max: 14 b
-```
-
----
-
-## NÁPADY NA PROCVIČOVÁNÍ – Informatika 9. ročník
-
-| Aktivita | Téma | Popis |
-|---|---|---|
-| **LeetCode easy** | Python | Každý týden 1 jednoduchá úloha z LeetCode |
-| **Code golf** | Python | Napsat co nejkratší funkční kód |
-| **SQL Murder Mystery** | Databáze | Herní SQL cvičení: mystery.knightlab.com |
-| **GitHub Pages** | Web | Nasadit projekt online zdarma |
-| **Hackathon** | Vše | 3-hodinový maratón: jeden problém, jedno řešení |
-| **Technické čtení** | Vše | Přečíst open-source kód + vysvětlit spolužákovi |
-| **Kaggle Titanic** | Data/Python | Klasický úvod do datové vědy |
-| **CS50 videa** | Vše | Harvard videolekce (cs50.harvard.edu, zdarma) |
-
----
-
-## DOPORUČENÉ ZDROJE – 9. ROČNÍK
-
-| Zdroj | Použití |
-|---|---|
-| thonny.org | Python IDE |
-| replit.com | Python online, bez instalace |
-| matplotlib.org | **SŠ téma** – viz složka Střední Škola/ |
-| developer.mozilla.org (MDN) | HTML/CSS/JS reference |
-| open-meteo.com | Bezplatné API pro počasí (bez klíče) |
-| teachablemachine.withgoogle.com | AI bez kódu |
-| cs50.harvard.edu | Harvard online kurzy (zdarma) |
-| kaggle.com | Datasety a data science kurzy |
-| github.com | Správa kódu, portfolio |
-| SciLab – Informatika 9 | Učebnice |
-| Programujeme v Pythonu (Fraus) | Alternativní učebnice s projekty |
+# Informatika 9. ročník – Sekvence H1–H70
+
+**Dotace:** H1–H35 je povinné jádro pro 1 hodinu týdně; H36–H70 je rozšíření pro 2 hodiny týdně. Každá položka je samostatná 45minutová hodina.
+
+> V povinném jádru jsou algoritmizace, sítě/web, bezpečnost, informační systém, typické závady, 3D model a export a závěrečný projekt podle ověřeného `INF_osnovy.md`. Fyzický 3D tisk, Python, API, SQL, webové programování a pokročilé síťové nástroje jsou rozšíření. Bez účtů, instalací a skutečných adres/hesel; offline alternativa je povinná. **SVP:** kratší zadání, modelový vstup, méně kroků, více času nebo ústní/papírový výstup.
+
+| H | Stav | Téma | RVP | Konkrétní vstup, výstup a testovací případ | Ověření cíle |
+|---|---|---|---|---|---|
+| H1 | povinná | Diagnostika algoritmu a odpovědnosti | I-9-2-01, I-9-2-02 | Vstup: 7krokový postup. Výstup: problém, vstup, 3 části a důsledek řešení. | Test: 6 ze 7 kroků žák vysvětlí; uvede riziko nevhodného použití. |
+| H2 | povinná | Dekompozice a pořadí kroků | I-9-2-02 | Vstup: plán rezervačního systému s fiktivními daty. Výstup: 5 podúloh. | Každá podúloha má jasný začátek, vstup a pozorovatelný výstup. |
+| H3 | povinná | Výběr algoritmu | I-9-2-03 | Vstup: 2 postupy kontroly 12 údajů. Výstup: výběr a 2 důvody. | Případ: rychlejší postup je vybrán pro 1000 záznamů, s odkazem na počet kontrol. |
+| H4 | povinná | Blokový program: podmínka | I-9-2-05 | Vstup: hodnoty 10, 15, 20; práh 15. Výstup: pod/přesně/nad. | Případ 15 respektuje deklarovanou podmínku >=15. |
+| H5 | povinná | Blokový program: cyklus | I-9-2-05 | Vstup: 6 hodnot. Výstup: součet a počet průchodů. | Pro [1,2,3,4,5,6] je součet 21 a 6 průchodů. |
+| H6 | povinná | Blokový program: proměnná | I-9-2-05, I-9-2-06 | Vstup: 4 události. Výstup: proměnná 0→4 a reset na start. | Druhý běh znovu skončí 4; stará hodnota se nepřenáší. |
+| H7 | povinná | Vlastní bloky a parametry | I-9-2-05 | Vstup: opakující se sekvence. Výstup: vlastní blok s parametrem 3 a 5. | Test: stejný blok správně reaguje na 3 i 5 bez kopírování kódu. |
+| H8 | povinná | Ladění blokového programu | I-9-2-06 | Vstup: součet s inicializací 1. Výstup: nalezená chyba a oprava na 0. | Pro [2,3,4] má být 9; chybný stav vrací 10. |
+| H9 | povinná | Testovací tabulka a odpovědnost programu | I-9-2-06 | Vstup: normální, hraniční, chybný případ. Výstup: 3 očekávané výsledky. | Program se pro každý případ otestuje a chyba je zaznamenána beze skrývání. |
+| H10 | povinná | T1 – algoritmizace v blokovém prostředí | I-9-2-01 až I-9-2-06 | Vstup: 2 skripty, jeden projektový návrh. Výstup: vysvětlení, test a oprava. | Klíč obsahuje konkrétní výstup pro všechny 3 vstupy a kontrolu důsledků. |
+| H11 | povinná | Síť: klient, server a switch | I-9-4-03 | Vstup: schéma 5 zařízení. Výstup: role 2 klientů, serveru a switche. | Test: balíček jde klient→switch→server a ne každému náhodně. |
+| H12 | povinná | IP adresa jako síťová adresa | I-9-4-03 | Vstup: 4 fiktivní adresy v dokumentaci. Výstup: přiřazení zařízení a cesty. | Případ používá vyhrazené fiktivní adresy; žádná skutečná adresa počítače se neukládá. |
+| H13 | povinná | DNS a překlad názvu | I-9-4-03 | Vstup: název ukázka.invalid a připravený záznam 192.0.2.10. Výstup: cesta jméno→adresa. | Kontrola: žák nakreslí dotaz DNS před spojením k serveru. |
+| H14 | povinná | URL, webový prohlížeč a server | I-9-4-03 | Vstup: https://ukazka.invalid/kniha?strana=2. Výstup: schéma URL a 5 kroků požadavku. | Žák správně rozliší schéma, doménu, cestu a nezapočítá lokální soubor. |
+| H15 | povinná | HTTP a HTTPS | I-9-4-03, I-9-4-05 | Vstup: dvě modelové komunikace. Výstup: rozdíl v ochraně a omezení. | Případ: HTTPS chrání cestu, neprokazuje pravdivost každého obsahu. |
+| H16 | povinná | Cloud: služba, data, riziko | I-9-4-03, I-9-4-05 | Vstup: 3 situace lokální/cloud/učení. Výstup: vhodná volba a riziko. | Test: bez účtu se vyřeší lokální diagramem; sdílení s veřejným odkazem je riziko. |
+| H17 | povinná | Volba připojení zařízení | I-9-4-03 | Vstup: učebna, mobilní hotspot a dvě zařízení. Výstup: volba, důvod a omezení. | Žák vybere školní síť pro tiskárnu a uvede, že heslo se nesděluje. |
+| H18 | povinná | Typické síťové závady | I-9-4-04 | Vstup: 4 symptomy v papírových kartách. Výstup: checklist od jednoduchého k systémovému. | Test: nezobrazená stránka → ověř jiné zařízení, režim letadla, jméno sítě, teprve pomoc. |
+| H19 | povinná | Aktualizace, antivirus a firewall | I-9-4-05 | Vstup: 4 oznámení systému. Výstup: bezpečné opatření a případ, kdy vyžádat pomoc. | Případ: falešné okno „virus nalezen, zaplať“ je ignorováno a oznámeno. |
+| H20 | povinná | Zálohování a obnova | I-9-4-05 | Vstup: 3 verze projektu. Výstup: plán 3-2-1 v rozsahu školy a test obnovy. | Kontrola: stará verze se obnoví lokálně ze zálohy; nevyžaduje cloudový účet. |
+| H21 | povinná | Dvoufaktorové ověření a přístupová práva | I-9-4-05, I-9-3-01 | Vstup: 3 role a 4 přístupy. Výstup: práva, rizika a použití 2FA. | Test: druhý faktor není sdílen; žák vidí jen vlastní výsledky. |
+| H22 | povinná | Šifrování a jeho omezení | I-9-4-05 | Vstup: fiktivní zpráva a veřejný/soukromý klíč. Výstup: model výměny bez skutečných klíčů. | Žák vysvětlí HTTPS a uvede, že šifrování samo neověří obsah. |
+| H23 | povinná | Digitální identita, stopa a cookies | I-9-4-05 | Vstup: 5 fiktivních situací. Výstup: rozhodnutí co sdílet a pravidla cookies. | Případ: nutný soubor cookies a sledovací cookies mají odlišné volby; osobní foto se nepřikládá. |
+| H24 | povinná | Informační systém školy | I-9-3-01 | Vstup: model žák–učitel–data–aplikace. Výstup: účel, 4 prvky, 3 vztahy a 2 rizika. | Test: možnost změny známky není přidělena roli žáka; útok na sdílené heslo je popsán. |
+| H25 | povinná | Rizika IS a reakční postup | I-9-3-01, I-9-4-05 | Vstup: přístup po odchodu žáka, veřejná tabule, neoprávněný export. Výstup: plán nápravy. | Každá situace má vlastnictví, omezení rizika a cestu nahlášení. |
+| H26 | povinná | Typické závady počítače | I-9-4-04 | Vstup: pomalý počítač, žádný zvuk, zamrzlá aplikace. Výstup: bezpečný checklist 5 kroků. | Žák ukládá, nezasahuje do systémových instalací a žádá pomoc při nejasném zásahu. |
+| H27 | povinná | 3D model: požadavek a skica | I-9-4-02, I-9-1-03 | Vstup: úkol vytvořit držák štítku 40×20×5 mm. Výstup: rozměrová skica a 3 dílčí kroky. | Kontrola rozměrů 40 mm, 20 mm a 5 mm; modelová situace je popsána bez tisku. |
+| H28 | povinná | 3D model: základní tělesa a rozměry | I-9-4-02 | Vstup: skica z H27. Výstup: model ze 3 těles s přesnými rozměry. | Test: součet těles a výřezů respektuje 40×20×5 mm; offline papírová alternativa. |
+| H29 | povinná | 3D model: kontrola geometrie | I-9-1-04, I-9-4-02 | Vstup: model s jednou mezerou nebo neplatným výřezem. Výstup: nalezení chyby a oprava. | Test: uzavřený objem, bez otevřené stěny a bez protínajícího se nadbytečného tělesa. |
+| H30 | povinná | 3D model: export vhodného formátu | I-9-4-02 | Vstup: schválený model. Výstup: STL/OBJ dle dostupného lokálního nástroje a popis jednotek. | Soubor se znovu načte a rozměry zůstanou 40×20×5 mm; tisk není povinný. |
+| H31 | povinná | 3D tisk: volitelné přípravy a výstup procesu | I-9-4-02 | Vstup: hotový STL model. Výstup: plán orientace, materiálu a času — pouze jako rozšíření tisku. | Testovací případ je připravený G-kód nebo papírový slicer; zařízení ani tiskárna nejsou podmínkou. |
+| H32 | povinná | Závěrečný projekt: zadání a výběr | I-9-2-02, I-9-3-01 | Vstup: 3 bezpečné varianty Scratch/projekt IS/3D. Výstup: zvolený problém a 3 cíle. | Projekt nepoužívá osobní údaje a nevyžaduje API, účet ani instalaci. |
+| H33 | povinná | Závěrečný projekt: návrh a testy | I-9-2-03, I-9-2-06 | Vstup: zvolený problém. Výstup: algoritmus, datový/technologický model, 3 testy. | Plán má 1 normální, 1 hraniční a 1 chybný případ s očekáváním. |
+| H34 | povinná | Závěrečný projekt: realizace a T2 | I-9-2-05, I-9-2-06, I-9-4-02 | Vstup: návrh. Výstup: funkční minimální verze, lokální uložení a testovací protokol. | T2 hodnotí funkční vstup/výstup, ladění a schématické vysvětlení; ne závislosti na síti. |
+| H35 | povinná | Závěrečný projekt: prezentace a reflexe | I-9-2-06, I-9-3-01, I-9-4-05 | Vstup: funkční projekt. Výstup: 4minutová ukázka, obhajoba rizik a reflexe. | Žák popíše 1 vstup, 1 důvod rozhodnutí, 1 test a 1 bezpečnostní volbu. |
+| H36 | rozšíření | Rozšíření: Python – opakování syntaktického základu | I-9-2-05 | Vstup: 4 a 6. Výstup: součet 10 v připraveném lokálním prostředí. | Test 0+5→5; bez prostředí se zadání převede na bloky nebo pseudokód. |
+| H37 | rozšíření | Rozšíření: funkce a návrat | I-9-2-05 | Vstup: seznam [2,5,8]. Výstup: součet 15. | Případ [] vrátí 0; závěr je popsán před implementací. |
+| H38 | rozšíření | Rozšíření: seznam slovníků | I-9-1-03 | Vstup: 3 fiktivní knihy. Výstup: vyhledání jedné knihy podle ID. | Hledání neexistujícího ID vrátí „nenalezeno“ bez osobních údajů. |
+| H39 | rozšíření | Rozšíření: Python a validace vstupu | I-9-2-06 | Vstup: „abc“, −1, 5. Výstup: chyba, chyba, přijetí 5. | Žádný vstup nezpůsobí pád a očekávání chování jsou zapsána. |
+| H40 | rozšíření | Rozšíření: soubory a pokračování projektu | I-9-4-02 | Vstup: 3 fiktivní záznamy. Výstup: lokální textový soubor a čtení zpět. | Test: vrácený obsah se rovná třem řádkům; soubor je školní. |
+| H41 | rozšíření | Rozšíření: API a JSON jako datový formát | I-9-1-02, I-9-4-03 | Vstup: připravená odpověď {teploty:[5,7,9]}. Výstup: maximum 9 bez sítě. | Používá se pouze rozšířeně; učitel dodá lokální ukázku, nepřipojuje se ke službě. |
+| H42 | rozšíření | Rozšíření: filtrování JSON dat | I-9-1-01 | Vstup: 5 fiktivních položek, status=true/false. Výstup: 2 položky false. | Kontrola počtu 2 a identifikátorů odpovídá vstupu. |
+| H43 | rozšíření | Rozšíření: jednoduchá datová analýza | I-9-1-01, I-9-3-02 | Vstup: 7 hodnot 2,4,6,8,10,12,14. Výstup: průměr 8, min 2, max 14. | Ruční výpočet potvrdí průměr; data nejsou z osobního účtu. |
+| H44 | rozšíření | Rozšíření: graf dat v Pythonu nebo tabulce | I-9-1-03, I-9-3-02 | Vstup: 7 hodnot. Výstup: trendový graf popsaný v lokálním nástroji. | Test: stejné hodnoty lze zadat do tabulky; externí knihovna není požadavek. |
+| H45 | rozšíření | Rozšíření: datový projekt – plán | I-9-1-03, I-9-2-02 | Vstup: otázka a lokální data. Výstup: 4 dílčí kroky a 2 verifikace. | Plán nevylučuje žáka bez internetu ani nevyžaduje osobní data. |
+| H46 | rozšíření | Rozšíření: datový projekt – zpracování | I-9-1-01, I-9-2-05 | Vstup: 12 fiktivních měření. Výstup: filtrovaný a seřazený seznam. | Test: původních 12 hodnot zůstane beze změny v archivu vstupu. |
+| H47 | rozšíření | Rozšíření: datový projekt – interpretace | I-9-1-04 | Vstup: graf se záměrně špatnou osou. Výstup: nalezená chyba a opravené tvrzení. | Žák zdůvodní, proč zkrácená osa mění vizuální dojem. |
+| H48 | rozšíření | Rozšíření: web – lokální HTML/CSS | I-9-4-02 | Vstup: texty o modelu projektu. Výstup: lokální přístupná stránka. | Stránka se otevře offline a každý obrázek má popis. |
+| H49 | rozšíření | Rozšíření: JavaScript – vstup a výstup | I-9-2-05 | Vstup: klik na tlačítko. Výstup: změna zprávy o stavu. | Test: první klik má stálý očekávaný výstup; žádná data se neodesílají. |
+| H50 | rozšíření | Rozšíření: web – test událostí | I-9-2-06 | Vstup: dva nové kliky. Výstup: skóre 0→1→2 a reset 0. | Očekávání je ve stejné tabulce jako skutečný stav. |
+| H51 | rozšíření | Rozšíření: cookies a lokální stav | I-9-4-05 | Vstup: model návštěvníka se zapnutým a vypnutým sledováním. Výstup: volby a rizika. | Test je konceptuální/offline; žádné skutečné cookies ani účty se nezaznamenávají. |
+| H52 | rozšíření | Rozšíření: pokročilá struktura sítě | I-9-4-03 | Vstup: 2 podsítě a router. Výstup: cesta a záměr rozdělení. | Přiřazené fiktivní adresy zůstávají jen v papírovém schématu. |
+| H53 | rozšíření | Rozšíření: diagnostika DNS a ping jako model | I-9-4-03, I-9-4-04 | Vstup: 2 připravené ukázky výsledků. Výstup: rozhodnutí, zda chyba je DNS, spojení či služba. | Případ: ping na IP uspěje a název selže → problém DNS; příkaz se nemusí spouštět. |
+| H54 | rozšíření | Rozšíření: základy TLS a certifikátu | I-9-4-05 | Vstup: 3 fiktivní certifikační stavy. Výstup: spojit, ověřit nebo zastavit. | Certifikát platný/žádný/nesoulad je správně rozlišen bez reálného webu. |
+| H55 | rozšíření | Rozšíření: firewall a pravidla | I-9-4-05 | Vstup: 4 požadavky aplikací. Výstup: povolit/zakázat/zeptat se s důvodem. | Žák nevejde do nastavení školního PC; používá schéma. |
+| H56 | rozšíření | Rozšíření: pokročilé sítě – OSI přehled | I-9-4-03 | Vstup: 7 názvů vrstev a 7 činností. Výstup: přiřazení. | Úspěch: alespoň 5 správných; jde o orientaci, ne memorování konfigurace. |
+| H57 | rozšíření | Rozšíření: SQL jako výběr a filtr | I-9-3-02 | Vstup: tabulka 6 knih. Výstup: 2 tituly splňující rok>2020 seřazené vzestupně. | Test je možné vyřešit papírově; SQL je volitelné a nehrazuje povinnou tabulku. |
+| H58 | rozšíření | Rozšíření: datový model evidence | I-9-3-03 | Vstup: knihy, výpůjčky, žáci-ID. Výstup: 3 tabulky a 2 vazby bez osobních údajů. | Kontrola: každý záznam vazby odkazuje na existující ID. |
+| H59 | rozšíření | Rozšíření: testování evidence | I-9-3-04 | Vstup: 3 testovací záznamy. Výstup: přijat/hraniční/odmítnut a návrh úpravy. | Případ: neexistující kniha je odmítnuta referenčním pravidlem. |
+| H60 | rozšíření | Rozšíření: API projekt – offline plán | I-9-1-03, I-9-4-03 | Vstup: uložená JSON data 5 dní. Výstup: dotaz, maximum a grafový závěr. | Žák nepoužívá přímý internet; vstupní soubor obsahuje čísla 1,3,2,6,4 → max 6. |
+| H61 | rozšíření | Rozšíření: 3D model – parametrický variant | I-9-4-02 | Vstup: rozměr 40/20/5 mm. Výstup: model se změnou šířky na 25 mm. | Po změně parametru se zkontroluje 40×25×5 mm; povinnost H27–H30 zůstává. |
+| H62 | rozšíření | Rozšíření: 3D tisk jako simulace | I-9-4-02 | Vstup: model a tabulka materiálů. Výstup: volba PLA/PETG a dvě rizika tisku. | Nástroj i tisk jsou nepovinné; papírový test zahrne orientaci a podporu. |
+| H63 | rozšíření | Rozšíření: uživatelské rozhraní projektu | I-9-2-05, I-9-3-01 | Vstup: 3 cílové role. Výstup: prototyp se dvěma pravidly přístupu. | Test: host vidí jen veřejný panel, správce editaci. |
+| H64 | rozšíření | Rozšíření: etické důsledky projektu | I-9-2-05, I-9-4-05 | Vstup: návrh doporučovací funkce. Výstup: 2 rizika a opatření. | Žák popíše falešné doporučení a možnost opt-out; skutečná profilace se neprovádí. |
+| H65 | rozšíření | Rozšíření: licence projektu a zdrojů | I-9-4-02 | Vstup: 3 fiktivní licence. Výstup: označení použitelné/nejisté/nepoužitelné. | CC-BY má uvedený autor; „licence neznámá“ se nepoužije. |
+| H66 | rozšíření | Rozšíření: testovací projekt A | I-9-2-06 | Vstup: hotový výstup. Výstup: 5 testovacích případů včetně chyby. | Pro všech 5 případů jsou očekávání, skutečnost a stav shoda/neshoda. |
+| H67 | rozšíření | Rozšíření: testovací projekt B a oprava | I-9-2-06, I-9-4-04 | Vstup: 2 neuspělé testy z H66. Výstup: 2 opravy a opakovaný test. | Po opravě oba neuspělé testy projdou; jiné scénáře se nesmí zhoršit. |
+| H68 | rozšíření | Rozšíření: T3 – sítě, bezpečnost, datové formáty | I-9-4-03 až I-9-4-05 | Vstup: schéma a připravené situace. Výstup: řešení a bezpečný postup. | Klíč obsahuje správnou cestu, jednu podmínku HTTPS a 3 kroky diagnostiky. |
+| H69 | rozšíření | Rozšíření: rozšířený projekt – prezentace | I-9-2-05, I-9-4-02 | Vstup: lokální projekt. Výstup: 5minutová ukázka a srovnání s plánem. | Žák uvede, které požadavky H36–H68 jsou volitelné a které povinné H1–H35 splněny. |
+| H70 | rozšíření | Rozšíření: portfolio, archiv a závěrečná reflexe | I-9-2-06, I-9-4-05 | Vstup: 3 výstupy ZŠ. Výstup: archiv bez osobních dat, test obnovení a reflexe. | Test: 3/3 soubory se znovu otevřou a student uvede 1 dovednost a 1 bezpečnostní pravidlo. |
+
+**Kontrola posloupnosti:** 70 různých H; H1–H35 povinné, H36–H70 rozšíření. 3D model H27–H30 je povinný; fyzický tisk pouze H31 jako rozšíření.

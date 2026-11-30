@@ -1,5 +1,11 @@
 # PŘÍPRAVA NA VYUČOVACÍ HODINU – MATEMATIKA
 
+
+> **Návaznost na tematický plán:** H133–H140 (logika); kombinatorika mimo povinnou sekvenci · logika povinná; KOMBINATORIKA = ROZŠÍŘENÍ
+> **RVP/ŠVP:** M-9-4-01; systémová kombinatorika není v ŠVP výslovně povinná. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
+
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
 | Matematika | 9. ročník | Kombinační a logické úlohy | H32 |
@@ -33,3 +39,4 @@ Z 4 druhů ovoce a 3 nápojů zapiš všech 12 kombinací. Výstup mohou být dv
 ## SHRNUTÍ A REFLEXE (40–45 min)
 SVP: hotový čárový strom a 4 možnosti.
 Nadaní: přidejte podmínku, že dvě konkrétní možnosti nesmí být současně a spočítejte jejich počet.
+

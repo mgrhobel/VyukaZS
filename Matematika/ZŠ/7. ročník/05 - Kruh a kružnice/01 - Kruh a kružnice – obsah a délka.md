@@ -1,4 +1,10 @@
 # Příprava na hodinu – Obsah kruhu a obvod kružnice
+
+
+> **Návaznost na tematický plán:** rozšíření/cílený přesah do 8. ročníku · ROZŠÍŘENÍ – mimo povinnou sekvenci 7. ročníku
+> **RVP/ŠVP:** ŠVP zařazuje kruh a kružnici do 8. ročníku. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 7. ročník | Příprava č. 15
 
 ---
@@ -212,3 +218,4 @@ c) Pokud by byl S = 28,26 cm², jaký je r?    (r = 3 cm)
 | Časové zvládnutí | /5 |
 | Zapojení žáků | /5 |
 | Srozumitelnost výkladu | /5 |
+

@@ -2,7 +2,7 @@
 
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
-| Matematika | 8. ročník | Středová souměrnost | H30 |
+| Matematika | 8. ročník | Středová souměrnost | H115–H116 |
 
 | Dotace | Cíle | RVP kód | Metody | Pomůcky |
 |---:|---|---|---|---|

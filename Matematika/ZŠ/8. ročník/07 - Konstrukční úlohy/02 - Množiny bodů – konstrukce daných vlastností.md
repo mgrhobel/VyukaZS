@@ -1,8 +1,10 @@
 # PŘÍPRAVA NA VYUČOVACÍ HODINU – MATEMATIKA
 
+> **Zařazení:** materiál pro 9. ročník, aktuálně uložený jako přesah mimo povinnou sekvenci H1–H140 8. ročníku.
+
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
-| Matematika | 8. ročník | Množiny bodů dané vlastnosti | H31 |
+| Matematika | 9. ročník | Množiny bodů dané vlastnosti | Mimo H1–H140 |
 
 | Dotace | Cíle | RVP kód | Metody | Pomůcky |
 |---:|---|---|---|---|

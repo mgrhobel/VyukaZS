@@ -1,5 +1,11 @@
 # PŘÍPRAVA NA VYUČOVACÍ HODINU
 
+
+> **Návaznost na tematický plán:** rozšíření mimo H1–H140 · ROZŠÍŘENÍ – neovlivňuje povinnou známku
+> **RVP/ŠVP:** bez výslovného povinného řádku ŠVP 9. ročníku. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
+
 | Předmět | Ročník | Téma | Hodina |
 |---|---:|---|---:|
 | Matematika | 9. ročník | Kvadratická rovnice (diskriminant) | H1 |
@@ -59,3 +65,4 @@ DIFERENCIACE
 HODNOCENÍ V HODINĚ
 
 - Pozorování při procvičování, kontrola exit-ticketu, vybrané úlohy u tabule.
+

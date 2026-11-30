@@ -8,13 +8,13 @@
 | **Předmět** | Matematika |
 | **Ročník** | 8. |
 | **Téma hodiny** | Mocniny – umocňování, druhá a třetí odmocnina |
-| **Číslo hodiny v sekvenci** | H5–H6 (ze Sekvence 8. ročník, před Pythagorovou větou) |
-| **Časová dotace** | 45 minut |
+| **Číslo hodiny v sekvenci** | Modul H7–H24; jádrem této přípravy jsou H7–H18 |
+| **Časová dotace** | 12 × 45 minut; ukázky souboru se rozdělují po jedné dovednosti na H |
 | **Cíle hodiny** | Žák vypočítá druhou a třetí mocninu přirozeného čísla; odhadne a určí druhou odmocninu; použije kalkulačku pro odmocniny nečtvercových čísel |
 | **Výstup RVP ZV** | M-9-1-01 Číslo a proměnná – mocniny a odmocniny |
 | **Metody** | Výklad s příklady, frontální procvičování, individuální práce, tabulka mocnin |
 | **Pomůcky** | Tabule, sešit, kalkulačka (od H6 nebo kapesní), pracovní list |
-| **Návaznost** | Předchozí: H4 – opakování celočíselné aritmetiky. Příští: H7 – Pythagorova věta (využívá a²) |
+| **Návaznost** | Předchozí: H6 – shrnutí diagnostiky. Následuje H19 – vědecký zápis a H23–H24 – T1 a rozbor. |
 
 ---
 

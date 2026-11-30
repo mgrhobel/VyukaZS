@@ -8,13 +8,13 @@
 | **Předmět** | Matematika |
 | **Ročník** | 8. |
 | **Téma hodiny** | Válec – síť, povrch a objem; aplikační slovní úlohy s π |
-| **Číslo hodiny v sekvenci** | H33–H34 (ze Sekvence 8. ročník) |
-| **Časová dotace** | 45 minut |
+| **Číslo hodiny v sekvenci** | Modul H93–H108; jádro této přípravy H94–H106 |
+| **Časová dotace** | 13 × 45 minut; každá H pracuje s jinou reprezentací nebo počítanou veličinou |
 | **Cíle hodiny** | Žák popíše části válce; nakreslí síť válce; odvodí a zapíše vzorce pro povrch a objem válce; vypočítá S a V z daných r, v; řeší inverzní a aplikační slovní úlohy |
 | **Výstup RVP ZV** | M-9-3-10 – Načrtne a sestrojí sítě základních těles; vypočítá povrch a objem válce a dalších těles |
 | **Metody** | Síť z papírového válce, výklad odvozením, frontální procvičení, aplikační úlohy, exit ticket |
 | **Pomůcky** | Plechovka od konzervky nebo papírový válec (1 ks), nůžky, pravítko, kalkulačka, tabule |
-| **Návaznost** | Předchozí: H31–H32 – Kružnice (tečna, vepsaná, opsaná). Příště: H35–H36 – Kužel |
+| **Návaznost** | Předchozí: H93 – vlastnosti válce. Následuje H107–H108 – T4 a rozbor. Kužel je v tomto ŠVP učivo 9. ročníku. |
 
 ---
 

@@ -1,4 +1,10 @@
 # Příprava na hodinu – Finanční matematika: úrok, DPH, sleva
+
+
+> **Návaznost na tematický plán:** H1–H16 · povinná část
+> **RVP/ŠVP:** M-9-1-06; ŠVP 9. ČaP – finanční matematika. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 9. ročník | Příprava č. 21
 
 ---
@@ -258,3 +264,4 @@ b) Kolik mám po 2 letech se složeným úrokem?
 c) Jaký je rozdíl?
 
    ___________________________________
+

@@ -1,4 +1,10 @@
 # Příprava na hodinu – Obsah rovnoběžníku a lichoběžníku
+
+
+> **Návaznost na tematický plán:** H63–H82 · povinná část
+> **RVP/ŠVP:** M-9-3-02, M-9-3-04; ŠVP 7. GRP. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 7. ročník | Příprava č. 20
 
 ---
@@ -232,3 +238,4 @@ Kolik je potřeba m² plechu na pokrytí jedné strany střechy?
 Postup: ___________________________
 
 Výsledek: _________________________
+

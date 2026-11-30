@@ -8,13 +8,13 @@
 | **Předmět** | Matematika |
 | **Ročník** | 8. |
 | **Téma hodiny** | Mnohočleny – násobení, algebraické vzorce, rozklad na součin |
-| **Číslo hodiny v sekvenci** | H27–H30 (ze Sekvence 8. ročník) |
-| **Časová dotace** | 45 minut |
+| **Číslo hodiny v sekvenci** | Modul H25–H42; tato příprava pokrývá H31–H38 |
+| **Časová dotace** | 8 × 45 minut; jedna operace na H, poté T2 v H41 |
 | **Cíle hodiny** | Žák sečte a odečte mnohočleny; vynásobí monomon × mnohočlen a mnohočlen × mnohočlen; použije vzorce (a±b)² a (a+b)(a−b); rozloží mnohočlen vytýkáním a pomocí vzorců |
 | **Výstup RVP ZV** | M-9-1-07 – Matematizuje jednoduché reálné situace s využitím proměnných; provádí operace s mnohočleny |
 | **Metody** | Postupný výklad s příklady, řízeného procvičení, párová kontrola, exit ticket |
 | **Pomůcky** | Tabule, sešit |
-| **Návaznost** | Předchozí: H23–H26 – Soustava lineárních rovnic. Příště: H31–H32 – Kružnice (tečna, vepsaná, opsaná) |
+| **Návaznost** | Předchozí: H29–H30 – sčítání a odčítání mnohočlenů. Následuje H39–H42 – modelování, T2 a rozbor. |
 
 ---
 

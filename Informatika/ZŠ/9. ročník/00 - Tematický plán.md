@@ -1,192 +1,39 @@
 # Informatika – 9. ročník ZŠ
-## Tematický plán
+## Tematický plán H1–H70
 
-**Hodinová dotace:** 1–2 hodiny týdně · celkem cca **35–70 hodin** za rok  
-**Podklad:** Nový RVP ZV – oblast *Informatika* (povinně od **1. 9. 2024** pro 2. stupeň)
+**Dotace:** 35 hodin povinné (H1–H35) + 35 hodin rozšiřující (H36–H70). Každá hodina trvá 45 minut.
 
-> 📌 V 9. ročníku žáci završují ZŠ cyklus. Pracují s reálnými API, vizualizují data,  
-> realizují závěrečný projekt a reflektují digitální svět kriticky a zodpovědně.
+**Zdroje:** RVP ZV 2023, Část C, kap. 6; konkrétní řádky `INF_osnovy.md` pro 9. ročník. ŠVP výslovně přiřazuje blokové programování, sítě, web/cloud, bezpečnost, IS, typické závady a 3D model. Vlastní 3D modelování je povinné; fyzický tisk může být rozšíření.
 
-> **Povinné jádro:** blokové opakování algoritmizace, pracovní síťové pojmy (klient, server, switch, IP, DNS, HTTP/HTTPS, URL, cloud), aktualizace, antivir, firewall, zálohování, 2FA, postup řešení typických závad a 3D modelování podle ŠVP 4. ZŠ. **Rozšiřující:** pokročilé Python API a datová knihovna, pokročilé síťové nástroje, SQL a databázový návrh.
->
-> **RVP vazby jádra:** I-9-2-02, I-9-2-05, I-9-3-01, I-9-3-02, I-9-3-03, I-9-3-04, I-9-4-03, I-9-4-04, I-9-4-05.
+## Povinné jádro H1–H35
+| Blok | Hodiny | Okruh a RVP | Konkrétní cílový výstup |
+|---|---:|---|---|
+| Algoritmizace v blokovém programu | H1–H10 | AP: I-9-2-01, I-9-2-02, I-9-2-03, I-9-2-05, I-9-2-06 | Žák dekomponuje úlohu, použije podmínku, cyklus, proměnnou a vlastní blok a ověří 3 případy. |
+| Sítě, web a cloud | H11–H18 | DT: I-9-4-03, I-9-4-04 | Žák zakreslí cestu klient–switch–server a vysvětlí IP, DNS, URL a HTTP/HTTPS. |
+| Bezpečnost a identita | H19–H23 | DT/IS: I-9-4-05, I-9-3-01 | Žák navrhne aktualizaci, zálohu, 2FA, omezení cookies a rizikový postup. |
+| IS školy a typické závady | H24–H26 | IS/DT: I-9-3-01, I-9-4-04 | Žák popíše 4 prvky IS, práva a bezpečně řeší 3 typické závady. |
+| 3D model a export | H27–H30 | DT/DIM: I-9-4-02, I-9-1-03, I-9-1-04 | Žák vytvoří rozměrový model 40×20×5 mm, zkontroluje geometrii a exportuje ji znovuotevíratelným formátem. |
+| Dokumentace, projekt a testování | H31–H35 | AP/DT: I-9-2-02, I-9-2-06, I-9-4-02 | Žák projde zadání, návrh, minimální verzi, 3 testy, uložení a obhajobu; H31 zdokumentuje 3D výstup bez povinného tisku. |
+| **Součet** | **35 h** | | |
 
----
+## Rozšíření H36–H70
+| Blok | Hodiny | Zařazení | Výstup |
+|---|---:|---|---|
+| Python a data | H36–H47, H60–H61 | rozšíření | Lokální program/API ukázka s 3 testy bez instalace a internetu. |
+| Web a JavaScript | H48–H51 | rozšíření | Přístupná lokální stránka s jednou událostí; bez sběru dat. |
+| Pokročilé sítě a bezpečnost | H52–H56, H68 | rozšíření | Síťový model, DNS interpretace, certifikát a firewall pouze diagnosticky. |
+| SQL, evidence a 3D tisk | H57–H59, H62 | rozšíření | Papírový SQL, evidence s testy a volitelný plán tisku. |
+| Projekt, licence a portfolio | H63–H67, H69–H70 | rozšíření | Obhajoba, etické zhodnocení, 5 testů a archiv. |
+| **Součet** | **35 h** | | |
 
-## Přehled tematických celků – 9. ročník
+## Povinné návaznosti
+- T1: H10 – blokové algoritmy a ladění.
+- T2: H34 – funkční projekt, lokální soubor a 3 testy.
+- 3D model H27–H30 je závazný podle ověřeného ŠVP; fyzický tisk je pouze H62 rozšíření.
+- H31–H35 představují závěrečný projekt a nesmějí být nahrazeny API, SQL ani Pythonem.
 
-| # | Tematický celek | Okruh RVP | Orientační počet hodin |
-|---|---|---|---|
-| 1 | Python pokročile – API, vizualizace | AP, DIM | 10 |
-| 2 | Závěrečný projekt (návrh, vývoj, prezentace) | AP, IS | 12 |
-| 3 | Kybernetická bezpečnost | DT, IS | 4 |
-| 4 | Informační společnost, AI a etika | IS | 4 |
-| 5 | Reflexe a opakování celého ZŠ cyklu | všechny | 4 |
-| **Celkem** | | | **~34** |
+## SVP, bezpečnost a offline alternativa
+- **SVP:** předvyplněný diagram, menší datový rozsah, vzorový první krok, více času nebo ústní/papírová odpověď.
+- Sítě se procvičují na fiktivních kartách a adresách z dokumentačních rozsahů; příkazová diagnostika není podmínkou.
+- 3D model lze vytvořit v lokální či připravené školní aplikaci; bez aplikace se použije rozměrová skica a papírový model. Instalace ani tiskárna se nevyžaduje.
 
----
-
-## Měsíční rozvrh (počítáme s 1–2 h/týden)
-
-### ZÁŘÍ–ŘÍJEN (cca 14 hodin)
-
-**Celek 1 – Python pokročile** (10 h)
-- Vstupní diagnostika: soubory, CSV, matplotlib, JavaScript z 8. ročníku
-- Knihovny třetích stran: `pip install requests matplotlib`
-- HTTP API: stažení dat z webu, zpracování JSON odpovědi
-- Vizualizace dat (matplotlib):
-  - Spojnicový graf, sloupcový graf, bodový diagram
-  - Popis os, nadpis, mřížka
-- Zpracování JSON: práce s vlastními JSON soubory + API dat
-  - `json.load()`, `json.dump()`, filtrování strukturovaných dat
-
-```python
-import requests
-odpoved = requests.get(
-    "https://api.open-meteo.com/v1/forecast"
-    "?latitude=50.07&longitude=14.42&current_weather=true"
-)
-data = odpoved.json()
-print("Teplota v Praze:", data["current_weather"]["temperature"], "°C")
-```
-
-**Projekt: Datový průzkum** (4 h)
-- Žáci stáhnou reálná data (počasí, kurzy, sporty) via API nebo CSV
-- Zpracují statistiky v Pythonu, vizualizují (matplotlib)
-- Prezentace 5 min: grafy na obrazovce, interpretace dat
-
----
-
-### LISTOPAD–PROSINEC (cca 14 hodin)
-
-**Celek 2 – Závěrečný projekt: zahájení** (8 h)
-- Zadání a brainstorming: volné téma, musí řešit reálný problém
-- Příklady úspěšných projektů:
-  - Aplikace na správu kapesného (Python + soubory)
-  - Web s recenzemi knih (HTML + CSS + JS)
-  - Bot na analýzu sportovních výsledků (Python + API)
-  - Automatizovaný deník počasí (Python + matplotlib)
-- Postup: Výběr tématu → schválení → analýza + návrh → kódování
-
-**Celek 4 – Informační společnost a AI** (4 h)
-- Co je strojové učení: trénink na datech vs. naprogramovaná pravidla
-- Demo: teachablemachine.withgoogle.com (trénink rozpoznávače gest)
-- Bias v datech → bias v AI
-- Autorská práva na kód: open source, GPL, MIT licence
-- Kariéry v IT: programátor, datový analytik, UX designér, kybernetická bezpečnost
-
-**Opakování a příprava na pololetí** (2 h)
-- Písemka: JavaScript, Python (CSV, JSON, matplotlib)
-
----
-
-### LEDEN–ÚNOR (cca 14 hodin)
-
-**Celek 2 – Závěrečný projekt: vývoj** (12 h)
-- H40: Analýza + návrh (schéma, pseudokód, datový model)
-- H41–H44: Kódování – učitel konzultuje, poskytuje zpětnou vazbu
-- H45: Testování a ladění
-- H46: Dokumentace (README, komentáře, uživatelská příručka)
-
-**Celek 3 – Kybernetická bezpečnost** (2 h)
-- Typy útoků: phishing, malware, ransomware, **social engineering**
-- Social engineering: manipulace lidí k prozrazení informací (demo: analýza phishingového e-mailu)
-- Šifrování: symetrické vs. asymetrické (RSA princip), HTTPS
-- Dvoufaktorová autentizace (2FA), správce hesel
-
----
-
-### BŘEZEN–DUBEN (cca 12 hodin)
-
-**Celek 2 – Závěrečný projekt: prezentace** (8 h)
-- Každý žák/pár má 7 minut:
-  - 3 min: demo (ukázka funkčnosti)
-  - 2 min: kód (co bylo nejzajímavější)
-  - 2 min: Q&A (spolužáci + učitel)
-
-Hodnocení (veřejná rubrika):
-| Kritérium | Body |
-|---|---|
-| Funkčnost (bez pádu, splňuje zadání) | 5 |
-| Technická úroveň (funkce, soubory/CSV/API, matplotlib…) | 4 |
-| Nápad a originalita | 3 |
-| Dokumentace a čitelnost kódu | 3 |
-| Prezentace | 3 |
-| Odpovědi na otázky | 2 |
-| **Max** | **20** |
-
-**Celek 3 – Kybernetická bezpečnost** (pokračování, 4 h)
-- Sítě a protokoly: OSI model přehled, TCP/IP, HTTP(S), DNS
-- XSS (cross-site scripting) – základní pojem
-- DevTools → Network tab: sledovat HTTP požadavky
-- GDPR: co to je, jaká máme práva jako uživatelé i vývojáři
-
----
-
-### KVĚTEN–ČERVEN (cca 10 hodin)
-
-**Celek 5 – Reflexe a závěr** (4 h)
-- Myšlenková mapa: „Co vím o informatice" vs. 6. ročník
-- „Dopis budoucímu žákovi 6. ročníku" – co bys poradil/a?
-  (Archivováno, předčítáno novým šestákům)
-
-**Volitelná témata** (4 h, dle zájmu třídy)
-- Option A: Pokročilý Python (pandas, data science)
-- Option B: Mobilní vývoj (MIT App Inventor)
-- Option C: Herní vývoj (Pygame základy)
-- Option D: Kryptografie a šifry v Pythonu
-
-**Závěrečné hodiny** (2 h)
-- Kahoot: nejlepší otázky z celého ZŠ cyklu
-- Diplomy za projekty, doporučení pro SŠ
-
----
-
-## Klíčové dovednosti pro konec 9. ročníku
-
-- [ ] Napsat a spustit Python program (input, if, for, funkce, soubory/CSV)
-- [ ] Použít API k načtení reálných dat a vizualizovat je v matplotlib
-- [ ] Analyzovat data v tabulkovém procesoru (COUNTIF, kontingenční tabulka)
-- [ ] Vysvětlit strukturu HTTP komunikace a principy HTTPS
-- [ ] Vytvořit jednoduchou HTML stránku s CSS a interaktivním JavaScriptem
-- [ ] Rozpoznat phishing, social engineering a dezinformaci; vysvětlit GDPR základy
-
----
-
-## Typické problémy žáků a prevence
-
-| Problém | Prevence |
-|---|---|
-| Projekt příliš ambiciózní, nestihne se | Při schvalování tématu odhadni rozsah; doporučit MVP |
-| Žák nedokáže vysvětlit zkopírovaný kód | Povinnost odevzdat s komentáři; ústní otázky při prezentaci |
-| Chybí dokumentace (README) | Dokumentace je součástí hodnocení (3b); ukázat vzor |
-
----
-
-## Doporučené zdroje pro učitele i žáky
-
-| Zdroj | Obsah | URL |
-|---|---|---|
-| Thonny IDE | Python vývojové prostředí (ZŠ-friendly) | thonny.org |
-| replit.com | Online Python prostředí bez instalace | replit.com |
-| cs50.harvard.edu/x | Harvard kurz CS50 (zdarma, anglicky) | cs50.harvard.edu/x |
-| edu.cz/informatika | Metodická podpora RVP Informatika (MŠMT) | edu.cz |
-| imysleni.cz | Materiály k výpočetnímu myšlení pro ZŠ | imysleni.cz |
-| umimeprogramovat.cz | Česky, cvičení pro Python | umimeprogramovat.cz |
-| kaggle.com | Datasety a data science kurzy | kaggle.com |
-| github.com | Správa kódu, portfolio | github.com |
-| teachablemachine.withgoogle.com | AI bez kódu | teachablemachine.withgoogle.com |
-| w3schools.com | HTML, CSS, Python reference | w3schools.com |
-
----
-
-## Hodnocení projektů – kritéria
-
-| Kritérium | Body |
-|---|---|
-| Program / stránka funguje správně (splňuje zadání) | 40 % |
-| Kód / HTML je čitelný a komentovaný | 20 % |
-| Projekt je originální / má vlastní přínos | 20 % |
-| Prezentace a vysvětlení (žák rozumí, co napsal) | 20 % |
-
-> ⚠️ Pokud žák nedokáže vysvětlit, jak jeho kód funguje, projekt pravděpodobně zkopíroval. Vždy se zeptat na aspoň 1–2 detailní otázky.

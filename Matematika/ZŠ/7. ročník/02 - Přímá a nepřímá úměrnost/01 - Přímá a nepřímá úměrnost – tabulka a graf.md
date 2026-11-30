@@ -1,4 +1,10 @@
 # Příprava na hodinu – Přímá a nepřímá úměrnost
+
+
+> **Návaznost na tematický plán:** H25–H40 · povinná část
+> **RVP/ŠVP:** M-9-2-03; ŠVP 7. ZaPrD – úměrnost. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
+
+---
 ## Matematika 7. ročník | Příprava č. 05
 
 ---
@@ -166,3 +172,4 @@ Součin: x · y = 120 (délka trasy 120 km je konstantní)
 | Časové zvládnutí | /5 |
 | Zapojení žáků | /5 |
 | Srozumitelnost výkladu | /5 |
+
