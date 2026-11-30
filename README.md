@@ -9,6 +9,10 @@ Komplexní výukové materiály pro návrat do školní třídy. Pokrývají cel
 ```
 VyukaZS/
 ├── README.md                          ← tento soubor
+├── 00 - Průřezová témata/             ← společná RVP metodika a matice integrace PT
+│   ├── README.md
+│   ├── 00 - Přehled průřezových témat.md
+│   └── 01 - Matice integrace do předmětů.md
 ├── 00 - Přehled a plán.md             ← roční plán, hodinové dotace, přehled témat
 ├── 07 - Zdroje a metodika.md          ← admin checklist, tipy pro návrat do školy
 ├── Učebnice a materiály.md            ← přehled učebnic Prometheus + stránkové reference
@@ -66,6 +70,7 @@ VyukaZS/
 4. **Test pro žáky** → `Matematika/Testy/[ročník] - Testy.md`
 5. **Učebnice** → `Učebnice a materiály.md` (Prometheus, Fraus, stránkové reference)
 6. **Nápady na hry a procvičování** → `Nápady na procvičování.md`
+7. **Průřezová témata** → `00 - Průřezová témata/README.md`
 
 ---
 
@@ -76,6 +81,7 @@ VyukaZS/
 | **RVP ZV 2023 – Informatika** | Velká reforma: informatika je nově povinná na celém 2. stupni, zaměřena na algoritmické myšlení a programování (Scratch, Python, HTML). Kancelářský software není těžiště. |
 | **JPZ (Jednotná přijímací zkouška)** | Od března 9. ročníku věnovat většinu hodin matematiky přípravě na JPZ. Testy zdarma na [cermat.cz](https://cermat.cz). Bez kalkulačky. |
 | **Učebnice – Prometheus** | Modrý rámeček = definice, žlutý = vzorový příklad, bílý = procvičení, červené hvězdičky = rozšíření. Sbírka úloh (SÚ) je nezbytný doplněk. |
+| **Průřezová témata** | Společná pravidla a mapy integrace jsou v `00 - Průřezová témata/`. V nových hodinách je zapisujeme jako `🧩 PT: OSV · MDV`; starší značení `MV` znamená Mediální výchovu. Konkrétní ročníkové zařazení ověřujeme v aktuálním ŠVP. |
 | **Hejného matematika** | Někteří žáci 6. ročníku mohli přijít z 1. stupně s Hejného metodou – konstruktivistický přístup bez algoritmů. Je dobré s tím počítat při úvodu. |
 | **Sekvence hodin – reference stránek** | Reference „SÚ str. X, č. Y–Z" jsou orientační; ověřte s konkrétním vydáním učebnice, které škola používá. |
 
