@@ -4,9 +4,10 @@
 **Hodinová dotace:** 1 h/týden · ~34 týdnů = ~34 hodin celkem  
 **Prostředí:** Python (Thonny), VS Code, HTML/CSS/JS, Excel / LibreOffice Calc
 
-> 📌 **8. ročník:** Python jako hlavní jazyk – slovníky, grafika (Turtle), datová analýza (Excel + Python v paměti), web (HTML/CSS/JS).  
-> Cíl: žáci napíší funkční program, vytvoří webovou stránku s JavaScriptem a provedou datový průzkum z reálných dat.  
-> 📎 *Python: soubory, try/except, CSV modul, matplotlib → viz Střední Škola/ složka.*
+> 📌 **8. ročník:** Povinné jádro tvoří tabulkový procesor, evidence dat, řazení, filtrování, funkce a vzorce.
+> Python, web, Turtle, soubory, chyby a API jsou rozšiřující bloky, pokud to potvrdí ŠVP konkrétní školy.
+
+> **Povinné jádro:** tabulkový procesor, řazení, filtrování, funkce/vzorce, návrh evidence a ověření její funkčnosti. **Rozšiřující:** pokročilé soubory, výjimky, SQL, API a pokročilé webové technologie, pokud nejsou potvrzené školním ŠVP.
 
 ---
 

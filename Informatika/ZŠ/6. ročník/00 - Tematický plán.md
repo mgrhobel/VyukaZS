@@ -29,6 +29,9 @@
 | 4 | Algoritmizace – vývojové diagramy | AP | 8 |
 | 5 | Blokové programování – Scratch | AP | 14 |
 | 6 | Tabulkový procesor – základy | DIM | 8 |
+| 7 | Hardware a software | DT | 6 |
+| 8 | Soubory, složky a formáty | DT | 4 |
+| 9 | Informační systémy – role uživatelů | IS | 4 |
 | **Celkem** | | | **~50** |
 
 *(Při 1 h/týden použij přibližně polovinu hodin, vyber nejdůležitější celky.)*

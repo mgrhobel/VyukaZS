@@ -7,14 +7,14 @@ PŘÍPRAVA NA VYUČOVACÍ HODINU – INFORMATIKA
 
 Datum:          _______________
 Třída:          9.
-Hodina č.:      H55  (volitelná/rozšiřující hodina – Blok 4)
+Hodina č.:      H55  (povinná hodina dle ŠVP 4. ZŠ – Blok 4)
 Časová dotace:  45 minut
 
 NÁSTROJ:   ✓ Tinkercad (tinkercad.com) – online, zdarma, bez instalace
            □ 3D tiskárna (demo, pokud je k dispozici) nebo ukázka sliceru
            □ Alternativa: BlocksCAD, FreeCAD (složitější), Blender (pokročilý)
 
-TEMATICKÝ CELEK: Blok 4 – Pokročilé digitální technologie (SVP)
+TEMATICKÝ CELEK: Blok 4 – Digitální technologie (povinné dle ŠVP 4. ZŠ)
 TÉMA HODINY:     3D modelování v Tinkercad a principy 3D tisku
 ```
 
@@ -31,7 +31,7 @@ TÉMA HODINY:     3D modelování v Tinkercad a principy 3D tisku
 - Žák vytvoří jednoduchý 3D model v prostředí Tinkercad (min. ze 3 tvarů)
 - Žák exportuje model jako `.stl` soubor a popíše postup přípravy pro tisk
 
-**RVP vazba:** Volitelné rozšiřující učivo. Může podpůrně rozvíjet I-9-1-03 (modelování situace) a I-9-4-02 (správné ukládání a přenos 3D souborů); kód I-9-4-02 není samostatný výstup pro 3D modelování.
+**RVP vazba:** Povinné téma podle ŠVP 4. ZŠ; podpůrně rozvíjí I-9-1-03 (modelování situace) a I-9-4-02 (správné ukládání a přenos souborů). 3D modelování je závazně zařazené výstupy dané ŠVP.
 
 ---
 

@@ -7,6 +7,10 @@
 > 📌 V 9. ročníku žáci završují ZŠ cyklus. Pracují s reálnými API, vizualizují data,  
 > realizují závěrečný projekt a reflektují digitální svět kriticky a zodpovědně.
 
+> **Povinné jádro:** blokové opakování algoritmizace, pracovní síťové pojmy (klient, server, switch, IP, DNS, HTTP/HTTPS, URL, cloud), aktualizace, antivir, firewall, zálohování, 2FA, postup řešení typických závad a 3D modelování podle ŠVP 4. ZŠ. **Rozšiřující:** pokročilé Python API a datová knihovna, pokročilé síťové nástroje, SQL a databázový návrh.
+>
+> **RVP vazby jádra:** I-9-2-02, I-9-2-05, I-9-3-01, I-9-3-02, I-9-3-03, I-9-3-04, I-9-4-03, I-9-4-04, I-9-4-05.
+
 ---
 
 ## Přehled tematických celků – 9. ročník

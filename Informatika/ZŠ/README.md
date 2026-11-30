@@ -45,6 +45,14 @@ Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy a dá
 
 ## Co patří kde
 
+**Aktualizace po ručním auditu:**
+- Povinné jádro se řídí konkrétními kódy RVP ZV 2023; obecná podobnost tématu nestačí.
+- 3D modelování je povinné podle ŠVP 4. ZŠ; u jiného ŠVP ověřit ročníkové rozložení.
+- Každé rozšiřující téma se musí ověřit ve ŠVP konkrétní školy.
+- SQL, ER modely, pokročilá síťová diagnostika, pokročilé Python soubory/API a databázové knihovny jsou rozšiřující.
+- Každá příprava musí mít offline variantu, pokud používá online službu.
+- Konkrétní dostupnost služby, školní licence a školní účty se musí ověřit před použitím.
+
 ### ✅ ZŠ (Základní škola) – RVP ZV 2023
 Obsah, který RVP ZV 2023 explicitně uvádí pro 2. stupeň ZŠ:
 - Algoritmizace a blokové programování (Scratch)

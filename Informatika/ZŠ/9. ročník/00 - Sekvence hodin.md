@@ -7,6 +7,8 @@
 > 📌 **9. ročník:** Závěrečný rok ZŠ – pokročilý Python (API, datová analýza v Excelu), závěrečný projekt,  
 > kybernetická bezpečnost a reflexe celého cyklu. Žáci opouštějí ZŠ digitálně gramotní.
 
+> **Hranice povinného učiva:** síťové pojmy, bezpečnost, zálohování, typické závady, 3D modelování dle ŠVP 4. ZŠ a závěrečný praktický projekt tvoří jádro. API, pokročilé knihovny a pokročilá síťová diagnostika jsou rozšíření. Každá hodina má offline alternativu.
+
 ---
 
 ## 9. ROČNÍK (~34 hodin)
@@ -305,14 +307,6 @@ H55–H56: Dle zájmu třídy:
   Option B: Mobilní vývoj (MIT App Inventor)
   Option C: Herní vývoj (Pygame základy)
   Option D: Pokročilé API projekty (více zdrojů, kombinování dat)
-  Option E: 3D modelování a 3D tisk (příprava 19):
-    Software: Tinkercad (online, zdarma) nebo Blender (základy)
-    Pojmy: mesh, vertex, edge, face; manifold těleso
-    Workflow: návrh → STL export → slicování → tisk
-    Aplikace: prototypování, design, architektura, medicína
-    Prakticky: žáci navrhnou jednoduchý předmět (přívěsek, jmenovka) a exportují STL
-    Hodnocení: návrh (5b), prezentace záměru (3b), technická správnost (2b) = 10b
-
 H57–H58: Závěrečné hodiny
   Kahoot: nejlepší otázky z celého ZŠ cyklu
   Diplomy za projekty, fotka třídy u práce, doporučení pro SŠ

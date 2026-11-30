@@ -4,8 +4,10 @@
 **Hodinová dotace:** 1–2 hodiny týdně · celkem cca **35–70 hodin** za rok  
 **Podklad:** Nový RVP ZV – oblast *Informatika* (povinně od **1. 9. 2024** pro 2. stupeň)
 
-> 📌 V 8. ročníku přecházíme k **pokročilému Pythonu** – slovníky, soubory, grafika (Turtle), kryptografie a datová analýza s CSV.  
-> Žáci rozšíří znalosti webu o JavaScript a naučí se pracovat s tabulkovými daty v Excelu i Pythonu.
+> 📌 Povinné jádro 8. ročníku tvoří tabulky a evidence dat, řazení, filtrování, funkce a vzorce.
+> Pokročilý Python, Turtle, soubory, výjimky, API a JavaScript jsou rozšiřující, pokud to potvrdí ŠVP konkrétní školy.
+
+> **Obsahová hranice:** Povinné jádro 8. ročníku podle ŠVP tvoří řazení a filtrování dat, funkce a vzorce v tabulkovém procesoru, návrh evidence, ověření funkčnosti a typické závady. Pokročilé soubory, výjimky, Python API, databázové knihovny, SQL a Turtle jsou rozšiřující; zařadit je pouze tehdy, pokud to potvrzuje ŠVP konkrétní školy.
 
 ---
 
