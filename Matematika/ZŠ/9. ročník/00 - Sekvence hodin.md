@@ -4,6 +4,7 @@
 **Dotace:** 4 h/týden, 140 h · každá položka H odpovídá jedné vyučovací hodině (45 min).
 **Podklad:** RVP ZV 2023 a konkrétní řádky M_osnovy.md použití ŠVP 4. ZŠ; Prometheus a SÚ jsou uváděny pouze orientačně, protože nebylo ověřeno vydání.
 Kvadratické rovnice/funkce, systematická trigonometrie a kombinatorika nejsou v použitém ŠVP povinné a jsou označeny jako rozšíření. JPZ blok je součást pouze H125–H131; CERMAT formát používá jen tato simulace.
+Pro H1–H140 nahrazuje opakované společné ověření konkrétní úlohou v souboru `01 - Ověření H1–H140 – doplněk k sekvenci.md`. Jde o zpřesnění stejných hodin, nikoli o další hodiny.
 
 | H | Téma a pozorovatelný výstup | RVP / ŠVP | Ověření cíle (výstup žáka) | DÚ |
 |---:|---|---|---|---|

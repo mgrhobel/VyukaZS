@@ -14,13 +14,13 @@
 | **Předmět** | Matematika |
 | **Ročník** | 7. |
 | **Téma hodiny** | Číslo π, obvod kružnice, obsah kruhu – odvození, výpočty, aplikace |
-| **Číslo hodiny v sekvenci** | H36–H37 (ze Sekvence 7. ročník) |
+| **Zařazení** | Samostatná 45minutová rozšiřující příprava; nepřiřazuje se k povinné sekvenci 7. ročníku. |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák vysvětlí, co je číslo π a odkud pochází; vypočítá obvod kružnice a obsah kruhu; řeší inverzní úlohy (hledá r nebo d z obvodu/obsahu); aplikuje ve slovní úloze |
 | **Výstup RVP ZV** | M-9-3-04 – Odhaduje a vypočítá obsah a obvod základních rovinných útvarů; využívá vzorce |
 | **Metody** | Experimentální odvození π (měření), výklad vzorců, frontální procvičení, aplikační úloha, exit ticket |
 | **Pomůcky** | Kružnice různých velikostí vystřižené z papíru nebo plastové víčka, provázek nebo niť, pravítko, kalkulačka, tabule |
-| **Návaznost** | Předchozí: H34–H35 – Obsah a obvod rovnoběžníku a lichoběžníku. Příště: H38 – Kruh: inverzní úlohy a složené útvary |
+| **Návaznost** | Volitelný přesah k učivu 8. ročníku podle ŠVP; nezařazovat do hodin H34–H38 7. ročníku. |
 
 ---
 

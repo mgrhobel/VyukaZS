@@ -14,25 +14,25 @@
 | **Předmět** | Matematika |
 | **Ročník** | 7. |
 | **Téma hodiny** | Statistika – průměr, medián, modus, variační rozpětí |
-| **Číslo hodiny v sekvenci** | H46–H47 (ze Sekvence 7. ročník) |
+| **Zařazení** | Samostatná 45minutová rozšiřující příprava; nepřiřazuje se k povinné sekvenci 7. ročníku. |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák vypočítá průměr, medián a modus ze souboru dat; zvolí vhodnou charakteristiku; interpretuje výsledky |
 | **Výstup RVP ZV** | M-9-2-01 Závislosti, vztahy a práce s daty – vyhledává, vyhodnocuje a zpracovává data; M-9-2-02 porovnává soubory dat |
-| **Metody** | Sběr reálných dat, výklad, skupinová analýza, diskuse o interpretaci |
+| **Metody** | Práce s modelovým souborem, výklad, skupinová analýza, diskuse o interpretaci |
 | **Pomůcky** | Tabule, pracovní list, kalkulačky, (volitelně: Excel/tabulkový procesor) |
-| **Návaznost** | Předchozí: H45 – diagramy a tabulky. Příští: H48 – statistické šetření ve třídě (projekt) |
+| **Návaznost** | Volitelný přesah k učivu statistiky v 9. ročníku podle ŠVP; nezařazovat do hodin H45–H48 7. ročníku. |
 
 ---
 
 ## PRŮBĚH HODINY
 
-### 1. ÚVOD – Sběr dat ze třídy (5 min)
+### 1. ÚVOD – Práce s modelovým souborem (5 min)
 
-Učitel nasbírá reálná data od žáků (počet sourozenců):
+Učitel použije předpřipravená fiktivní data o počtu sourozenců; žáci nesdělují ani nezapisují vlastní rodinné údaje.
 
-> „Zvedněte ruku: kdo má 0 sourozenců? 1? 2? 3? víc?"
+> „Kolik záznamů má hodnotu 0, kolik hodnotu 1 a jakým číslem popíšeme celý soubor?"
 
-Učitel zapíše na tabuli (příklad dat pro 20 žáků):
+Učitel zapíše na tabuli (příklad fiktivních dat pro 20 záznamů):
 ```
 0, 1, 2, 1, 3, 1, 0, 2, 1, 1, 4, 2, 1, 0, 1, 2, 3, 1, 1, 2
 ```
@@ -48,18 +48,18 @@ Učitel zapíše na tabuli (příklad dat pro 20 žáků):
 průměr x̄ = (součet všech hodnot) / (počet hodnot)
 ```
 
-**Výpočet z dat třídy:**
+**Výpočet z modelových dat:**
 ```
 Součet: 0+1+2+1+3+1+0+2+1+1+4+2+1+0+1+2+3+1+1+2 = 29
 Počet: 20
 Průměr: 29 / 20 = 1,45
 ```
 
-**Interpretace:** „Průměrný žák naší třídy má 1,45 sourozence."
+**Interpretace:** „V modelovém souboru připadá průměrně 1,45 sourozence na záznam."
 
 **Výhody a nevýhody průměru:**
 - Využívá všechna data ✓
-- Citlivý na extrémy! (1 žák s 10 sourozenci by průměr výrazně zvedl) ✗
+- Citlivý na extrémy! (jedna hodnota 10 by průměr výrazně zvedla) ✗
 
 **Variační rozpětí:**
 ```
@@ -125,7 +125,7 @@ Modus = 1  (nejčastější hodnota)
 
 ### 5. SKUPINOVÁ ANALÝZA (12 min)
 
-**Každá skupina dostane soubor dat (jiný):**
+**Každá skupina dostane jiný předpřipravený fiktivní soubor dat; nepoužívají se skutečné údaje žáků:**
 
 **Skupina A – Teploty v červenci (°C):**
 ```
@@ -135,7 +135,7 @@ Modus = 1  (nejčastější hodnota)
 
 **Skupina B – Počet přečtených knih za rok:**
 ```
-0, 0, 1, 2, 1, 0, 3, 1, 2, 0, 12, 1, 0, 2, 1
+0, 0, 1, 2, 1, 0, 3, 1, 2, 1, 12, 1, 0, 2, 1
 ```
 Úkoly: Průměr, medián, modus. Proč je průměr „zavádějící"?
 
@@ -143,7 +143,7 @@ Modus = 1  (nejčastější hodnota)
 ```
 34, 42, 48, 38, 50, 35, 42, 44, 42, 40, 37, 48, 42
 ```
-Úkoly: Průměr, medián, modus. Jakou známku by dostala „průměrná" třída?
+Úkoly: Vypočítejte průměr, medián a modus. Jaký závěr lze z těchto modelových výsledků vyvodit?
 
 Skupiny prezentují výsledky a svoji interpretaci (2 min / skupina).
 
@@ -155,7 +155,7 @@ Skupiny prezentují výsledky a svoji interpretaci (2 min / skupina).
 - Průměr / medián / modus – definice a kdy použít
 - Variační rozpětí
 
-**Domácí úkol:** SÚ str. 70, č. 1–8
+**Domácí úkol:** SÚ str. 70, č. 1–8 (orientační; vydání neověřeno).
 
 **Exit ticket:**
 ```
@@ -165,6 +165,7 @@ b) Medián = ?        (6,5)  ← seřadit: 3,4,5,6,7,8,8,8 → (6+7)/2 = 6,5
 c) Modus = ?         (8)
 d) Variační rozpětí? (5)
 ```
+**Reflexe:** Který ukazatel nejlépe vystihuje jeden z dnešních fiktivních souborů a proč? Odpověz jednou větou.
 
 ---
 

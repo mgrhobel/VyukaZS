@@ -1,7 +1,7 @@
 # Příprava na hodinu – Procenta: výpočet základu
 
 
-> **Návaznost na tematický plán:** H41–H62 · povinná část
+> **Zařazení:** Původní samostatná 45minutová příprava (vnitřní odkaz H16 ze staršího číslování); v aktuální sekvenci není přiřazena ke konkrétnímu H. Tematicky souvisí s blokem H41–H62, ale nepokrývá jej celý a nezapočítává se jako jeho kompletní příprava. Původní obsah je zachován.
 > **RVP/ŠVP:** M-9-1-06; ŠVP 7. ČaP – procenta. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
 
 ---
@@ -130,7 +130,7 @@ Vyřeš a ověř!
 - Pozor na zdražení/zlevnění: hledáme 100 %, ne jen změnu
 
 **Domácí úkol:**
-SÚ str. 45, č. 1–6 (výpočet základu)
+SÚ str. 45, č. 1–6 (výpočet základu) (orientační; vydání neověřeno)
 
 **Exit ticket:**
 > „30 % ze základu je 150. Základ?"  (500)

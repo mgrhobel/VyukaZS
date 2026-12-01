@@ -1,7 +1,7 @@
 # Příprava na hodinu – Obsah rovnoběžníku a lichoběžníku
 
 
-> **Návaznost na tematický plán:** H63–H82 · povinná část
+> **Zařazení:** Původní samostatná 45minutová příprava (vnitřní odkaz H18–H19 ze staršího číslování); v aktuální sekvenci není přiřazena ke konkrétnímu H. Tematicky souvisí s blokem H63–H82, ale nepokrývá jej celý a nezapočítává se jako jeho kompletní příprava. Původní obsah je zachován.
 > **RVP/ŠVP:** M-9-3-02, M-9-3-04; ŠVP 7. GRP. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
 
 ---

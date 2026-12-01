@@ -5,6 +5,8 @@
 **Podklad:** RVP ZV 2023 a konkrétní řádky M_osnovy.md použití ŠVP 4. ZŠ; Prometheus a SÚ jsou uváděny pouze orientačně, protože nebylo ověřeno vydání.
 Povinná sekvence vychází z konkrétního rozložení ŠVP. Lineární rovnice jsou podle tohoto ŠVP pro 8. ročník; Pythagorova věta, kruh/kružnice, jehlan a systematická statistika nejsou povinným obsahem 7. ročníku. Existující přípravy k těmto tématům jsou výslovně označeny jako rozšíření.
 
+Pro H1–H155 je k dispozici alternativní konkrétní ověření v `01 - Ověření H1–H155 – doplněk k sekvenci.md`; nahrazuje opakující se ověřovací příklady stejných hodin, nikoli původní přípravy ani domácí úkoly.
+
 | H | Téma a pozorovatelný výstup | RVP / ŠVP | Ověření cíle (výstup žáka) | DÚ |
 |---:|---|---|---|---|
 | H1 | **Diagnostika racionálních čísel** — převede a porovná racionální čísla a provede operaci s kontrolou | M-9-1-01, M-9-1-02, M-9-1-04; ŠVP: 7. roč. ČaP, racionální čísla | 3/4+5/6=19/12; 7/3=2 1/3; 2/3·9/4=3/2. | DÚ: SÚ str. 5, č. 1–6 (orientační SÚ, bez ověřeného vydání). |

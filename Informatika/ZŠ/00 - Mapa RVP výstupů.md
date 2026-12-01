@@ -13,8 +13,8 @@ Stavy:
 
 | Kód a závazný výstup | Ročník / hodina | Materiál | Stav | Pozorovatelné ověření | ŠVP a rozšíření |
 |---|---|---|---|---|---|
-| I-9-1-01 – získá z dat informace, interpretuje data a odhalí chyby | 6. H0a–H0c; 8. evidence; 9. H35–H36 | 6. `H0` sekvence a binární příprava; 8. evidence dat; 9. datový průzkum | Částečně | Přeloží konkrétní binární text a najde chybu v tabulce nebo datovém souboru | ŠVP má 6. kódování; 8. tabulky a 9. datový průzkum doplnit ověřením |
-| I-9-1-02 – navrhne a porovná způsoby kódování dat | 6. H0a–H0c; 7. data a modely | 6. sekvence kódování; 7. datová gramotnost a grafy | Částečně | Zakóduje „M1“ dvěma způsoby a porovná délku i chybovost | ŠVP 6. r. explicitně kódování; 7. r. datové modely |
+| I-9-1-01 – získá z dat informace, interpretuje data a odhalí chyby | 6. H2, H11–H16; 8. evidence; 9. H35–H36 | 6. sekvence informací a kódování; 8. evidence dat; 9. datový průzkum | Částečně | Přeloží konkrétní binární text a najde chybu v tabulce nebo datovém souboru | ŠVP má 6. kódování; 8. tabulky a 9. datový průzkum doplnit ověřením |
+| I-9-1-02 – navrhne a porovná způsoby kódování dat | 6. H11–H16; 7. data a modely | 6. sekvence kódování; 7. datová gramotnost a grafy | Částečně | Zakóduje „M1“ dvěma způsoby a porovná délku i chybovost | ŠVP 6. r. explicitně kódování; 7. r. datové modely |
 | I-9-1-03 – vymezí problém, určí informace, modeluje situaci a vybere vhodný model | 7. datová gramotnost a modelování; 8. evidence | 7. grafy a schémata; 8. návrh evidence | Částečně | Navrhne tabulku a graf pro problém s 12 měsíčními údaji; vybere a zdůvodní model | Povinná vazba přes ŠVP 7. r.; 8. r. jako evidence |
 | I-9-1-04 – zhodnotí úplnost modelu, najde a opraví chybu | 7. modely; 8. evidence; 9. projekt | 7. grafy a schémata; 8. ověření evidence; 9. datový projekt | Částečně | Uvede 3 chybějící položky v modelu a opraví alespoň jednu závažnou chybu | ZŠ: ověřit dostatečné ověření ve ŠVP; při rozšíření Pythonu označit jako rozšiřující |
 
@@ -32,7 +32,7 @@ Stavy:
 
 | Kód a závazný výstup | Ročník / hodina | Materiál | Stav | Pozorovatelné ověření | ŠVP a rozšíření |
 |---|---|---|---|---|---|
-| I-9-3-01 – vysvětlí účel IS, prvky a vztahy a zvažuje rizika | 6. H27b; 7. škola a role; 9. IS | 6. sekvence H27b; 7. doplnit přípravu; 9. příprava IS | Částečně | Popíše uživatele, data, aplikaci a práva u školního IS a uvede 2 rizika | ŠVP 6. r. explicitně školní IS; 7.–9. r. doplnit až po ověření |
+| I-9-3-01 – vysvětlí účel IS, prvky a vztahy a zvažuje rizika | 6. H10; 7. škola a role; 9. IS | 6. příprava IS; 7. doplnit přípravu; 9. příprava IS | Částečně | Popíše uživatele, data, aplikaci a práva u školního IS a uvede 2 rizika | ŠVP 6. r. explicitně školní IS; 7.–9. r. doplnit až po ověření |
 | I-9-3-02 – nastaví řazení a filtrování a využije funkce pro zpracování dat | 8. tabulkový procesor; 9. datová práce | 8. `Excel – vzorce, funkce a grafy`; 9. datové projekty | Částečně | Z 12 záznamů vyfiltruje 4 splňující kritéria, seřadí a funkci použije na výsledek | Povinné podle ŠVP 8. r.; prakticky ověřitelný výstup |
 | I-9-3-03 – vymezí problém, navrhne tabulku evidence a nastaví pravidla | 8. evidence dat | 8. `Evidence dat – návrh a ověření` | Částečně | Navrhne 5 polí, 3 typy dat a 2 validační pravidla pro evidenci knih | Povinné podle ŠVP 8. r.; SQL je rozšiřující a není povinné |
 | I-9-3-04 – vyzkouší evidenci a zhodnotí funkčnost, případně upraví pravidla | 8. H25–H26 a evidence | 8. návrh evidence a tabulkový projekt | Částečně | Provede 3 testovací záznamy, opraví 1 nesmyslnou hodnotu a navrhne úpravu struktury | Povinné podle ŠVP 8. r.; ověření funkčnosti je nutné |
@@ -43,7 +43,7 @@ Stavy:
 |---|---|---|---|---|---|
 | I-9-4-01 – popíše fungování počítače po stránce hardware a operačního systému | 7. hardware a software; 9. reflexe | 7. příprava hardware; 9. sekvence sítí | Částečně | Přiřadí CPU, RAM, SSD a OS ke 4 konkrétním úkolům a vysvětlí spolupráci | ŠVP 7. r. explicitně hardware a software; dokončit samostatnou přípravu |
 | I-9-4-02 – ukládá a spravuje data ve vhodném formátu | 6. soubory a prezentace; 8. fotografie a CSV; 9. 3D | 6. soubory a prezentace; 8. soubory/Excel; 9. 3D model | Pokryto v ŠVP 4. ZŠ | Uloží 1 text, 1 tabulku, 1 obrázek a 1 STL soubor ve vhodném formátu; správně pojmenuje a zálohuje soubory | 3D modelování je povinné podle ŠVP 4. ZŠ; u jiného ŠVP ověřit ročníkové rozložení |
-| I-9-4-03 – vybere připojení zařízení, uvede sítě a charakteristické znaky | 6. H4; 9. sítě a web | 6. sekvence DNS/IP/HTTP; 9. příprava sítí a webu | Částečně | Nakreslí 5 uzlů, přiřadí 1 server, 1 switch a vysvětlí cestu URL přes DNS | ŠVP 9. r. explicitně sítě, ale posunout z 6. r. do orientačního opakování |
+| I-9-4-03 – vybere připojení zařízení, uvede sítě a charakteristické znaky | 9. H11–H18 | 9. příprava sítí a webu | Částečně | Nakreslí 5 uzlů, přiřadí 1 server, 1 switch a vysvětlí cestu URL přes DNS | ŠVP 9. r. explicitně sítě; 6. H4 se týká operačního systému, nikoli sítí |
 | I-9-4-04 – poradí si s typickými závadami a chybovými stavy | 6. H29/ladění; 8. Python a typické závady; 9. diagnostika | 6. ladění; 8. soubory/chyby; 9. závady a sítě | Částečně | Dokáže použít 4 kroky při nefungujícím programu: popis, restart, kontrola vstupu, test opravy | ŠVP 9. r. explicitně typické závady; 6.–8. r. průběžná diagnostika |
 | I-9-4-05 – minimalizuje riziko ztráty či zneužití dat a popíše zabezpečení | 6. H5; 7. hesla a digitální stopa; 8. data; 9. bezpečnost | 6. bezpečnost; 7. hesla/stopa; 8. bezpečné soubory; 9. kyberbezpečnost | Částečně | Vybere aktualizace, antivir, firewall, zálohu a 2FA pro konkrétní situaci | ŠVP 6.–9. r. explicitně bezpečné heslo a rizika; doplnit konkrétní přípravy |
 

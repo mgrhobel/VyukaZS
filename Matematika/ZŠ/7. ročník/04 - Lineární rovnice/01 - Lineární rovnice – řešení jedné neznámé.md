@@ -14,13 +14,13 @@
 | **Předmět** | Matematika |
 | **Ročník** | 7. |
 | **Téma hodiny** | Lineární rovnice s jednou neznámou – ekvivalentní úpravy, typy rovnic, slovní úlohy |
-| **Číslo hodiny v sekvenci** | H21–H24 (ze Sekvence 7. ročník) |
+| **Zařazení** | Samostatná 45minutová rozšiřující příprava; nepřiřazuje se k povinné sekvenci 7. ročníku. |
 | **Časová dotace** | 45 minut |
 | **Cíle hodiny** | Žák rozumí pojmu rovnice a kořen rovnice; provede ekvivalentní úpravy; vyřeší lineární rovnici tvaru ax + b = c, rovnici s neznámou na obou stranách i se závorkami; ověří výsledek |
 | **Výstup RVP ZV** | M-9-1-08 – Řeší lineární rovnice a jednoduché soustavy; formuluje a řeší reálné situace pomocí rovnic |
 | **Metody** | Analogie vah, výklad, řízeného procvičení, skupinová aplikační úloha, exit ticket |
 | **Pomůcky** | Tabule, barevná křída (pro vizualizaci vah), sešit |
-| **Návaznost** | Předchozí: H14–H20 – Procenta. Příště: H25–H27 – Slovní úlohy vedoucí na rovnice |
+| **Návaznost** | Volitelný přesah k učivu rovnic v 8. ročníku podle ŠVP; nezařazovat do hodin H21–H27 7. ročníku. |
 
 ---
 

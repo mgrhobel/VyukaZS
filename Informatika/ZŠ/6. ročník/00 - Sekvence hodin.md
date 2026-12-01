@@ -33,7 +33,7 @@
 | H25 | povinná | Podmínka pokud–pak–jinak | I-9-2-05 | Vstup: náhodné číslo 1–10. Výstup: zpráva „větší než 5“ nebo „nejvýše 5“. | Testovací vstupy: 8 → první větev, 3 → druhá větev. |
 | H26 | povinná | Logická podmínka | I-9-2-05 | Vstup: číslo 6 a 12. Výstup: řešení, zda je číslo sudé a dělitelné třemi. | Případ: 6 a 12 jsou ANO; 9 je NE. |
 | H27 | povinná | Proměnná a změna hodnoty | I-9-2-05, I-9-2-06 | Vstup: 3 sebrané předměty. Výstup: skóre 0→1→2→3. | Ověření: proměnná se nastaví jednou a poté jen mění o 1. |
-| H28 | povinná | Vstup, výstup a test programu | I-9-2-05, I-9-2-06 | Vstup: odpovědi 4 a 7. Výstup: 8 pro dvojku zadaného čísla nebo vypočtený výsledek dle zadání. | Testovací tabulka obsahuje 0, 4 a 10 a očekávané výstupy. |
+| H28 | povinná | Vstup, výstup a test programu | I-9-2-05, I-9-2-06 | Vstupní dvojice (0, 0), (4, 7), (10, 3). Výstup: součet 0, 11 a 13. | Testovací tabulka porovná všechny tři dvojice s očekávanými součty; žák vysvětlí jeden výsledek. |
 | H29 | povinná | T1 – čtení a ladění Scratch programu | I-9-2-01, I-9-2-06 | Vstup: 3 krátké skripty, jeden se záměrnou chybou. Výstup: vysvětlení a oprava. | Klíč: správně vysvětlené 2 skripty a 1 opravovaná chyba z 1 možného testu. |
 | H30 | povinná | Mini projekt: plán a rozdělení úlohy | I-9-2-02, I-9-2-03 | Vstup: zadání kvízu nebo sběra. Výstup: 4 dílčí úkoly, volba algoritmu a 2 testy. | Kontrola plánu: cílový stav a alespoň 1 hraniční případ. |
 | H31 | povinná | Mini projekt: tvorba funkční verze | I-9-2-05, I-9-2-06 | Vstup: schválený plán. Výstup: hra s cyklem, podmínkou a proměnnou. | Test: start, sběr a konec hry fungují ve 3 pokusech. |

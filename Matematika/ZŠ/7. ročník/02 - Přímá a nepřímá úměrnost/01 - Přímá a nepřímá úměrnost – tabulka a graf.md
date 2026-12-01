@@ -1,7 +1,7 @@
 # Příprava na hodinu – Přímá a nepřímá úměrnost
 
 
-> **Návaznost na tematický plán:** H25–H40 · povinná část
+> **Zařazení:** Původní samostatná 45minutová příprava (vnitřní odkaz H9 ze staršího číslování); v aktuální sekvenci není přiřazena ke konkrétnímu H. Tematicky souvisí s blokem H25–H40, ale nepokrývá jej celý a nezapočítává se jako jeho kompletní příprava. Původní obsah je zachován.
 > **RVP/ŠVP:** M-9-2-03; ŠVP 7. ZaPrD – úměrnost. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
 
 ---
@@ -140,7 +140,7 @@ Součin: x · y = 120 (délka trasy 120 km je konstantní)
 - Kdy je úměrnost přímá / nepřímá?
 - Jak poznám typ z tabulky?
 
-**Domácí úkol:** SÚ str. 48, č. 1–10 (přímá), str. 52, č. 1–6 (nepřímá)
+**Domácí úkol:** SÚ str. 48, č. 1–10 (přímá), str. 52, č. 1–6 (nepřímá) (orientační; vydání neověřeno)
 
 ---
 
@@ -160,7 +160,7 @@ Součin: x · y = 120 (délka trasy 120 km je konstantní)
 
 **Co bych příště změnil/a:**
 
-**Individuální poznámky k žákům:**
+**Záznam podpory bez jmen a citlivých údajů:**
 
 ---
 

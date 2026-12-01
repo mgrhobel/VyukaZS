@@ -1,7 +1,7 @@
 # Příprava na hodinu – Poměr a měřítko
 
 
-> **Návaznost na tematický plán:** H25–H40 · povinná část
+> **Zařazení:** Původní samostatná 45minutová příprava (vnitřní odkaz H5–H7 ze staršího číslování); v aktuální sekvenci není přiřazena ke konkrétnímu H. Tematicky souvisí s blokem H25–H40, ale nepokrývá jej celý a nezapočítává se jako jeho kompletní příprava. Původní obsah je zachován.
 > **RVP/ŠVP:** M-9-1-05; ŠVP 7. ČaP – poměr. **Cíl:** Žák předvede alespoň jeden konkrétní výsledek s postupem, jednotkou a kontrolou. **Časování:** 45 min. **SVP:** kratší zadání, méně kroků, vzor a o 10 min více času. **Rozšíření:** kvalitativně těžší varianta bez nahrazení povinného ověření. **Reflexe:** doplnit, co se podařilo, kde nastala chyba a co bude další krok.
 
 ---
@@ -113,7 +113,7 @@ A: 3 × 30 = 90 mandátů;   B: 5 × 30 = 150 mandátů
 1. Rozděl 120 litrů v poměru 1:3.           (30 l; 90 l)
 2. Dva bratři dědí 560 000 Kč v poměru 3:4. (240 000; 320 000)
 3. Recept: mouka : mléko : vejce = 3 : 4 : 1. Mouka 150 g → kolik mléka? vajec?
-   (Jeden díl = 50 g; mléka 200 g; vejce 50 g ≈ 1 vejce)
+   (Jeden díl = 50 g; mléko 200 g; vaječná složka 50 g. Přibližně jde o 1 vejce, ale hmotnost kusu se liší; pro přesnost važ v gramech.)
 ```
 
 ---
@@ -173,7 +173,7 @@ Opačný směr (skutečnost → mapa):
 - Dělení v poměru: sečtu díly → jeden díl → každou část
 - Měřítko: cm × n = cm skutečnosti → převod na metry/km
 
-**Domácí úkol:** SÚ str. 5–7, č. 1–26
+**Domácí úkol:** SÚ str. 5–7, č. 1–26 (orientační; vydání neověřeno)
 
 **Exit ticket:**
 ```
