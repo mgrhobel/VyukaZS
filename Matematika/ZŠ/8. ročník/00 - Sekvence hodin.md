@@ -11,7 +11,7 @@ Každá hodina má krátký výstup a ověření. Rozsah je možné zkrátit jen
 
 | H | Téma a příklad | Pozorovatelný výstup | DÚ/ověření |
 |---:|---|---|---|
-| H1 | [H1 – H1](<./H1–H6 - Diagnostika a opakování/H01 - H1.md>) | žák vyřeší 3 vstupní úlohy a označí slabinu | oprava bez známky |
+| H1 | [H1 – H1](<./H1–H6 - Diagnostika a opakování/H01 - Diagnostika vstupních znalostí.md>) | žák vyřeší 3 vstupní úlohy a označí slabinu | oprava bez známky |
 | H2 | [H2 – Celá a racionální čísla, číselná osa](<./H1–H6 - Diagnostika a opakování/H02 - Celá a racionální čísla, číselná osa.md>) | žák uspořádá `-4; 3/2; -2,5; 0` | SÚ č. 1–8, orientačně |
 | H3 | [H3 – Početní operace a pořadí](<./H1–H6 - Diagnostika a opakování/H03 - Početní operace a pořadí.md>) | správně vypočte `-3+2·(5-8)` | zkouška volbou jiného pořadí |
 | H4 | [H4 – Zlomky, procenta a jednotky](<./H1–H6 - Diagnostika a opakování/H04 - Zlomky, procenta a jednotky.md>) | vypočte 15 % z 240 Kč a zapíše Kč | 3 podobné úlohy |
@@ -25,14 +25,14 @@ Každá hodina má krátký výstup a ověření. Rozsah je možné zkrátit jen
 | H7 | [H7 – Pojem druhé mocniny, `7²=49`](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H07 - Pojem druhé mocniny, `7²=49`.md>) | žák vysvětlí čtvercovou plochu 7×7 | SÚ, č. 1–10 |
 | H8 | [H8 – Druhá mocnina celých čísel](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H08 - Druhá mocnina celých čísel.md>) | rozliší `(-4)²=16` a `-4²=-16` | 6 výpočtů |
 | H9 | [H9 – Pravidlo `aᵐ·aⁿ`](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H09 - Pravidlo `aᵐ·aⁿ`.md>) | upraví `2³·2⁴=2⁷=128` | 8 příkladů |
-| H10 | [H10 – H10](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H10 - H10.md>) | upraví `3⁵:3²=27` | kontrola podílem |
+| H10 | [H10 – Pravidlo podílu mocnin](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H10 - Pravidlo podílu mocnin.md>) | upraví `3⁵:3²=27` | kontrola podílem |
 | H11 | [H11 – Mocnina mocniny a součinu](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H11 - Mocnina mocniny a součinu.md>) | vypočte `(2³)²=64` a `(2·3)²=36` | tabulka pravidel |
 | H12 | [H12 – Mocnina zlomku a desetinného čísla](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H12 - Mocnina zlomku a desetinného čísla.md>) | vypočte `(3/5)²=9/25` | dvě slovní úlohy |
 | H13 | [H13 – Nultý a záporný mocnitel jako rozšíření](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H13 - Nultý a záporný mocnitel jako rozšíření.md>) | chápe `2⁰=1`, `2⁻²=1/4` | označit rozšíření |
 | H14 | [H14 – Přirozené a celé číselné obory](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H14 - Přirozené a celé číselné obory.md>) | zařadí `-3`, `0`, `4/5`, `√2` | třídicí karta |
 | H15 | [H15 – Druhá odmocnina, podmínka `a≥0`](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H15 - Druhá odmocnina, podmínka `a≥0`.md>) | vysvětlí, proč `√49=7` a `√(-4)` nemá reálné řešení | 6 příkladů |
 | H16 | [H16 – Přesné a přibližné odmocniny](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H16 - Přesné a přibližné odmocniny.md>) | odhadne `√50` mezi 7 a 8; kalkulačka `≈7,07` | odhad + kontrola |
-| H17 | [H17 – H17](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H17 - H17.md>) | zjednoduší `√72=6√2` | 8 příkladů |
+| H17 | [H17 – Pravidla pro odmocniny součinu a podílu](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H17 - Pravidla pro odmocniny součinu a podílu.md>) | zjednoduší `√72=6√2` a `√(49/25)=7/5` | 8 příkladů |
 | H18 | [H18 – Odhad mocnin a odmocnin](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H18 - Odhad mocnin a odmocnin.md>) | odhadne `√85≈9,2` s odchylkou do 0,2 | kontrola kalkulačkou |
 | H19 | [H19 – Vědecký zápis](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H19 - Vědecký zápis.md>) | zapíše `3400000=3,4·10⁶` | SÚ, č. 1–12 |
 | H20 | [H20 – Převod vědeckého zápisu](<./H7–H24 - Mocniny, odmocniny a reálná čísla/H20 - Převod vědeckého zápisu.md>) | převede `5,4·10⁻⁴=0,00054` | 6 převodů |
@@ -74,7 +74,7 @@ Každá hodina má krátký výstup a ověření. Rozsah je možné zkrátit jen
 | H46 | [H46 – Neznámá na obou stranách](<./H43–H62 - Lineární rovnice a slovní úlohy/H46 - Neznámá na obou stranách.md>) | vyřeší `5x-2=2x+13`, x=5 | zkouška |
 | H47 | [H47 – Rovnice se zlomkem](<./H43–H62 - Lineární rovnice a slovní úlohy/H47 - Rovnice se zlomkem.md>) | vyřeší `x/3+x/6=10`, x=20 | kontrola společným jmenovatelem |
 | H48 | [H48 – Rovnice s desetinnými čísly](<./H43–H62 - Lineární rovnice a slovní úlohy/H48 - Rovnice s desetinnými čísly.md>) | vyřeší `0,5x+1,2=3,7`, x=5 | 4 příklady |
-| H49 | [H49 – H49](<./H43–H62 - Lineární rovnice a slovní úlohy/H49 - H49.md>) | rozliší `2x=6`, `0x=3`, `0x=0` | tabulka |
+| H49 | [H49 – Počet řešení lineární rovnice](<./H43–H62 - Lineární rovnice a slovní úlohy/H49 - Počet řešení lineární rovnice.md>) | rozliší `2x=6`, `0x=3`, `0x=0` | tabulka |
 | H50 | [H50 – Matematizace slovní úlohy](<./H43–H62 - Lineární rovnice a slovní úlohy/H50 - Matematizace slovní úlohy.md>) | zapíše proměnnou, rovnici a podmínky | kontrola zápisu |
 | H51 | [H51 – Úloha o pohybu](<./H43–H62 - Lineární rovnice a slovní úlohy/H51 - Úloha o pohybu.md>) | `v=50 km/h`, `t=2 h`; dopočte 100 km | jednotka km |
 | H52 | [H52 – Úloha o pohybu se dvěma úseky](<./H43–H62 - Lineární rovnice a slovní úlohy/H52 - Úloha o pohybu se dvěma úseky.md>) | spojí `s=3·60+2·80=340 km` | zápis a odpověď |
@@ -122,7 +122,7 @@ Každá hodina má krátký výstup a ověření. Rozsah je možné zkrátit jen
 | H84 | [H84 – Vzájemná poloha dvou kružnic](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H84 - Vzájemná poloha dvou kružnic.md>) | podle středné a součtu poloměrů určí 5 poloh | tvrzení |
 | H85 | [H85 – Konstrukce kružnice podle údaje](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H85 - Konstrukce kružnice podle údaje.md>) | sestrojí kružnici středem a poloměrem | přesnost |
 | H86 | [H86 – Kruh a jeho části v úloze](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H86 - Kruh a jeho části v úloze.md>) | vybere vzorec a vyčíslí | zkouška |
-| H87 | [H87 – Pravidelný šestiúhelník](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H87 - Pravidelný šestiúhelník.md>) | sestrojí 6 bodů na kružnici kružítkem | popis postupu |
+| H87 | [H87 – Pravidelný šestiúhelník](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H87 - Pravidelný šestiúhelník a osmiúhelník.md>) | sestrojí 6 bodů na kružnici kružítkem | popis postupu |
 | H88 | [H88 – Vlastnosti pravidelného šestiúhelníku](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H88 - Vlastnosti pravidelného šestiúhelníku.md>) | určí 6 shodných rovnostranných trojúhelníků | zdůvodnění |
 | H89 | [H89 – Pravidelný osmiúhelník](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H89 - Pravidelný osmiúhelník.md>) | rozdělí 360° na 8 po 45° | úhlový výpočet |
 | H90 | [H90 – Konstrukční úloha – kružnice](<./H75–H92 - Kruh, kružnice a mnohoúhelníky/H90 - Konstrukční úloha – kružnice.md>) | dokončí rozbor, postup, konstrukci, kontrolu | 4 části zápisu |
