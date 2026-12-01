@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Microbit – LED a tlačítka.md](<./01 - Microbit – LED a tlačítka.md>).
+> Původní příprava: [01 - Microbit – LED a tlačítka – H31.md](<./01 - Microbit – LED a tlačítka – H31.md>).
 
 # Přípravy – Micro:bit: vstup, výstup a počítadlo (8. ročník)
 

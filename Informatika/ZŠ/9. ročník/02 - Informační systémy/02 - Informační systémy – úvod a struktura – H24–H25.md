@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Informační systémy – úvod a struktura.md](<./01 - Informační systémy – úvod a struktura.md>).
+> Původní příprava: [01 - Informační systémy – úvod a struktura – H1.md](<./01 - Informační systémy – úvod a struktura – H1.md>).
 
 # Přípravy – informační systém školy (9. ročník)
 

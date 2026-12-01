@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Excel – vzorce, funkce a grafy.md](<./01 - Excel – vzorce, funkce a grafy.md>).
+> Původní příprava: [01 - Excel – vzorce, funkce a grafy – H6–H7.md](<./01 - Excel – vzorce, funkce a grafy – H6–H7.md>).
 
 # Přípravy – tabulkový procesor a grafy (8. ročník)
 

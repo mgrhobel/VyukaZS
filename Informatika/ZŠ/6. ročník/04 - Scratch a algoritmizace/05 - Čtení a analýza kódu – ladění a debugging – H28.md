@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [02 - Čtení a analýza kódu – ladění a debugging.md](<./02 - Čtení a analýza kódu – ladění a debugging.md>).
+> Původní příprava: [02 - Čtení a analýza kódu – ladění a debugging – H7.md](<./02 - Čtení a analýza kódu – ladění a debugging – H7.md>).
 
 # Příprava – čtení, testování a ladění programu (6. ročník)
 

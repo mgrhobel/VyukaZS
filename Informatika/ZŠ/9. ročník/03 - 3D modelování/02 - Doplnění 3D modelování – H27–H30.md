@@ -1,6 +1,6 @@
 # Alternativní příprava – 3D modelování a export (9. ročník)
 
-> Jde o samostatnou alternativu k původní přípravě `01 - 3D modelování – model a tisk.md`, nikoli o další čtyři hodiny. Použij ji místo původní varianty pro H27–H30; H se v tematickém plánu započítají pouze jednou. Původní informace a vazby na konkrétní ŠVP zůstávají beze změny v původním souboru. Před použitím ověř soulad s konkrétním školním ŠVP a dostupným nástrojem.
+> Jde o samostatnou alternativu k původní přípravě `01 - 3D modelování – model a tisk – H55.md`, nikoli o další čtyři hodiny. Použij ji místo původní varianty pro H27–H30; H se v tematickém plánu započítají pouze jednou. Původní informace a vazby na konkrétní ŠVP zůstávají beze změny v původním souboru. Před použitím ověř soulad s konkrétním školním ŠVP a dostupným nástrojem.
 
 - **Hodiny:** H27–H30 · **Dotace:** 4 × 45 minut
 - **Nástroj:** lokální 3D editor připravený školou; bez účtu a bez veřejného sdílení

@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [03 - Scratch – podmínky, cykly, proměnné a ladění.md](<./03 - Scratch – podmínky, cykly, proměnné a ladění.md>).
+> Původní příprava: [03 - Scratch – podmínky, cykly, proměnné a ladění – H6–H12.md](<./03 - Scratch – podmínky, cykly, proměnné a ladění – H6–H12.md>).
 
 # Přípravy – Scratch: sekvence, cykly a proměnná (6. ročník)
 

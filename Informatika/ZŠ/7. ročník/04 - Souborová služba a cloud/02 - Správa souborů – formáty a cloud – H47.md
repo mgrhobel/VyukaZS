@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Správa souborů – formáty a cloud.md](<./01 - Správa souborů – formáty a cloud.md>).
+> Původní příprava: [01 - Správa souborů – formáty a cloud – H29.md](<./01 - Správa souborů – formáty a cloud – H29.md>).
 
 # Příprava – cloudové úložiště a bezpečné ukládání (7. ročník)
 

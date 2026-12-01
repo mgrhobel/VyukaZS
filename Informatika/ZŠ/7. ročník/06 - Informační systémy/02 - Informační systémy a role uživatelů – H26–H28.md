@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Informační systémy a role uživatelů.md](<./01 - Informační systémy a role uživatelů.md>).
+> Původní příprava: [01 - Informační systémy a role uživatelů – H14, H21–H26.md](<./01 - Informační systémy a role uživatelů – H14, H21–H26.md>).
 
 # Přípravy – informační systémy a role (7. ročník)
 

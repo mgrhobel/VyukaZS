@@ -1,6 +1,6 @@
 # Alternativní příprava – počítačové sítě a web (9. ročník)
 
-> Jde o samostatnou alternativu k původní přípravě `01 - Počítačové sítě – principy a web.md`, nikoli o dalších osm hodin. Použij ji místo původní varianty pro H11–H18; H se v tematickém plánu započítají pouze jednou. Původní informace a vazby na konkrétní ŠVP zůstávají beze změny v původním souboru. Před použitím ověř soulad s konkrétním školním ŠVP a dostupným nástrojem.
+> Jde o samostatnou alternativu k původní přípravě `01 - Počítačové sítě – principy a web – H40–H41.md`, nikoli o dalších osm hodin. Použij ji místo původní varianty pro H11–H18; H se v tematickém plánu započítají pouze jednou. Původní informace a vazby na konkrétní ŠVP zůstávají beze změny v původním souboru. Před použitím ověř soulad s konkrétním školním ŠVP a dostupným nástrojem.
 
 - **Hodiny:** H11–H18 · **Dotace:** 8 × 45 minut
 - **Pomůcky:** papírové síťové karty a připravené diagramy; žádné příkazy ani skutečné adresy zařízení

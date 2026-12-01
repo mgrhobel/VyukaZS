@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Soubory, složky a formáty.md](<./01 - Soubory, složky a formáty.md>).
+> Původní příprava: [01 - Soubory, složky a formáty – H3.md](<./01 - Soubory, složky a formáty – H3.md>).
 
 # Přípravy – soubory, složky a formáty (6. ročník)
 

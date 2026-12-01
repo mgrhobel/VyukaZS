@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Kódování dat – binární soustava.md](<./01 - Kódování dat – binární soustava.md>).
+> Původní příprava: [01 - Kódování dat – binární soustava – H0a–H0c.md](<./01 - Kódování dat – binární soustava – H0a–H0c.md>).
 
 # Příprava na hodinu – Bit, bajt a binární soustava (6. ročník)
 

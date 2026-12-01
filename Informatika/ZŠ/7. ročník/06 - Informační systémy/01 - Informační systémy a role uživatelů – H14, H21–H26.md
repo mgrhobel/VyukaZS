@@ -32,7 +32,7 @@ SQL a databázový návrh jsou rozšiřující; zařadit pouze po ověření ŠV
 ## Reflexe – 5 min
 Žáci doplní: „Chybné přístupové právo může vést k …“.
 
-*** Add File: C:\git\VyukaZS\Informatika\ZŠ\7. ročník\07 - Digitální stopa\01 - Digitální identita a bezpečnost hesel.md
+*** Add File: C:\git\VyukaZS\Informatika\ZŠ\7. ročník\07 - Digitální stopa\01 - Digitální identita a bezpečnost hesel – H21–H26.md
 # Příprava na vyučovací hodinu – informatika
 
 **Hodina:** H21–H26  

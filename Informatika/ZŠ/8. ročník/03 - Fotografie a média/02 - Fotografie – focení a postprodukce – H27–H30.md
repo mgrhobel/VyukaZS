@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Fotografie – focení a postprodukce.md](<./01 - Fotografie – focení a postprodukce.md>).
+> Původní příprava: [01 - Fotografie – focení a postprodukce – H29.md](<./01 - Fotografie – focení a postprodukce – H29.md>).
 
 # Příprava na hodinu – Fotografický projekt a postprodukce (8. ročník)
 

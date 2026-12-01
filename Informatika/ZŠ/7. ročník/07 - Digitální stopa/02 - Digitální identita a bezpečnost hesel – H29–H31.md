@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Digitální identita a bezpečnost hesel.md](<./01 - Digitální identita a bezpečnost hesel.md>).
+> Původní příprava: [01 - Digitální identita a bezpečnost hesel – H21–H26.md](<./01 - Digitální identita a bezpečnost hesel – H21–H26.md>).
 
 # Přípravy – digitální identita a bezpečnost (7. ročník)
 

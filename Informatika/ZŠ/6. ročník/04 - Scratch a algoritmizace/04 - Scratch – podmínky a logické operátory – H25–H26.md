@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Scratch – podmínky a logické operátory.md](<./01 - Scratch – podmínky a logické operátory.md>).
+> Původní příprava: [01 - Scratch – podmínky a logické operátory – H9.md](<./01 - Scratch – podmínky a logické operátory – H9.md>).
 
 # Přípravy – podmínky a logické operátory ve Scratchi (6. ročník)
 

@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Hardware a software – složky počítače.md](<./01 - Hardware a software – složky počítače.md>).
+> Původní příprava: [01 - Hardware a software – složky počítače – H2.md](<./01 - Hardware a software – složky počítače – H2.md>).
 
 # Přípravy – hardware, operační systém a závady (7. ročník)
 

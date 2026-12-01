@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Digitální zařízení – typické závady a diagnostika.md](<./01 - Digitální zařízení – typické závady a diagnostika.md>).
+> Původní příprava: [01 - Digitální zařízení – typické závady a diagnostika – H51.md](<./01 - Digitální zařízení – typické závady a diagnostika – H51.md>).
 
 # Příprava – typické závady digitálního zařízení (9. ročník)
 

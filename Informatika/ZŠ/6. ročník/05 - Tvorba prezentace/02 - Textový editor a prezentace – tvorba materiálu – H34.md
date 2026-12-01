@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Textový editor a prezentace – tvorba materiálu.md](<./01 - Textový editor a prezentace – tvorba materiálu.md>).
+> Původní příprava: [01 - Textový editor a prezentace – tvorba materiálu – H29.md](<./01 - Textový editor a prezentace – tvorba materiálu – H29.md>).
 
 # Příprava – text a prezentace jako podpůrný výstup (6. ročník)
 

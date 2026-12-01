@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [02 - Microbit – senzory a robotický projekt.md](<./02 - Microbit – senzory a robotický projekt.md>).
+> Původní příprava: [02 - Microbit – senzory a robotický projekt – H32–H33.md](<./02 - Microbit – senzory a robotický projekt – H32–H33.md>).
 
 # Přípravy – Micro:bit: senzor a návrh robotického postupu (8. ročník)
 

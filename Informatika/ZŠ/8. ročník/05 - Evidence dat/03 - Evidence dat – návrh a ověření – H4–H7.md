@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Evidence dat – návrh a ověření.md](<./01 - Evidence dat – návrh a ověření.md>).
+> Původní příprava: [01 - Evidence dat – návrh a ověření – H14.md](<./01 - Evidence dat – návrh a ověření – H14.md>).
 
 # Přípravy – návrh a ověřování evidence dat (8. ročník)
 

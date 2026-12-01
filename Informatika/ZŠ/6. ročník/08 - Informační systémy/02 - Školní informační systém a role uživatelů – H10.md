@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [01 - Školní informační systém a role uživatelů.md](<./01 - Školní informační systém a role uživatelů.md>).
+> Původní příprava: [01 - Školní informační systém a role uživatelů – H27b.md](<./01 - Školní informační systém a role uživatelů – H27b.md>).
 
 # Příprava – školní informační systém a role (6. ročník)
 
