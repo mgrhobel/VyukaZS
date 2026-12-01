@@ -18,7 +18,7 @@ Každá hodina má vlastní přípravu ve své tematické složce. Tento rozcest
 | H6 | [Formáty souborů](<./05 - Soubory a složky/H06 - Formáty souborů a jejich použití.md>) · [tematický test](<./05 - Soubory a složky/H06 - Tematický test – soubory a formáty.md>) |
 | H7 | [Hesla a dvoufaktorové ověření](<./07 - Digitální bezpečnost/H07 - Digitální bezpečnost – hesla, phishing a stopa – H7.md>) |
 | H8 | [Phishing a podvodné zprávy](<./07 - Digitální bezpečnost/H08 - Phishing a podvodné zprávy – H8.md>) |
-| H9 | [Kyberšikana a pomoc](<./07 - Digitální bezpečnost/H09 - Kyberšikana – podpora a reakce – H9.md>) · [T1 – čtvrtletní test](<./29 - Testy a projekty/T1 - Čtvrtletní test – 1. čtvrtletí.md>) |
+| H9 | [Kyberšikana a pomoc](<./07 - Digitální bezpečnost/H09 - Kyberšikana – podpora a reakce – H9.md>) · [T1 – čtvrtletní test](<./07 - Digitální bezpečnost/T1 - Čtvrtletní test – 1. čtvrtletí.md>) · [test a klíč](<./07 - Digitální bezpečnost/T1 - Čtvrtletní test – 1. čtvrtletí.md>) |
 | H10 | [Školní informační systém (v2)](<./10 - Informační systémy/H10 - Školní informační systém a role uživatelů – v2.md>) · [tematický test](<./10 - Informační systémy/H10 - Tematický test – školní informační systém.md>) |
 | H11 | [Bit, bajt a jednotky](<./11 - Kódování dat/H11 - Bit, bajt a jednotky.md>) |
 | H12 | [Binární zápis čísel](<./11 - Kódování dat/H12 - Binární zápis čísel.md>) |
@@ -27,7 +27,7 @@ Každá hodina má vlastní přípravu ve své tematické složce. Tento rozcest
 | H15 | [Porovnání způsobů kódování](<./11 - Kódování dat/H15 - Porovnání způsobů kódování.md>) |
 | H16 | [Jednoduchá šifra a její limity](<./11 - Kódování dat/H16 - Jednoduchá šifra a její limity.md>) · [tematický test](<./11 - Kódování dat/H16 - Tematický test – kódování a šifra.md>) |
 | H17 | [Vlastnosti algoritmu](<./17 - Vývojové diagramy/H17 - Vlastnosti algoritmu.md>) |
-| H18 | [Dekompozice úlohy](<./17 - Vývojové diagramy/H18 - Dekompozice úlohy.md>) · [T2 – čtvrtletní test](<./29 - Testy a projekty/T2 - Čtvrtletní test – 2. čtvrtletí.md>) |
+| H18 | [Dekompozice úlohy](<./17 - Vývojové diagramy/H18 - Dekompozice úlohy.md>) · [T2 – čtvrtletní test](<./11 - Kódování dat/T2 - Čtvrtletní test – 2. čtvrtletí.md>) · [test a klíč](<./11 - Kódování dat/T2 - Čtvrtletní test – 2. čtvrtletí.md>) |
 | H19 | [Vývojový diagram: vstup a výstup](<./17 - Vývojové diagramy/H19 - Vývojový diagram se vstupem a výstupem.md>) |
 | H20 | [Vývojový diagram: podmínka](<./17 - Vývojové diagramy/H20 - Vývojový diagram s podmínkou.md>) · [tematický test](<./17 - Vývojové diagramy/H20 - Tematický test – vývojový diagram s podmínkou.md>) |
 | H21 | [Událost a pohyb ve Scratchi](<./21 - Scratch a algoritmizace/H21 - Událost a pohyb ve Scratchi.md>) |
@@ -36,15 +36,15 @@ Každá hodina má vlastní přípravu ve své tematické složce. Tento rozcest
 | H24 | [Cyklus s podmínkou ukončení](<./21 - Scratch a algoritmizace/H24 - Cyklus s podmínkou ukončení.md>) |
 | H25 | [Podmínka pokud–pak–jinak](<./21 - Scratch a algoritmizace/H25 - Podmínka pokud–pak–jinak.md>) |
 | H26 | [Logické podmínky](<./21 - Scratch a algoritmizace/H26 - Logické podmínky.md>) |
-| H27 | [Proměnná skóre](<./21 - Scratch a algoritmizace/H27 - Proměnná skóre.md>) · [T3 – čtvrtletní test](<./29 - Testy a projekty/T3 - Čtvrtletní test – 3. čtvrtletí.md>) |
+| H27 | [Proměnná skóre](<./21 - Scratch a algoritmizace/H27 - Proměnná skóre.md>) · [T3 – čtvrtletní test](<./21 - Scratch a algoritmizace/T3 - Čtvrtletní test – 3. čtvrtletí.md>) · [test a klíč](<./21 - Scratch a algoritmizace/T3 - Čtvrtletní test – 3. čtvrtletí.md>) |
 | H28 | [Čtení, testování a ladění programu (v2)](<./21 - Scratch a algoritmizace/H28 - Čtení a analýza kódu – ladění a debugging - v2.md>) |
 | H29 | [Tematický test: čtení a ladění Scratch programu](<./21 - Scratch a algoritmizace/H29 - Tematický test – Scratch.md>) |
-| H30 | [Mini projekt: plán hry](<./29 - Testy a projekty/H30 - Mini projekt – plán hry.md>) |
-| H31 | [Mini projekt: funkční hra](<./29 - Testy a projekty/H31 - Mini projekt – funkční hra.md>) |
-| H32 | [Mini projekt: testování a ladění](<./29 - Testy a projekty/H32 - Mini projekt – testování a ladění.md>) |
-| H33 | [Mini projekt: prezentace hry](<./29 - Testy a projekty/H33 - Mini projekt – prezentace hry.md>) |
+| H30 | [Mini projekt: plán hry](<./21 - Scratch a algoritmizace/H30-H33 - Scratch – hra – zadání a rubrika.md>) · [projekt](<./21 - Scratch a algoritmizace/H30-H33 - Scratch – hra – zadání a rubrika.md>) |
+| H31 | [Mini projekt: funkční hra](<./21 - Scratch a algoritmizace/H30-H33 - Scratch – hra – zadání a rubrika.md>) |
+| H32 | [Mini projekt: testování a ladění](<./21 - Scratch a algoritmizace/H30-H33 - Scratch – hra – zadání a rubrika.md>) |
+| H33 | [Mini projekt: prezentace hry](<./21 - Scratch a algoritmizace/H30-H33 - Scratch – hra – zadání a rubrika.md>) |
 | H34 | [Text a prezentace jako podpůrný výstup (v2)](<./34 - Tvorba prezentace/H34 - Textový editor a prezentace – tvorba materiálu - v2.md>) |
-| H35 | [T4: čtvrtletní ověření](<./29 - Testy a projekty/H35 - T4 čtvrtletní test.md>) |
+| H35 | [T4: čtvrtletní ověření](<./21 - Scratch a algoritmizace/T4 - Čtvrtletní test – 4. čtvrtletí – zadání a klíč.md>) · [test a klíč](<./21 - Scratch a algoritmizace/T4 - Čtvrtletní test – 4. čtvrtletí – zadání a klíč.md>) |
 
 | H | Stav | Téma | RVP | Konkrétní vstup, výstup a testovací případ | Ověření cíle |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Každá hodina má vlastní přípravu ve své tematické složce. Tento rozcest
 | H6 | povinná | Formáty souborů a další zpracování | I-9-4-02 | Vstup: text, foto a tabulka. Výstup: výběr formátu pro otevření, úpravu a přenos. | Tematický test H06 (8 b): volba formátu pro úpravu, čtení, fotografii a tabulku. |
 | H7 | povinná | Hesla a dvoufaktorové ověření | I-9-4-05 | Vstup: 4 fiktivní přihlašovací situace. Výstup: bezpečné pravidlo pro každou. | Ověření: nepoužije skutečné heslo a správně vybere dlouhou frázi a 2FA. |
 | H8 | povinná | Phishing, podvodné zprávy a postup nahlášení | I-9-4-05 | Vstup: 3 připravené zprávy. Výstup: označení 2 podezřelých znaků a bezpečný postup. | Test: zpráva s naléhavostí a falešnou adresou je označena bez otevření odkazu. |
-| H9 | povinná | Kyberšikana a ochrana spolužáků; T1 | I-9-4-05 | Vstup: fiktivní modelové situace z H1–H9. Výstup: bezpečný postup a souhrnné ověření 1. čtvrtletí. | T1 (16 b) uzavírá digitální bezpečnost a ověřuje H1–H9; 25 min práce + 5 min kontrola. |
+| H9 | povinná | Kyberšikana a ochrana spolužáků; T1 | I-9-4-05 | Vstup: fiktivní modelové situace z H1–H9. Výstup: bezpečný postup a souhrnné ověření 1. čtvrtletí. | T1 (16 b) uzavírá digitální bezpečnost a ověřuje H1–H9; 25 min práce + 5 min kontrola. · [test a klíč](<./07 - Digitální bezpečnost/T1 - Čtvrtletní test – 1. čtvrtletí.md>) |
 | H10 | povinná | Školní informační systém: prvky a role | I-9-3-01 | Vstup: model školního IS se čtyřmi rolemi. Výstup: schéma uživatel–data–právo–riziko. | Tematický test H10 (8 b): role, data, oprávnění a riziko sdíleného účtu. |
 | H11 | povinná | Bit, bajt a jednotky | I-9-1-01, I-9-1-02 | Vstup: 8 bitů a soubor 2048 B. Výstup: 1 B a 2 KiB. | Ověření: převod 2× a vysvětlení, že 8 bitů tvoří jeden bajt. |
 | H12 | povinná | Binární kód čísel 0–15 | I-9-1-02 | Vstup: 5, 9, 12. Výstup: 0101, 1001, 1100 a zpětný převod. | Případ: 1010₂ = 10₁₀; žák má alespoň 5 ze 6 převodů správně. |
@@ -65,7 +65,7 @@ Každá hodina má vlastní přípravu ve své tematické složce. Tento rozcest
 | H15 | povinná | Porovnání způsobů kódování | I-9-1-02, I-9-1-04 | Vstup: stejná zpráva textově, číselně a obrázkem. Výstup: srovnání délky a čitelnosti. | Žák vybere způsob pro přenos do tabletu a uvede 2 důvody. |
 | H16 | povinná | Jednoduché šifry a limity | I-9-1-02, I-9-4-05 | Vstup: AHOJ, posun 3. Výstup: DKRM a zpětný převod. | Tematický test H16 (8 b): převody, posunová šifra a její bezpečnostní limit. |
 | H17 | povinná | Vlastnosti algoritmu | I-9-2-01, I-9-2-02 | Vstup: neúplný postup přípravy čaje. Výstup: konečný a jednoznačný algoritmus 6 kroků. | Ověření: spolužák podle postupu dosáhne stejného výsledku. |
-| H18 | povinná | Dekompozice úlohy; T2 | I-9-2-02 | Vstup: hra se sběrem 5 hvězd a učivo H10–H18. Výstup: dílčí části problému a souhrnné ověření 2. čtvrtletí. | T2 (16 b) ověřuje role IS, kódování a dekompozici; 25 min práce + 5 min kontrola. |
+| H18 | povinná | Dekompozice úlohy; T2 | I-9-2-02 | Vstup: hra se sběrem 5 hvězd a učivo H10–H18. Výstup: dílčí části problému a souhrnné ověření 2. čtvrtletí. | T2 (16 b) ověřuje role IS, kódování a dekompozici; 25 min práce + 5 min kontrola. · [test a klíč](<./11 - Kódování dat/T2 - Čtvrtletní test – 2. čtvrtletí.md>) |
 | H19 | povinná | Vývojový diagram: sekvence a vstup–výstup | I-9-2-01, I-9-2-02 | Vstup: sečti 4 a 7. Výstup: správný diagram se vstupy a výsledkem 11. | Kontrola symbolů a jednoznačného toku. |
 | H20 | povinná | Vývojový diagram: podmínka | I-9-2-01, I-9-2-02 | Vstup: číslo 8. Výstup: větev ANO pro sudé, NE pro liché. | Tematický test H20 (8 b): větve ANO/NE, výstupy pro 8 a 7 a další testovací vstup. |
 | H21 | povinná | Scratch: prostředí a událost | I-9-2-05 | Vstup: prázdná scéna. Výstup: postava se po zelené vlajce pohne 100 kroků. | Případ: po startu se x změní o 100; projekt se uloží offline nebo lokálně. |
@@ -74,15 +74,15 @@ Každá hodina má vlastní přípravu ve své tematické složce. Tento rozcest
 | H24 | povinná | Cyklus opakuj dokud | I-9-2-05, I-9-2-06 | Vstup: postava 30 kroků od cíle. Výstup: pohyb do zarážky a zastavení. | Test: při startu 30 kroků skončí po 3 opakováních po 10 krocích. |
 | H25 | povinná | Podmínka pokud–pak–jinak | I-9-2-05 | Vstup: náhodné číslo 1–10. Výstup: zpráva „větší než 5“ nebo „nejvýše 5“. | Testovací vstupy: 8 → první větev, 3 → druhá větev. |
 | H26 | povinná | Logická podmínka | I-9-2-05 | Vstup: číslo 6 a 12. Výstup: řešení, zda je číslo sudé a dělitelné třemi. | Případ: 6 a 12 jsou ANO; 9 je NE. |
-| H27 | povinná | Proměnná a změna hodnoty; T3 | I-9-2-05, I-9-2-06 | Vstup: proměnná skóre a učivo H19–H27. Výstup: trasování a souhrnné ověření 3. čtvrtletí. | T3 (16 b) ověřuje diagramy, Scratch bloky a proměnnou; 25 min práce + 5 min kontrola. |
+| H27 | povinná | Proměnná a změna hodnoty; T3 | I-9-2-05, I-9-2-06 | Vstup: proměnná skóre a učivo H19–H27. Výstup: trasování a souhrnné ověření 3. čtvrtletí. | T3 (16 b) ověřuje diagramy, Scratch bloky a proměnnou; 25 min práce + 5 min kontrola. · [test a klíč](<./21 - Scratch a algoritmizace/T3 - Čtvrtletní test – 3. čtvrtletí.md>) |
 | H28 | povinná | Vstup, výstup a test programu | I-9-2-05, I-9-2-06 | Vstupní dvojice (0, 0), (4, 7), (10, 3). Výstup: součet 0, 11 a 13. | Testovací tabulka porovná všechny tři dvojice s očekávanými součty; žák vysvětlí jeden výsledek. |
 | H29 | povinná | Tematický test – čtení a ladění Scratch programu | I-9-2-01, I-9-2-05, I-9-2-06 | Vstup: krátké skripty s proměnnou, podmínkou a chybným úhlem. Výstup: trasování a oprava. | Tematický test H29 (8 b) ověří hodnoty skóre, podmínku a opravu čtverce. |
-| H30 | povinná | Mini projekt: plán a rozdělení úlohy | I-9-2-02, I-9-2-03 | Vstup: zadání kvízu nebo sběra. Výstup: 4 dílčí úkoly, volba algoritmu a 2 testy. | Kontrola plánu: cílový stav a alespoň 1 hraniční případ. |
+| H30 | povinná | Mini projekt: plán a rozdělení úlohy | I-9-2-02, I-9-2-03 | Vstup: zadání kvízu nebo sběra. Výstup: 4 dílčí úkoly, volba algoritmu a 2 testy. | Kontrola plánu: cílový stav a alespoň 1 hraniční případ. · [projekt](<./21 - Scratch a algoritmizace/H30-H33 - Scratch – hra – zadání a rubrika.md>) |
 | H31 | povinná | Mini projekt: tvorba funkční verze | I-9-2-05, I-9-2-06 | Vstup: schválený plán. Výstup: hra s cyklem, podmínkou a proměnnou. | Test: start, sběr a konec hry fungují ve 3 pokusech. |
 | H32 | povinná | Mini projekt: testování a ladění | I-9-2-06, I-9-4-04 | Vstup: program s jednou chybou. Výstup: protokol 3 testů a opravovaná verze. | Případ hranice: skóre nesmí při opakovaném startu zůstat z minulého běhu. |
 | H33 | povinná | Mini projekt: prezentace a peer feedback | I-9-2-05, I-9-4-02 | Vstup: funkční projekt. Výstup: 2minutová ukázka a 2 věty k použitým blokům. | Každý pár vysvětlí vstup, pravidlo a výstup; projekt se uloží bez účtu offline. |
 | H34 | povinná | Text a prezentace jako podpůrný výstup | I-9-4-02 | Vstup: 8 vět a 2 soubory. Výstup: 5 snímků a textová kostra se zdroji. | Kontrola: správný formát, nedefinované předměty nemají osobní data a soubory se otevřou offline. |
-| H35 | povinná | T4 – souhrnné ověření 4. čtvrtletí a reflexe | I-9-2-05, I-9-2-06, I-9-4-02 | Vstup: ladění, projektové testy a prezentační výstup H28–H35. | T4 (16 b) uzavírá 4. čtvrtletí; žák uvede jeden test a zkontroluje uložený soubor. |
+| H35 | povinná | T4 – souhrnné ověření 4. čtvrtletí a reflexe | I-9-2-05, I-9-2-06, I-9-4-02 | Vstup: ladění, projektové testy a prezentační výstup H28–H35. | T4 (16 b) uzavírá 4. čtvrtletí; žák uvede jeden test a zkontroluje uložený soubor. · [test a klíč](<./21 - Scratch a algoritmizace/T4 - Čtvrtletní test – 4. čtvrtletí – zadání a klíč.md>) |
 | H36 | rozšíření | Rozšíření: tabulka a datové typy | I-9-3-02 | Vstup: 8 záznamů knih. Výstup: tabulka s textem, číslem a datem. | Test: 8 řádků je správně roztříděno; místo chybějící aplikace použij papírovou tabulku. |
 | H37 | rozšíření | Rozšíření: formátování tabulky | I-9-3-02 | Vstup: neformátovaná tabulka 10 záznamů. Výstup: čitelná hlavička a jednotný formát. | Kontrola: 10 z 10 řádků zachová data a typ. |
 | H38 | rozšíření | Rozšíření: jednoduché vzorce SUMA a PRŮMĚR | I-9-3-02 | Vstup: 4, 6, 8, 10. Výstup: součet 28 a průměr 7. | Případ: změna 10 na 14 přepočte součet na 32 a průměr na 8. |
