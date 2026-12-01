@@ -1,6 +1,6 @@
 # Příprava na hodinu – Tvorba prezentace a textový editor (6. ročník)
 
-> **Varianta hodiny H34 – text a prezentace.** Tato 45minutová příprava je tematickou alternativou [H34 – text a prezentace](<./H34 - Textový editor a prezentace – tvorba materiálu – H34.md>); použij ji místo druhé varianty H34, ne jako další hodinu. Při převzetí volte fiktivní téma a předem ověřte dostupnost použitého editoru.
+> **Varianta hodiny H34 (v1) – text a prezentace.** Tato 45minutová příprava je tematickou alternativou novějšího [H34 – text a prezentace (v2)](<./H34 - Textový editor a prezentace – tvorba materiálu - v2.md>); použij ji místo v2, ne jako další hodinu. Při převzetí volte fiktivní téma a předem ověřte dostupnost použitého editoru.
 
 ```
 ═══════════════════════════════════════════════════════

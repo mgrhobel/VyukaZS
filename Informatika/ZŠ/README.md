@@ -17,7 +17,8 @@ Přípravy na hodinu/
 │   ├── 17 - Vývojové diagramy/
 │   ├── 21 - Scratch a algoritmizace/
 │   ├── 29 - Testy a projekty/
-│   └── 34 - Tvorba prezentace/
+│   ├── 34 - Tvorba prezentace/
+│   └── 44 - Tabulkový procesor/
 ├── 7. ročník/
 │   ├── 00 - Testy a projekty/
 │   ├── 01 - Python/

@@ -9,8 +9,8 @@
 |---|---|
 | 0–5 min | **Motivace:** co zůstává stejné a co se změní, když po restartu znovu otevřeš textový editor? |
 | 5–12 min | **Demo:** zakresli zařízení → operační systém → aplikace → soubor; vysvětli, že systém spravuje prostředky zařízení. |
-| 12–32 min | **Aktivita:** roztřiď šest karet na operační systém, aplikaci a soubor; pro tři situace vyber vhodnou aplikaci. |
-| 32–40 min | **Procvičení a ověření:** u nereagující aplikace seřaď bezpečné kroky: počkat, uložit pokud lze, řídit se pokynem učitele a požádat o pomoc. |
+| 12–30 min | **Aktivita:** roztřiď šest karet na operační systém, aplikaci a soubor; pro tři situace vyber vhodnou aplikaci. |
+| 30–40 min | **Tematický test:** vypracuj [H04 – hardware a software](<H04 - Tematický test – hardware a software.md>) (10 minut); ověří rozlišení systému, aplikace a souboru i bezpečný postup. |
 | 40–45 min | **Reflexe:** žák vysvětlí rozdíl mezi operačním systémem a jednou aplikací. |
 
 **Pomůcky a výstup:** šest karet a schéma vztahů; výstup uložit do školní složky nebo odevzdat na papíře. Neměnit systémová nastavení ani nic neinstalovat.  

@@ -22,13 +22,13 @@
 | Tabulky, grafy a evidence | H36–H45, H54–H57 | rozšíření | 12 záznamů, řazení, filtr, funkce, graf a 3 testy. |
 | Pokročilý Scratch | H46–H50, H61–H63 | rozšíření | Vlastní blok, klony, zprávy a 3 testovací případy. |
 | Formáty, licence a cloud | H51–H53, H58–H60 | rozšíření | Přenositelné výstupy, citace a lokální záloha. |
-| Datový/algoritmický projekt a T3 | H64–H70 | rozšíření | Fiktivní data, výpočty, graf, kontrola kvality, obhajoba. |
+| Datový/algoritmický projekt a rozšiřující ověření | H64–H70 | rozšíření | Fiktivní data, výpočty, graf, kontrola kvality, obhajoba. |
 | **Součet** | **35 h** | | |
 
 ## Vazba hodina–příprava–test
 - Každé H1–H35 má vlastní hodinovou přípravu ve své tematické složce; úplný rozcestník propojující složky je v [sekvenci hodin](<00 - Sekvence hodin.md>).
-- T1 je v H29, T2 v H35; T3 je pouze v rozšíření H69.
-- Běžná příprava používá cyklus **Motivace → Demo → Práce → Prezentace → Reflexe → Uložení** a konkretizuje nástroj, místo a název výstupu; při T1/T2 nahrazuje demo a prezentaci samostatná práce a kontrola (40 + 5 minut).
+- Čtvrtletní testy T1–T4 jsou v H9, H18, H27 a H35; krátké tematické testy se konají v závěru příslušných tematických bloků.
+- Běžná příprava používá cyklus **Motivace → Demo → Práce → Prezentace → Reflexe → Uložení** a konkretizuje nástroj, místo a název výstupu; čtvrtletní test v dané hodině zabírá 25 minut práce a 5 minut kontroly.
 - Každý algoritmus má vstup, očekávaný výstup a aspoň jeden testovací případ.
 
 ## SVP, bezpečnost a offline alternativa

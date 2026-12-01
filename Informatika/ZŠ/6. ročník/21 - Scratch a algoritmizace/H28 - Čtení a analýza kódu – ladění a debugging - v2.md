@@ -7,7 +7,7 @@
 **RVP vazba:** I-9-2-01, I-9-2-06  
 **Pomůcky:** vytištěný blokový program nebo předem připravený lokální projekt; online sdílení není potřeba
 
-**Návaznost:** H27 – proměnná a její změna → H28 – testování a ladění → H29 – T1.
+**Návaznost:** H27 – proměnná a její změna → H28 – testování a ladění → H29 – tematický test Scratch.
 
 ## Pozorovatelný cíl
 Žák vysvětlí posloupnost programu, předpoví výstup pro tři vstupy, najde jednu záměrnou chybu a ověří opravu.

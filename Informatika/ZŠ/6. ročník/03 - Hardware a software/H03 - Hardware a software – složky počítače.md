@@ -1,6 +1,6 @@
 # Příprava na vyučovací hodinu – informatika
 
-> **Varianta hodiny H3 – hardware a software.** Tato 45minutová příprava odpovídá [H3 – hardware a software](<./H03 - Hardware a software – H3.md>); použij ji místo druhé varianty H3, ne jako další hodinu.
+> **Varianta hodiny H3 – hardware a software.** Tato 45minutová příprava odpovídá [H3 – hardware a software](<./H03 - Hardware a software.md>); použij ji místo druhé varianty H3, ne jako další hodinu.
 
 **Hodina:** H3  
 **Ročník:** 6.  

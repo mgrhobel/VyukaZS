@@ -1,5 +1,6 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Alternativní příprava pro H34: [Textový editor a prezentace](<./H34 - Textový editor a prezentace – tvorba materiálu.md>).
+> Starší varianta v1: [Textový editor a prezentace](<./H34 - Textový editor a prezentace – tvorba materiálu - v1.md>).
+> Alternativní projektové zadání: [Krátká prezentace – zadání a rubrika](<./H34 - Projekt – krátká prezentace.md>); použij místo aktivity s fiktivními knihami.
 
 # Příprava – text a prezentace jako podpůrný výstup (6. ročník)
 
@@ -7,7 +8,7 @@
 **RVP vazba:** I-9-4-02 pro uložení a správu výstupu ve vhodném formátu; tvorba prezentace je podpůrná dovednost, nikoli samostatně tvrzený závazný výstup  
 **Pomůcky:** lokálně připravený textový a prezentační editor, fiktivní datová karta; papírová storyboard alternativa
 
-**Návaznost:** H33 – prezentace hry → H34 – textový a prezentační výstup → H35 – T2.
+**Návaznost:** H33 – prezentace hry → H34 – textový a prezentační výstup → H35 – T4.
 
 ## Pozorovatelný cíl
 Žák vytvoří krátkou textovou osnovu a pětisnímkovou prezentaci z fiktivních údajů, zvolí vhodný formát a ověří, že soubor lze znovu otevřít.

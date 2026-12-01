@@ -9,9 +9,9 @@
 |---|---|
 | 0–5 min | **Motivace:** přečti modelové slovo posunuté o tři písmena. |
 | 5–12 min | **Demo:** ukaž posun v abecedě s cyklickým návratem a rozliš kódování od šifrování. |
-| 12–32 min | **Aktivita:** dvojice převede `AHOJ → DKRM` a zpět posunem −3. |
-| 32–40 min | **Procvičení a ověření:** spolužák dekóduje `DKRM` na `AHOJ` a navrhne, jak lze posun uhádnout. |
-| 40–45 min | **Reflexe:** vysvětli, proč se jednoduchý posun nesmí používat pro hesla ani soukromá data. |
+| 12–30 min | **Aktivita:** dvojice převede `AHOJ → DKRM` a zpět posunem −3. |
+| 30–42 min | **Tematický test:** vypracuj [H16 – kódování a šifra](<H16 - Tematický test – kódování a šifra.md>) (12 minut). |
+| 42–45 min | **Reflexe:** vysvětli, proč se jednoduchý posun nesmí používat pro hesla ani soukromá data. |
 
 **Výstup a uložení:** zakódované a zpětně dekódované slovo; nepoužívat osobní zprávy.  
 **SVP:** připravená abeceda s vyznačeným posunem, kratší slovo, méně kroků, více času nebo ústní dekódování.  

@@ -1,5 +1,7 @@
 # H32 – Mini projekt: testování a ladění
 
+**Společné zadání a rubrika H30–H33:** [Scratch – hra](<H30-H33 - Scratch – hra – zadání a rubrika.md>).
+
 **Ročník:** 6. · **Čas:** 45 minut  
 **Návaznost:** H31 – prototyp „Sběrač 3 hvězd“ → H32 – testy a oprava chyby → H33 – představení hry.  
 **Cíl:** Žák provede 3 testy hry, zaznamená očekávaný a skutečný výsledek a opraví chybu v resetu skóre.  

@@ -1,5 +1,7 @@
 # H33 – Mini projekt: prezentace hry
 
+**Společné zadání a rubrika H30–H33:** [Scratch – hra](<H30-H33 - Scratch – hra – zadání a rubrika.md>).
+
 **Ročník:** 6. · **Čas:** 45 minut  
 **Návaznost:** H32 – ověřená a opravená hra → H33 – ukázka a zpětná vazba → H34 – textový a prezentační výstup.  
 **Cíl:** Žák předvede hru „Sběrač 3 hvězd“, vysvětlí 2 použité bloky a přijme jednu konkrétní zpětnou vazbu.  

@@ -18,8 +18,8 @@
 | 0–5 min | **Motivace:** porovnej papírový rozvrh a modelovou aplikaci rozvrhu; řekni, jakou informaci každá poskytuje. |
 | 5–12 min | **Ukázka:** učitel zakreslí uživatel → role → fiktivní data → činnost. Pojmenujte žáka, učitele a správce. |
 | 12–32 min | **Aktivita:** v matici 3 rolí a 4 činností rozhodni, kdo může číst fiktivní rozvrh, zobrazit vlastní modelový výsledek, měnit obsah a spravovat uživatele. |
-| 32–40 min | **Ověření:** označ 4 prvky systému a vysvětli riziko, když dva uživatelé sdílejí jeden účet. |
-| 40–45 min | **Reflexe:** dokonči větu „Přístupová role pomáhá chránit data tím, že …“. |
+| 32–42 min | **Tematický test:** vypracuj [H10 – školní informační systém](<H10 - Tematický test – školní informační systém.md>) (10 minut); pracuj jen s fiktivními rolemi a daty. |
+| 42–45 min | **Reflexe:** dokonči větu „Přístupová role pomáhá chránit data tím, že …“. |
 
 Žák nikdy nepoužívá ani neotevírá skutečný školní účet nebo záznamy spolužáků.
 

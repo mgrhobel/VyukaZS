@@ -1,7 +1,9 @@
 # H30 – Mini projekt: plán hry
 
+**Společné zadání a rubrika H30–H33:** [Scratch – hra](<H30-H33 - Scratch – hra – zadání a rubrika.md>).
+
 **Ročník:** 6. · **Čas:** 45 minut  
-**Návaznost:** H29 – T1, čtení a ladění programu → H30 – plán hry → H31 – sestavení funkčního prototypu.  
+**Návaznost:** H29 – tematický test čtení a ladění programu → H30 – plán hry → H31 – sestavení funkčního prototypu.
 **Cíl:** Žák navrhne hru „Sběrač 3 hvězd“, rozdělí ji na 4 části a zapíše 2 ověřitelné testy.  
 **RVP:** I-9-2-02, I-9-2-03.
 

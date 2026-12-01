@@ -7,11 +7,12 @@
 
 | Čas | Průběh |
 |---|---|
-| 0–5 min | **Motivace:** společně počítejte skóre po třech sebraných předmětech. |
-| 5–12 min | **Demo:** při startu nastav skóre na 0; při každém sběru změň hodnotu o 1. |
-| 12–32 min | **Aktivita:** vytvoř nebo seřaď bloky pro tři sběry a zaznamenej hodnotu po každém. |
-| 32–40 min | **Procvičení a ověření:** očekávaný průběh je `0 → 1 → 2 → 3`; nový start musí hodnotu vrátit na 0. |
-| 40–45 min | **Reflexe:** vysvětli, co by se stalo, kdyby se skóre při startu nevynulovalo. |
+| 0–3 min | **Motivace:** společně počítejte skóre po třech sebraných předmětech. |
+| 3–7 min | **Demo:** při startu nastav skóre na 0; při každém sběru změň hodnotu o 1. |
+| 7–12 min | **Aktivita:** vytvoř nebo seřaď bloky pro tři sběry a zaznamenej hodnotu po každém. |
+| 12–37 min | **Čtvrtletní test T3 – samostatná práce (25 minut):** vypracuj [test za H19–H27](<../29 - Testy a projekty/T3 - Čtvrtletní test – 3. čtvrtletí.md>). |
+| 37–42 min | **Kontrola T3 (5 minut):** samostatně zkontroluj odpovědi a odevzdej test. |
+| 42–45 min | **Reflexe:** vysvětli, proč se skóre při novém startu nastaví na 0. |
 
 **Výstup a uložení:** lokální projekt `H27_skore` nebo tabulka změn hodnoty v sešitě.  
 **SVP:** připravená proměnná a první blok, dva sběry místo tří, vzorový test, více času nebo ústní popis.  

@@ -12,7 +12,7 @@
 | 0–5 min | **Motivace:** rozhodni, který soubor potřebuješ upravit a který předat pouze ke čtení. |
 | 5–12 min | **Demo:** přiřaď `.odt`, `.pdf`, `.jpg`, `.png`, `.ods` a `.txt` k typickému použití; zdůrazni, že vhodnost závisí na dalším zpracování. |
 | 12–30 min | **Aktivita:** pro šest fiktivních situací vyber formát a zdůvodni, zda má být výstup upravitelný, čitelný, nebo dále zpracovatelný. |
-| 30–40 min | **Procvičení a ověření:** zvol formát pro upravitelný text a dokument k předání; vysvětli jeden rozdíl. |
+| 30–40 min | **Tematický test:** vypracuj [H06 – soubory a formáty](<H06 - Tematický test – soubory a formáty.md>) (10 minut); ověří volbu formátu pro další použití. |
 | 40–45 min | **Reflexe:** co může příjemci zabránit v otevření souboru? |
 
 **Výstup a uložení:** šest rozhodnutí s krátkým zdůvodněním v pracovním listu nebo školní složce.  

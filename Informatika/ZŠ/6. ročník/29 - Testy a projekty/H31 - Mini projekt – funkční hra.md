@@ -1,5 +1,7 @@
 # H31 – Mini projekt: funkční hra
 
+**Společné zadání a rubrika H30–H33:** [Scratch – hra](<H30-H33 - Scratch – hra – zadání a rubrika.md>).
+
 **Ročník:** 6. · **Čas:** 45 minut  
 **Návaznost:** H30 – plán „Sběrač 3 hvězd“ → H31 – funkční prototyp → H32 – testování a ladění.  
 **Cíl:** Žák podle plánu vytvoří prototyp, v němž pohybem ovládá postavu, sbírá 3 hvězdy a sleduje skóre.  

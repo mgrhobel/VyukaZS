@@ -12,9 +12,8 @@
 | 0–5 min | **Motivace:** ukaž 8 a 7 žetonů a zeptej se, které lze beze zbytku rozdělit do dvojic. |
 | 5–10 min | **Demo:** připomeň vstup a výstup z H19, ukaž rozhodovací kosočtverec s otázkou „Je číslo sudé?“ a dvě označené větve ANO/NE. |
 | 10–27 min | **Aktivita:** žák doplní diagram: start → načti číslo `n` → rozhodni „Je `n` sudé?“ → ANO: vypiš „sudé“ / NE: vypiš „liché“ → konec. |
-| 27–35 min | **Procvičení a ověření:** projdi diagram pro `n=8` a `n=7`. Výstupy musí být „sudé“ a „liché“; každá větev musí končit. |
-| 35–40 min | **Prezentace:** žák ukáže obě větve; spolužák zvolí jeden ze vstupů a sleduje správný tok. |
-| 40–45 min | **Reflexe a uložení:** žák vysvětlí, proč vedou z rozhodnutí dvě větve, a uloží diagram jako `H20_suda_cisla`. |
+| 27–40 min | **Tematický test:** vypracuj [H20 – vývojový diagram s podmínkou](<H20 - Tematický test – vývojový diagram s podmínkou.md>) (12 minut); poté ulož diagram jako `H20_suda_cisla`. |
+| 40–45 min | **Reflexe:** vysvětli, proč vedou z rozhodnutí dvě větve. |
 
 **Výstup a uložení:** diagram s popsanými větvemi ANO/NE; název `H20_suda_cisla`.  
 **SVP:** nabídni předkreslený diagram s prázdným kosočtvercem a kartami obou výstupů; ověř nejprve jen číslo 8, použij méně kroků nebo více času.  
