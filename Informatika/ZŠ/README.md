@@ -37,6 +37,7 @@ Přípravy na hodinu/
 ```
 
 Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy a dále podle tematického celku z tematického plánu. Názvy hodinových příprav začínají označením hodiny s nulou (`H01`, `H02`, …), aby se řadily podle sekvence; v 6. ročníku má každá hodina povinného jádra H1–H35 vlastní soubor a propojuje je [sekvence hodin](<6. ročník/00 - Sekvence hodin.md>). U příprav pro více hodin v ostatních ročnících se použije první hodina z rozsahu. Plány, testy, archivní poznámky a doplňky bez jednoznačného označení hodiny si ponechávají dosavadní číslování. Číslování tematických složek se nemění. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
+Ve 7.–9. ročníku jsou povinné hodiny H1–H35 jednotně propojené ze [sekvence 7. ročníku](<7. ročník/00 - Sekvence hodin.md>), [sekvence 8. ročníku](<8. ročník/00 - Sekvence hodin.md>) a [sekvence 9. ročníku](<9. ročník/00 - Sekvence hodin.md>). Historické vícesouborové přípravy se zachovávají jako zdroj nebo varianty a H36–H70 zůstávají výslovně rozšířením.
 
 ## Klasifikace všech příprav
 
