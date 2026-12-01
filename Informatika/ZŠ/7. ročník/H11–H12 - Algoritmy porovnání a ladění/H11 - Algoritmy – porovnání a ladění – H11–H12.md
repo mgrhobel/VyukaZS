@@ -1,5 +1,5 @@
 > **Novější alternativa — ne další hodina.** Tento soubor zachovává novější návrh odděleně od původní přípravy. Použij jej místo ní pro hodiny uvedené v tomto souboru; nekombinuj obě varianty ani jejich hodinovou dotaci.
-> Původní příprava: [H03 - Algoritmy – porovnání a ladění – H3.md](<./H03 - Algoritmy – porovnání a ladění – H3.md>).
+> Původní příprava: [H36–H70 - Algoritmy – porovnání a ladění – rozšíření v1.md](<../H36–H70 - Python/H36–H70 - Algoritmy – porovnání a ladění – rozšíření v1.md>).
 
 # Příprava na hodinu – Porovnání a ladění algoritmů
 

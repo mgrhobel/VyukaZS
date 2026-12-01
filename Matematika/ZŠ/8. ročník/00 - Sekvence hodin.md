@@ -193,6 +193,6 @@ Každá hodina má krátký výstup a ověření. Rozsah je možné zkrátit jen
 | H135 | [H135 – Cílené procvičení slabin](<./H127–H140 - Souhrnná kontrola a rezerva/H135 - Cílené procvičení slabin.md>) | každý žák řeší vlastní 6 úloh | individuální list |
 | H136 | [H136 – T5 – závěrečný test](<./H127–H140 - Souhrnná kontrola a rezerva/H136 - T5 – závěrečný test.md>) · [test a klíč](<./H127–H140 - Souhrnná kontrola a rezerva/H136–H137 - T5 – Závěrečný test 8. ročníku – Test.md>) | žák odevzdá T5 | klíč ve stejném souboru |
 | H137 | [H137 – Rozbor T5](<./H127–H140 - Souhrnná kontrola a rezerva/H137 - Rozbor T5.md>) · [test a klíč](<./H127–H140 - Souhrnná kontrola a rezerva/H136–H137 - T5 – Závěrečný test 8. ročníku – Test.md>) | žák opraví dvě chyby | záznam pokroku |
-| H138 | [H138 – H138](<./H127–H140 - Souhrnná kontrola a rezerva/H138 - H138.md>) | žák doplní minimální výstup | individuální ověření |
+| H138 | [H138 – Kompenzační a opravná hodina](<./H127–H140 - Souhrnná kontrola a rezerva/H138 - Kompenzační a opravná hodina.md>) | žák doplní minimální výstup | individuální ověření |
 | H139 | [H139 – Matematický projekt a reflexe](<./H127–H140 - Souhrnná kontrola a rezerva/H139 - Matematický projekt a reflexe.md>) | žák vysvětlí jednu strategii a její užití | prezentace/reflexe |
 | H140 | [H140 – Rezerva, archivace a uzavření](<./H127–H140 - Souhrnná kontrola a rezerva/H140 - Rezerva, archivace a uzavření.md>) | výsledky a materiály jsou doplněny | závěrečná kontrola |

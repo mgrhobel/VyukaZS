@@ -23,7 +23,7 @@
 | 0–3 min | Motivace: učitel přečte fiktivní větu „Ve třídním chatu se někdo opakovaně vysmívá spolužákovi“. Žáci navrhnou bezpečný první krok bez rozebírání vlastních zkušeností. |
 | 3–7 min | Demo: rozlišení konfliktu a opakovaného ubližování; pravidla zastavit – nešířit – uchovat důkaz bezpečně – říct důvěryhodnému dospělému. |
 | 7–12 min | Skupiny řeší 2 situační karty. U každé vyberou první krok, osobu pro pomoc a způsob, jak omezit další šíření. |
-| 12–37 min | **Čtvrtletní test T1 – samostatná práce (25 minut):** vypracuj [test za H1–H9](<../29 - Testy a projekty/T1 - Čtvrtletní test – 1. čtvrtletí.md>). |
+| 12–37 min | **Čtvrtletní test T1 – samostatná práce (25 minut):** vypracuj [test za H1–H9](<../29 - Testy a projekty/H9 - T1 – Čtvrtletní test – 1. čtvrtletí.md>). |
 | 37–42 min | **Kontrola T1 (5 minut):** samostatně zkontroluj odpovědi a odevzdej test. |
 | 42–45 min | **Reflexe a uložení:** anonymně doplň, která cesta pomoci je ve škole dostupná; učitel výstup uloží bez jmen. |
 

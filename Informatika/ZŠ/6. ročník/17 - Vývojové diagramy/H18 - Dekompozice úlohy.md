@@ -10,7 +10,7 @@
 | 0–3 min | **Motivace:** ukaž papírovou mapu s pěti hvězdami a postavou na startu; žáci řeknou, co musí program udělat, aby hra skončila. |
 | 3–7 min | **Demo:** rozlož zadání na nastavení startu, pohyb, detekci a sebrání hvězdy, změnu skóre a kontrolu konce. |
 | 7–12 min | **Aktivita:** dvojice zakreslí vstup (start), části (pohyb, sebrání hvězdy, zvýšení skóre) a výstup (skóre 5, zpráva „konec“). |
-| 12–37 min | **Čtvrtletní test T2 – samostatná práce (25 minut):** vypracuj [test za H10–H18](<../29 - Testy a projekty/T2 - Čtvrtletní test – 2. čtvrtletí.md>). |
+| 12–37 min | **Čtvrtletní test T2 – samostatná práce (25 minut):** vypracuj [test za H10–H18](<../29 - Testy a projekty/H18 - T2 – Čtvrtletní test – 2. čtvrtletí.md>). |
 | 37–42 min | **Kontrola T2 (5 minut):** samostatně zkontroluj odpovědi a odevzdej test. |
 | 42–45 min | **Reflexe:** pojmenuj jednu část úlohy, kterou lze řešit samostatně. |
 

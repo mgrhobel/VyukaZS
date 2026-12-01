@@ -8,7 +8,7 @@
 | Čas | Průběh |
 |---|---|
 | 0–5 min | **Instrukce:** připomeň samostatnou práci a čas; řešení úloh neprozrazuj. |
-| 5–30 min | **Ověření:** samostatně vyplň [T4 – zadání a klíč](<T4 - Čtvrtletní test – 4. čtvrtletí – zadání a klíč.md>). |
+| 5–30 min | **Ověření:** samostatně vyplň [T4 – zadání a klíč](<H35 - T4 – Čtvrtletní test – 4. čtvrtletí – zadání a klíč.md>). |
 | 30–35 min | **Kontrola:** žák zkontroluje jeden výpočet a jeden testovací případ. |
 | 35–40 min | **Zpětná vazba:** projdi postupy, nikoli pouze výsledky; žák opraví jednu chybu. |
 | 40–45 min | **Reflexe:** uveď jednu dovednost z H28–H35, kterou už umíš ověřit samostatně. |

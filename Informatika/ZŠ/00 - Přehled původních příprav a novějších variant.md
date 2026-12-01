@@ -36,7 +36,7 @@ Původní soubory zůstávají zachované a odkazují na současné přípravy; 
 
 ### Úplné novější alternativy
 
-- [Algoritmy – porovnání a ladění – H11–H12](<./7. ročník/01 - Python/H11 - Algoritmy – porovnání a ladění – H11–H12.md>) — původní: [H03 - Algoritmy – porovnání a ladění – H3](<./7. ročník/01 - Python/H03 - Algoritmy – porovnání a ladění – H3.md>)
+- [Algoritmy – porovnání a ladění – H11–H12](<./7. ročník/01 - Python/H11 - Algoritmy – porovnání a ladění – H11–H12.md>) — původní: [H03 - Algoritmy – porovnání a ladění – H3](<./7. ročník/01 - Python/H36–H70 - Algoritmy – porovnání a ladění – rozšíření v1.md>)
 - [Hardware a software – složky počítače – H17–H19](<./7. ročník/02 - Hardware a software/H17 - Hardware a software – složky počítače – H17–H19.md>) — původní: [H02 - Hardware a software – složky počítače – H2](<./7. ročník/02 - Hardware a software/H02 - Hardware a software – složky počítače – H2.md>)
 - [Správa souborů – formáty a cloud – H47](<./7. ročník/04 - Souborová služba a cloud/H47 - Správa souborů – formáty a cloud – H47.md>) — původní: [H29 - Správa souborů – formáty a cloud – H29](<./7. ročník/04 - Souborová služba a cloud/H29 - Správa souborů – formáty a cloud – H29.md>)
 - [Informační systémy a role uživatelů – H26–H28](<./7. ročník/06 - Informační systémy/H26 - Informační systémy a role uživatelů – H26–H28.md>) — původní: [H14 - Informační systémy a role uživatelů – H14, H21–H26](<./7. ročník/06 - Informační systémy/H14 - Informační systémy a role uživatelů – H14, H21–H26.md>)
@@ -46,7 +46,7 @@ Původní soubory zůstávají zachované a odkazují na současné přípravy; 
 
 - [Algoritmizace bloků – H1–H10](<./7. ročník/00 - Blokové programování/H01 - Algoritmizace bloků – H1–H10.md>)
 - [Datový problém a modelování – H20–H25](<./7. ročník/05 - Modelování grafů/H20 - Datový problém a modelování – H20–H25.md>)
-- [Doplnění ukládání k přípravě datové gramotnosti](<./7. ročník/03 - Datová gramotnost/02 - Doplnění ukládání k přípravě datové gramotnosti.md>) — pouze úprava názvu a umístění výstupu; původní příprava je historická a neodpovídá aktuálnímu H56.
+- [Doplnění ukládání k přípravě datové gramotnosti](<./7. ročník/03 - Datová gramotnost/H56 - Doplnění ukládání k přípravě datové gramotnosti – doplněk.md>) — pouze úprava názvu a umístění výstupu; původní příprava je historická a neodpovídá aktuálnímu H56.
 
 ## 8. ročník
 
