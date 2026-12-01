@@ -1,38 +1,59 @@
-# Příprava na hodinu – H10
+# Příprava na hodinu – Pravidlo podílu mocnin
 
-> **Návaznost:** H10 · Matematika 8. ročník
-> **Pozorovatelný cíl:** upraví `3⁵:3²=27`
-> **Časování:** 45 min | ÚVOD 8 min → VÝKLAD 12 min → PROCVIČENÍ 18 min → SHRNUTÍ 4 min → DÚ 3 min
-> **SVP:** kratší zadání, méně kroků, předtištěný vzor a více času.
-> **Rozšíření:** kvalitativně těžší úloha bez nahrazení povinného cíle.
-> **Reflexe:** žák uvede výsledek, chybu a další krok.
+| Položka | Hodnota |
+|---|---|
+| Předmět | Matematika |
+| Ročník | 8. |
+| Téma | Pravidlo podílu mocnin |
+| Návaznost | H10 · předchozí a následující hodina podle sekvence |
+| Časová dotace | 45 min |
+| RVP vazba | M-9-1-07 – matematizuje jednoduché situace s využitím proměnných a provádí početní operace |
+| Pomůcky | Tabule, sešit, pravítko, kalkulačka podle tématu |
+
+**Pozorovatelný cíl:** upraví `3⁵:3²=27`
+
+**Kritérium:** žák samostatně splní alespoň 3 ze 4 úkolů a uvede výpočet, výsledek i správnou jednotku.
 
 ## PRŮBĚH HODINY
 
 ### 1. ÚVOD – motivace (8 min)
-Motivační úloha: upraví `3⁵:3²=27`
+Žáci odhadnou výsledek a zdůvodní postup odpovídající cíli: upraví `3⁵:3²=27`.
 
 ### 2. VÝKLAD (12 min)
-Učitel ukáže jeden konkrétní vzorový postup. Žáci vysvětlí jednotlivé kroky a podmínky.
+Konkrétní vzor: upraví `3⁵:3²=27`. Učitel ukáže zadané hodnoty, postup, výsledek a kontrolu; žáci postup opíší do sešitu.
 
-### 3. PROCVIČENÍ (18 min)
-Řízený příklad podle vzoru, dva samostatné příklady s jinými konkrétními čísly a jedna kontrolní úloha.
+### 3. ŘÍZENÉ PROCVIČENÍ (12 min)
+1. Žáci řeší hlavní zadání: upraví `3⁵:3²=27`.
+2. Jeden parametr změní a porovnají nový výsledek.
+3. Jeden krok vysvětlí sousedovi.
+4. Výsledek zkontrolují dosazením nebo opačným postupem.
 
-### 4. SHRNUTÍ (4 min)
-Žáci formulují pravidlo a ukážou jednu typickou chybu.
+### 4. SAMOSTATNÁ PRÁCE (9 min)
+Samostatná práce: nejprve vyřeší hlavní zadání upraví `3⁵:3²=27`. Potom použije stejný postup na úlohu s jinými čísly, ověří výsledek a zdůvodní jednotku nebo podmínky.
 
-### 5. DÚ (3 min)
-DÚ: kontrola podílem
+### 5. SHRNUTÍ A EXIT TICKET (4 min)
+Žáci shrnou pravidlo jednou větou a vyřeší jeden kratší exit ticket odpovídající cíli.
 
-## DIFERENCIACE
-Kratší sada a předtištěný vzor pro SVP; nadaní žáci řeší kvalitativně těžší variantu.
+## DIFERENCIACE A SVP
+- **SVP:** kratší zadání, 2 kroky místo 4, předtištěný vzor a více času.
+- **Průměrní:** kompletní sada 4 úloh.
+- **Rozšíření:** kvalitativně obtížnější úloha s obráceným postupem nebo kontrolou opačným způsobem.
+
+## DÚ
+
+DÚ vychází z konkrétního cíle: upraví `3⁵:3²=27`.
+
+1. Vyřešte hlavní zadání: upraví `3⁵:3²=27`.
+2. Zapište zadané veličiny a použitý postup.
+3. Uveďte výsledek a správnou jednotku.
+4. Použijte stejný postup na úlohu s jinými čísly.
+5. Výsledek ověřte dosazením, opačným postupem nebo kontrolou jednotky.
+6. Jeden krok doplňte vlastní kontrolní poznámkou.
 
 ## OVĚŘENÍ CÍLE
-upraví `3⁵:3²=27`
+Žák samostatně prokáže: upraví `3⁵:3²=27`
 
 ## REFLEXE
-Co se žákům podařilo:
-
-Kde se objevila chyba:
-
-Co procvičit příště:
+- Co žáci zvládli?
+- Který krok nebo jednotka byla nejčastější zdrojem chyby?
+- Co je nutné zopakovat před další hodinou?

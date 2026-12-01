@@ -53,8 +53,8 @@ Každá hodina má krátký výstup a ověření. Rozsah je možné zkrátit jen
 | H30 | [H30 – Odčítání a mínus před závorkou](<./H25–H42 - Výrazy, mnohočleny a rozklad/H30 - Odčítání a mínus před závorkou.md>) | upraví `-(3x-4)=-3x+4` | kontrola opačným znaménkem |
 | H31 | [H31 – Násobení jednočlenu mnohočlenem](<./H25–H42 - Výrazy, mnohočleny a rozklad/H31 - Násobení jednočlenu mnohočlenem.md>) | spočte `3x(2x-5)=6x²-15x` | 8 příkladů |
 | H32 | [H32 – Násobení mnohočlenů](<./H25–H42 - Výrazy, mnohočleny a rozklad/H32 - Násobení mnohočlenů.md>) | spočte `(x+3)(x-5)=x²-2x-15` | kontrola dosazením `x=2` |
-| H33 | [H33 – Vzorec `(a+b)²`](<./H25–H42 - Výrazy, mnohočleny a rozklad/H33 - Vzorec `(a+b)²`.md>) | rozvine `(x+4)²=x²+8x+16` | 4 příklady |
-| H34 | [H34 – Vzorec `(a](<./H25–H42 - Výrazy, mnohočleny a rozklad/H34 - Vzorec `(a.md>) | rozvine `(3x-2)²=9x²-12x+4` | 4 příklady |
+| H33 | [H33 – Vzorec součtu](<./H25–H42 - Výrazy, mnohočleny a rozklad/H33 - Vzorec součtu.md>) | rozvine `(x+4)²=x²+8x+16` | 6 příkladů |
+| H34 | [H34 – Vzorec rozdílu](<./H25–H42 - Výrazy, mnohočleny a rozklad/H34 - Vzorec rozdílu.md>) | rozvine `(3x-2)²=9x²-12x+4` | 6 příkladů |
 | H35 | [H35 – Rozdíl čtverců](<./H25–H42 - Výrazy, mnohočleny a rozklad/H35 - Rozdíl čtverců.md>) | upraví `(x+5)(x-5)=x²-25` | 6 příkladů |
 | H36 | [H36 – Rozklad vytýkáním](<./H25–H42 - Výrazy, mnohočleny a rozklad/H36 - Rozklad vytýkáním.md>) | rozloží `6x²+9x=3x(2x+3)` | 8 příkladů |
 | H37 | [H37 – Rozklad podle vzorců](<./H25–H42 - Výrazy, mnohočleny a rozklad/H37 - Rozklad podle vzorců.md>) | rozloží `x²-25=(x-5)(x+5)` | 8 příkladů |
@@ -102,7 +102,7 @@ Každá hodina má krátký výstup a ověření. Rozsah je možné zkrátit jen
 | H69 | [H69 – Pojem podobnost a koeficient](<./H63–H74 - Pythagorova věta a podobnost/H69 - Pojem podobnost a koeficient.md>) | pro `k=2` zdvojnásobí strany `3,4,5` | poměr |
 | H70 | [H70 – Věty o podobnosti uu, sus, ss](<./H63–H74 - Pythagorova věta a podobnost/H70 - Věty o podobnosti uu, sus, ss.md>) | určí podobnost podle údajů | argument |
 | H71 | [H71 – Výpočet stran z podobnosti](<./H63–H74 - Pythagorova věta a podobnost/H71 - Výpočet stran z podobnosti.md>) | z `3:4=6:x` vypočte `x=8` | zkouška poměrem |
-| H72 | [H72 – Podobnost v konstrukci](<./H63–H74 - Pythagorova věta a podobnost/H72 - Podobnost v konstrukci.md>) | sestrojí podobný útvar | přesnost ±2 mm |
+| H72 | [H72 – Podobnost v konstrukci](<./H63–H74 - Pythagorova věta a podobnost/H72 - Podobnost v konstrukci.md>) | trojúhelník `ABC`, `AB=6 cm`, `AC=5 cm`, `k=2`: sestrojí `A'B'=12 cm`, `A'C'=10 cm`, `B'C'=8 cm` | přesnost ±2 mm |
 | H73 | [H73 – Slovní úloha – měřítko a stín](<./H63–H74 - Pythagorova věta a podobnost/H73 - Slovní úloha – měřítko a stín.md>) | vyvodí poměr a vypočte délku | odpověď |
 | H74 | [H74 – Souhrn Pythagoras a podobnost](<./H63–H74 - Pythagorova věta a podobnost/H74 - Souhrn Pythagoras a podobnost.md>) | žák řeší 6 úloh a označí metodu | exit ticket |
 

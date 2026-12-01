@@ -67,10 +67,10 @@ Sestroj pravidelný osmiúhelník v opsané kružnici `r=3 cm` a zapíš jeho st
 sestrojí 6 bodů na kružnici kružítkem
 
 ### 2. VÝKLAD (12 min)
-Vzorový příklad a společné vysvětlení pravidla.
+Konkrétní vzor: sestrojí 6 bodů na kružnici kružítkem. Učitel ukáže zadané hodnoty, postup, výsledek a kontrolu.
 
 ### 3. PROCVIČENÍ (18 min)
-Tři příklady; první podle vzoru, další dva s jinými čísly. Slovní úloha ověří jednotku a zkoušku.
+Řízené procvičení: hlavní zadání sestrojí 6 bodů na kružnici kružítkem; druhé zadání má jiné čísla; třetí úloha vyžaduje kontrolu jednotky nebo zkoušku.
 
 ### 4. SHRNUTÍ (4 min)
 Žáci zopakují pravidlo a jednu typickou chybu.

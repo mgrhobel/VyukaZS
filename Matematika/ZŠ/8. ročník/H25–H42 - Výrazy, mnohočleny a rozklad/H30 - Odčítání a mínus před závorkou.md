@@ -1,34 +1,53 @@
 # Příprava na hodinu – Odčítání a mínus před závorkou
 
-> **Návaznost:** H30 · Matematika 8. ročník
-> **Pozorovatelný cíl:** upraví `-(3x-4)=-3x+4`
-> **Časování:** 45 min | ÚVOD 8 min → VÝKLAD 12 min → PROCVIČENÍ 18 min → SHRNUTÍ 4 min → DÚ 3 min
-> **SVP:** kratší zadání, méně kroků, předtištěný vzor, více času.
-> **Rozšíření:** kvalitativně těžší úloha bez nahrazení povinného cíle.
-> **Reflexe:** žák uvede, co zvládl, kde udělala chyba a co bude procvičovat.
+| Položka | Hodnota |
+|---|---|
+| Předmět | Matematika |
+| Ročník | 8. |
+| Téma | Výrazy, mnohočleny a rozklad |
+| Návaznost | H30 · předchozí: H29; následuje H31 |
+| Časová dotace | 45 min |
+| RVP vazba | M-9-1-07 – provádí operace s mnohočleny |
+| Pomůcky | Tabule, sešit |
+
+**Pozorovatelný cíl:** žák odstraní závorku se znaménkem mínus změnou každého znaménka, např. `-(3x-4)=-3x+4`.
+
+**Kritérium:** 3 ze 4 výrazů upraví bez chyby.
 
 ## PRŮBĚH HODINY
 
 ### 1. ÚVOD – motivace (8 min)
-upraví `-(3x-4)=-3x+4`
+Žáci odhadnou hodnotu `-(3x-4)` pro `x=2` a porovnají s `-3x+4`.
 
-### 2. VÝKLAD (12 min)
-Vzorový příklad a společné vysvětlení pravidla.
+### 2. VÝKLAD (10 min)
+Mínus před závorkou mění znaménko všech členů:
 
-### 3. PROCVIČENÍ (18 min)
-Tři příklady; první podle vzoru, další dva s jinými čísly. Slovní úloha ověří jednotku a zkoušku.
+```text
+(5x²-3x+1)-(2x²+x-4)
+=5x²-3x+1-2x²-x+4
+=3x²-4x+5
+```
 
-### 4. SHRNUTÍ (4 min)
-Žáci zopakují pravidlo a jednu typickou chybu.
+### 3. PROCVIČENÍ (14 min)
+`-(2x+7)=-2x-7`
+`-(x²-4x+3)=-x²+4x-3`
+`(6x-1)-(2x+5)=4x-6`
 
-### 5. DÚ (3 min)
-DÚ: kontrola opačným znaménkem
+### 4. SAMOSTATNÁ PRÁCE (9 min)
+Čtyři příklady odčítání mnohočlenů a kontrola dosazením `x=1`.
 
-## DIFERENCIACE
-Kratší sada a vzor pro SVP; nadaní žáci řeší kvalitativně těžší variantu.
+### 5. SHRNUTÍ A EXIT TICKET (4 min)
+EXIT TICKET: `-(4x²-5x+2)-(-x²+3x)=-3x²+2x-2`.
 
-## OVĚŘENÍ CÍLE
-upraví `-(3x-4)=-3x+4`
+## DIFERENCIACE A SVP
+
+- **SVP:** barevné změny znamének a dva kroky místo jednoho.
+- **Rozšíření:** odčítání tří mnohočlenů po odstranění závorek.
+
+## DÚ
+
+Upravte 8 výrazů; u 3 vždy změňte mínus před závorkou na plus a zopakujte změnu všech znamének.
 
 ## REFLEXE
-Co se podařilo; typická chyba; další procvičení.
+- Změnil žák znaménko každého členu?
+- Kde bylo nutné kontrolovat stejnorodé členy?

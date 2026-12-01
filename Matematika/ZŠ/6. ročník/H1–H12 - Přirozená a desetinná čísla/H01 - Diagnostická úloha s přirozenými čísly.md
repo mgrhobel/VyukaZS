@@ -1,39 +1,59 @@
 # Příprava na hodinu – Diagnostická úloha s přirozenými čísly
 
-> **Návaznost:** H1 · Matematika 6. ročník
-> **RVP/ŠVP:** M-9-1-01, M-9-1-02
-> **Pozorovatelný cíl:** Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem.
-> **Časování:** 45 min | ÚVOD 8 min → VÝKLAD 12 min → PROCVIČENÍ 18 min → SHRNUTÍ 4 min → DÚ 3 min
-> **SVP:** kratší sada příkladů, předtištěný vzor a o 10 min více času.
-> **Rozšíření:** kvalitativně těžší diagnostická úloha.
-> **Reflexe:** žák určí, co zvládl, kde udělá chybu a co procvičí.
+| Položka | Hodnota |
+|---|---|
+| Předmět | Matematika |
+| Ročník | 6. |
+| Téma | Diagnostická úloha s přirozenými čísly |
+| Návaznost | H01 · předchozí a následující hodina podle sekvence |
+| Časová dotace | 45 min |
+| RVP vazba | M-9-1-07 – matematizuje jednoduché situace s využitím proměnných a provádí početní operace |
+| Pomůcky | Tabule, sešit, pravítko, kalkulačka podle tématu |
+
+**Pozorovatelný cíl:** Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem.
+
+**Kritérium:** žák samostatně splní alespoň 3 ze 4 úkolů a uvede výpočet, výsledek i správnou jednotku.
 
 ## PRŮBĚH HODINY
 
 ### 1. ÚVOD – motivace (8 min)
-Žáci odhadnou: 3,75 + 2,4; 12,3 − 4,85; 2,4 · 1,5; 4,8 : 0,6.
+Žáci odhadnou výsledek a zdůvodní postup odpovídající cíli: Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem..
 
 ### 2. VÝKLAD (12 min)
-Učitel ukáže jeden zápis a kontrolu: 4,8 : 0,6 = 8, protože 8 · 0,6 = 4,8.
+Konkrétní vzor: Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem.. Učitel ukáže zadané hodnoty, postup, výsledek a kontrolu; žáci postup opíší do sešitu.
 
-### 3. PROCVIČENÍ (18 min)
-Žáci vypočítají 3,75 + 2,4 = 6,15; 12,3 − 4,85 = 7,45; 2,4 · 1,5 = 3,6; 4,8 : 0,6 = 8.
+### 3. ŘÍZENÉ PROCVIČENÍ (12 min)
+1. Žáci řeší hlavní zadání: Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem..
+2. Jeden parametr změní a porovnají nový výsledek.
+3. Jeden krok vysvětlí sousedovi.
+4. Výsledek zkontrolují dosazením nebo opačným postupem.
 
-### 4. SHRNUTÍ (4 min)
-Žáci ověří výsledky odhadem a zkouškou.
+### 4. SAMOSTATNÁ PRÁCE (9 min)
+Samostatná práce: nejprve vyřeší hlavní zadání Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem.. Potom použije stejný postup na úlohu s jinými čísly, ověří výsledek a zdůvodní jednotku nebo podmínky.
 
-### 5. DÚ (3 min)
-DÚ: SÚ str. 3, č. 1–4 (orientační, vydání není ověřeno).
+### 5. SHRNUTÍ A EXIT TICKET (4 min)
+Žáci shrnou pravidlo jednou větou a vyřeší jeden kratší exit ticket odpovídající cíli.
 
-## DIFERENCIACE
-Kratší sada a vzor pro SVP; nadaní žáci doplní vlastní kontrolní příklad.
+## DIFERENCIACE A SVP
+- **SVP:** kratší zadání, 2 kroky místo 4, předtištěný vzor a více času.
+- **Průměrní:** kompletní sada 4 úloh.
+- **Rozšíření:** kvalitativně obtížnější úloha s obráceným postupem nebo kontrolou opačným způsobem.
+
+## DÚ
+
+DÚ vychází z konkrétního cíle: Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem..
+
+1. Vyřešte hlavní zadání: Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem..
+2. Zapište zadané veličiny a použitý postup.
+3. Uveďte výsledek a správnou jednotku.
+4. Použijte stejný postup na úlohu s jinými čísly.
+5. Výsledek ověřte dosazením, opačným postupem nebo kontrolou jednotky.
+6. Jeden krok doplňte vlastní kontrolní poznámkou.
 
 ## OVĚŘENÍ CÍLE
-Žák uvede výsledek, postup a jednotku u alespoň 3 ze 4 diagnostických úloh.
+Žák samostatně prokáže: Žák počítá s přirozenými a desetinnými čísly a kontroluje výsledek odhadem.
 
 ## REFLEXE
-Co se podařilo:
-
-Kde vznikla chyba:
-
-Co procvičit příště:
+- Co žáci zvládli?
+- Který krok nebo jednotka byla nejčastější zdrojem chyby?
+- Co je nutné zopakovat před další hodinou?

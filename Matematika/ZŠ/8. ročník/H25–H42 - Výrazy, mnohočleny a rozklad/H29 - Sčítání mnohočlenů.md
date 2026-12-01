@@ -1,34 +1,53 @@
 # Příprava na hodinu – Sčítání mnohočlenů
 
-> **Návaznost:** H29 · Matematika 8. ročník
-> **Pozorovatelný cíl:** sečte `(2x²+3x)+(x²-5x)=3x²-2x`
-> **Časování:** 45 min | ÚVOD 8 min → VÝKLAD 12 min → PROCVIČENÍ 18 min → SHRNUTÍ 4 min → DÚ 3 min
-> **SVP:** kratší zadání, méně kroků, předtištěný vzor, více času.
-> **Rozšíření:** kvalitativně těžší úloha bez nahrazení povinného cíle.
-> **Reflexe:** žák uvede, co zvládl, kde udělala chyba a co bude procvičovat.
+| Položka | Hodnota |
+|---|---|
+| Předmět | Matematika |
+| Ročník | 8. |
+| Téma | Výrazy, mnohočleny a rozklad |
+| Návaznost | H29 · předchozí: H28; následuje H30 |
+| Časová dotace | 45 min |
+| RVP vazba | M-9-1-07 – provádí operace s mnohočleny |
+| Pomůcky | Kartičky stejnorodých členů |
+
+**Pozorovatelný cíl:** žák sečte mnohočleny se zachováním stejnorodých členů, např. `(2x²+3x)+(x²-5x)=3x²-2x`.
+
+**Kritérium:** 3 ze 4 součty správně.
 
 ## PRŮBĚH HODINY
 
 ### 1. ÚVOD – motivace (8 min)
-sečte `(2x²+3x)+(x²-5x)=3x²-2x`
+Žáci spočítají délky dvou částí plotu: `(2x²+3x)+(x²-5x)`.
 
-### 2. VÝKLAD (12 min)
-Vzorový příklad a společné vysvětlení pravidla.
+### 2. VÝKLAD (10 min)
+Závorky odstraníme a sloučíme stejnorodé členy.
 
-### 3. PROCVIČENÍ (18 min)
-Tři příklady; první podle vzoru, další dva s jinými čísly. Slovní úloha ověří jednotku a zkoušku.
+```text
+(2x²+3x)+(x²-5x)
+=2x²+x²+3x-5x
+=3x²-2x
+```
 
-### 4. SHRNUTÍ (4 min)
-Žáci zopakují pravidlo a jednu typickou chybu.
+### 3. PROCVIČENÍ (14 min)
+`(4x²-3x)+(x²+7x)=5x²+4x`
+`(5a-2)+(3a+8)=8a+6`
+`(x³+2x)+(3x³-x+4)=4x³+x+4`
 
-### 5. DÚ (3 min)
-DÚ: 6 příkladů
+### 4. SAMOSTATNÁ PRÁCE (9 min)
+Zadané 4 součty rozložte do sloupců podle mocniny.
 
-## DIFERENCIACE
-Kratší sada a vzor pro SVP; nadaní žáci řeší kvalitativně těžší variantu.
+### 5. SHRNUTÍ A EXIT TICKET (4 min)
+EXIT TICKET: `(3x²-2x+1)+(x²+6x-4)=4x²+4x-3`.
 
-## OVĚŘENÍ CÍLE
-sečte `(2x²+3x)+(x²-5x)=3x²-2x`
+## DIFERENCIACE A SVP
+
+- **SVP:** barevně podbarvené stejnorodé členy a předtištěné záhlaví tabulky.
+- **Rozšíření:** sečtěte `4` mnohočleny a potom daný výraz uspořádejte sestupně.
+
+## DÚ
+
+Sečtěte 6 dvojic mnohočlenů; u 2 proveďte zkoušku dosazením `x=1`.
 
 ## REFLEXE
-Co se podařilo; typická chyba; další procvičení.
+- Které členy se mohly sloučit?
+- Jak se ověřila znaménka?

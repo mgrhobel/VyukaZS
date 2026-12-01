@@ -13,10 +13,10 @@
 chápe `2⁰=1`, `2⁻²=1/4`
 
 ### 2. VÝKLAD (12 min)
-Vzorový příklad a společné vysvětlení pravidla.
+Konkrétní vzor: chápe `2⁰=1`, `2⁻²=1/4`. Učitel ukáže zadané hodnoty, postup, výsledek a kontrolu.
 
 ### 3. PROCVIČENÍ (18 min)
-Tři příklady; první podle vzoru, další dva s jinými čísly. Slovní úloha ověří jednotku a zkoušku.
+Řízené procvičení: hlavní zadání chápe `2⁰=1`, `2⁻²=1/4`; druhé zadání má jiné čísla; třetí úloha vyžaduje kontrolu jednotky nebo zkoušku.
 
 ### 4. SHRNUTÍ (4 min)
 Žáci zopakují pravidlo a jednu typickou chybu.

@@ -1,39 +1,59 @@
 # Příprava na hodinu – Diagnostika číselných oborů
 
-> **Návaznost:** H1 · Matematika 9. ročník
-> **RVP/ŠVP:** M-9-1-01, M-9-1-02, M-9-1-06
-> **Pozorovatelný cíl:** Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci.
-> **Časování:** 45 min | ÚVOD 8 min → VÝKLAD 12 min → PROCVIČENÍ 18 min → SHRNUTÍ 4 min → DÚ 3 min
-> **SVP:** kratší sada, předtištěný vzor, více času a ústní vysvětlení.
-> **Rozšíření:** kvalitativně těžší úloha s relativní odchylkou.
-> **Reflexe:** žák uvede postup, výsledek a případnou chybu.
+| Položka | Hodnota |
+|---|---|
+| Předmět | Matematika |
+| Ročník | 9. |
+| Téma | Diagnostika číselných oborů |
+| Návaznost | H01 · předchozí a následující hodina podle sekvence |
+| Časová dotace | 45 min |
+| RVP vazba | M-9-1-07 – matematizuje jednoduché situace s využitím proměnných a provádí početní operace |
+| Pomůcky | Tabule, sešit, pravítko, kalkulačka podle tématu |
+
+**Pozorovatelný cíl:** Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci.
+
+**Kritérium:** žák samostatně splní alespoň 3 ze 4 úkolů a uvede výpočet, výsledek i správnou jednotku.
 
 ## PRŮBĚH HODINY
 
 ### 1. ÚVOD – motivace (8 min)
-Žáci zařadí −7, √9, 1/3 a 0,333… do číselných oborů.
+Žáci odhadnou výsledek a zdůvodní postup odpovídající cíli: Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci..
 
 ### 2. VÝKLAD (12 min)
-Učitel ukáže odhad 198 · 0,49 ≈ 100 a výpočet 12 000 Kč po 15% slevě: sleva 1 800 Kč, nová cena 10 200 Kč.
+Konkrétní vzor: Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci.. Učitel ukáže zadané hodnoty, postup, výsledek a kontrolu; žáci postup opíší do sešitu.
 
-### 3. PROCVIČENÍ (18 min)
-Žáci řeší odhad, dva převody číselných oborů, jednoduchý úrok a slevu.
+### 3. ŘÍZENÉ PROCVIČENÍ (12 min)
+1. Žáci řeší hlavní zadání: Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci..
+2. Jeden parametr změní a porovnají nový výsledek.
+3. Jeden krok vysvětlí sousedovi.
+4. Výsledek zkontrolují dosazením nebo opačným postupem.
 
-### 4. SHRNUTÍ (4 min)
-Žáci vysvětlují rozdíl mezi odhadem a přesným výsledkem.
+### 4. SAMOSTATNÁ PRÁCE (9 min)
+Samostatná práce: nejprve vyřeší hlavní zadání Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci.. Potom použije stejný postup na úlohu s jinými čísly, ověří výsledek a zdůvodní jednotku nebo podmínky.
 
-### 5. DÚ (3 min)
-DÚ: SÚ str. 3, č. 1–6 (orientační, vydání není ověřeno).
+### 5. SHRNUTÍ A EXIT TICKET (4 min)
+Žáci shrnou pravidlo jednou větou a vyřeší jeden kratší exit ticket odpovídající cíli.
 
-## DIFERENCIACE
-Kratší sada a předtištěné kroky pro SVP; nadaní žáci ověřují relativní odchylku odhadu.
+## DIFERENCIACE A SVP
+- **SVP:** kratší zadání, 2 kroky místo 4, předtištěný vzor a více času.
+- **Průměrní:** kompletní sada 4 úloh.
+- **Rozšíření:** kvalitativně obtížnější úloha s obráceným postupem nebo kontrolou opačným způsobem.
+
+## DÚ
+
+DÚ vychází z konkrétního cíle: Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci..
+
+1. Vyřešte hlavní zadání: Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci..
+2. Zapište zadané veličiny a použitý postup.
+3. Uveďte výsledek a správnou jednotku.
+4. Použijte stejný postup na úlohu s jinými čísly.
+5. Výsledek ověřte dosazením, opačným postupem nebo kontrolou jednotky.
+6. Jeden krok doplňte vlastní kontrolní poznámkou.
 
 ## OVĚŘENÍ CÍLE
-Žák správně zařadí alespoň 3 čísla, provede odhad a vypočítá cenu po slevě.
+Žák samostatně prokáže: Žák zařadí číslo, odhadne výsledek a vyřeší jednoduchou finanční situaci.
 
 ## REFLEXE
-Co se podařilo:
-
-Kde vznikla chyba:
-
-Co procvičit příště:
+- Co žáci zvládli?
+- Který krok nebo jednotka byla nejčastější zdrojem chyby?
+- Co je nutné zopakovat před další hodinou?
