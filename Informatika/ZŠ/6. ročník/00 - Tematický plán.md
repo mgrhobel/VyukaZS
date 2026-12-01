@@ -26,9 +26,9 @@
 | **Součet** | **35 h** | | |
 
 ## Vazba hodina–příprava–test
-- Přípravy zůstávají ve svých tematických složkách a přebírají nové H v samostatném ověřovacím seznamu sekvence.
+- Každé H1–H35 má vlastní hodinovou přípravu ve své tematické složce; úplný rozcestník propojující složky je v [sekvenci hodin](<00 - Sekvence hodin.md>).
 - T1 je v H29, T2 v H35; T3 je pouze v rozšíření H69.
-- Každá příprava používá kolo **Motivace → Demo → Práce → Prezentace → Reflexe → Uložení** a konkretizuje nástroj, místo a název výstupu.
+- Běžná příprava používá cyklus **Motivace → Demo → Práce → Prezentace → Reflexe → Uložení** a konkretizuje nástroj, místo a název výstupu; při T1/T2 nahrazuje demo a prezentaci samostatná práce a kontrola (40 + 5 minut).
 - Každý algoritmus má vstup, očekávaný výstup a aspoň jeden testovací případ.
 
 ## SVP, bezpečnost a offline alternativa

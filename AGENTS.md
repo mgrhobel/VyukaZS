@@ -18,7 +18,7 @@ Použij v pořadí: `RVP/ZŠ/RVP_ZV_2023_cista_verze.md` → aktuální školní
 
 ## Společný formát
 
-- Soubory: `NN - `. Hodiny: `H1`, testy: `T1`.
+- Soubory obecně: `NN - `. Přípravy v `Informatika/ZŠ/` používají prefix `HNN - ` podle první hodiny (např. `H01`, `H02`); plány, testy a doplňky bez jednoznačné hodiny zachovávají `NN - `. V 6. ročníku má každá příprava povinného jádra H1–H35 vlastní soubor; propojení mezi tematickými složkami je v `00 - Sekvence hodin.md`. Označení hodin: `H1`, testů: `T1`.
 - Používej konkrétní zadání a čísla.
 - Zkratky: `UČ`, `SÚ`, `DÚ`, `TP`.
 - Citace: `SÚ str. X, č. Y–Z`; bez konkrétního vydání uvést, že je orientační.

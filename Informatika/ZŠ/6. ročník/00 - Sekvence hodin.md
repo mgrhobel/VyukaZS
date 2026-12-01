@@ -4,6 +4,48 @@
 
 > **Pravidla:** žádná služba ani instalace není podmínkou. Online aktivitu lze nahradit připravenými kartami, lokálním souborem nebo papírem. Všechna data jsou fiktivní. **SVP:** kratší sada, ukázkový krok, méně položek nebo více času; výstup může být ústní, papírový či praktický.
 
+## Hodinové přípravy povinného jádra H1–H35
+
+Každá hodina má vlastní přípravu ve své tematické složce. Tento rozcestník propojuje hodiny napříč složkami v pořadí, v jakém na sebe navazují. Plánované rozšíření H36–H70 zůstává v tabulce výše.
+
+| H | Samostatná příprava |
+|---|---|
+| H1 | [Pravidla a pracovní cyklus](<./01 - Úvod a práce s daty/H01 - Pravidla a pracovní cyklus.md>) |
+| H2 | [Data, informace a výpočetní myšlení](<./01 - Úvod a práce s daty/H02 - Data, informace a výpočetní myšlení.md>) |
+| H3 | [Hardware a software](<./03 - Hardware a software/H03 - Hardware a software – H3.md>) |
+| H4 | [Operační systém a aplikace](<./03 - Hardware a software/H04 - Operační systém a aplikace.md>) |
+| H5 | [Soubory, složky a názvy](<./05 - Soubory a složky/H05 - Soubory, složky a názvy.md>) |
+| H6 | [Formáty souborů](<./05 - Soubory a složky/H06 - Formáty souborů a jejich použití.md>) |
+| H7 | [Hesla a dvoufaktorové ověření](<./07 - Digitální bezpečnost/H07 - Digitální bezpečnost – hesla, phishing a stopa – H7.md>) |
+| H8 | [Phishing a podvodné zprávy](<./07 - Digitální bezpečnost/H08 - Phishing a podvodné zprávy – H8.md>) |
+| H9 | [Kyberšikana a pomoc](<./07 - Digitální bezpečnost/H09 - Kyberšikana – podpora a reakce – H9.md>) |
+| H10 | [Školní informační systém (v2)](<./10 - Informační systémy/H10 - Školní informační systém a role uživatelů – v2.md>) |
+| H11 | [Bit, bajt a jednotky](<./11 - Kódování dat/H11 - Bit, bajt a jednotky.md>) |
+| H12 | [Binární zápis čísel](<./11 - Kódování dat/H12 - Binární zápis čísel.md>) |
+| H13 | [Kódování textu a znaků](<./11 - Kódování dat/H13 - Kódování textu a znaků.md>) |
+| H14 | [Kódování rastrového obrázku](<./11 - Kódování dat/H14 - Kódování rastrového obrázku.md>) |
+| H15 | [Porovnání způsobů kódování](<./11 - Kódování dat/H15 - Porovnání způsobů kódování.md>) |
+| H16 | [Jednoduchá šifra a její limity](<./11 - Kódování dat/H16 - Jednoduchá šifra a její limity.md>) |
+| H17 | [Vlastnosti algoritmu](<./17 - Vývojové diagramy/H17 - Vlastnosti algoritmu.md>) |
+| H18 | [Dekompozice úlohy](<./17 - Vývojové diagramy/H18 - Dekompozice úlohy.md>) |
+| H19 | [Vývojový diagram: vstup a výstup](<./17 - Vývojové diagramy/H19 - Vývojový diagram se vstupem a výstupem.md>) |
+| H20 | [Vývojový diagram: podmínka](<./17 - Vývojové diagramy/H20 - Vývojový diagram s podmínkou.md>) |
+| H21 | [Událost a pohyb ve Scratchi](<./21 - Scratch a algoritmizace/H21 - Událost a pohyb ve Scratchi.md>) |
+| H22 | [Sekvence příkazů ve Scratchi](<./21 - Scratch a algoritmizace/H22 - Sekvence příkazů ve Scratchi.md>) |
+| H23 | [Cyklus „opakuj 4krát“](<./21 - Scratch a algoritmizace/H23 - Cyklus opakuj 4krát.md>) |
+| H24 | [Cyklus s podmínkou ukončení](<./21 - Scratch a algoritmizace/H24 - Cyklus s podmínkou ukončení.md>) |
+| H25 | [Podmínka pokud–pak–jinak](<./21 - Scratch a algoritmizace/H25 - Podmínka pokud–pak–jinak.md>) |
+| H26 | [Logické podmínky](<./21 - Scratch a algoritmizace/H26 - Logické podmínky.md>) |
+| H27 | [Proměnná skóre](<./21 - Scratch a algoritmizace/H27 - Proměnná skóre.md>) |
+| H28 | [Čtení, testování a ladění programu](<./21 - Scratch a algoritmizace/H28 - Čtení a analýza kódu – ladění a debugging – H28.md>) |
+| H29 | [T1: čtení a ladění Scratch programu](<./29 - Testy a projekty/H29 - T1 čtení a ladění Scratch programu.md>) |
+| H30 | [Mini projekt: plán hry](<./29 - Testy a projekty/H30 - Mini projekt – plán hry.md>) |
+| H31 | [Mini projekt: funkční hra](<./29 - Testy a projekty/H31 - Mini projekt – funkční hra.md>) |
+| H32 | [Mini projekt: testování a ladění](<./29 - Testy a projekty/H32 - Mini projekt – testování a ladění.md>) |
+| H33 | [Mini projekt: prezentace hry](<./29 - Testy a projekty/H33 - Mini projekt – prezentace hry.md>) |
+| H34 | [Text a prezentace jako podpůrný výstup](<./34 - Tvorba prezentace/H34 - Textový editor a prezentace – tvorba materiálu – H34.md>) |
+| H35 | [T2: souhrnné ověření](<./29 - Testy a projekty/H35 - T2 souhrnné ověření.md>) |
+
 | H | Stav | Téma | RVP | Konkrétní vstup, výstup a testovací případ | Ověření cíle |
 |---|---|---|---|---|---|
 | H1 | povinná | Pravidla a pracovní cyklus v učebně | I-9-4-04, I-9-4-05 | Vstup: situace s otevřeným souborem. Výstup: uložený soubor v určené složce a bezpečný postup. | Případ: po vypnutí programu obnoví soubor z posledního uložení. |
@@ -77,4 +119,4 @@
 | H69 | rozšíření | Rozšíření: T3 a obhajoba výstupu | I-9-3-02, I-9-2-06 | Vstup: tabulka, graf a kratší program. Výstup: řešení a vysvětlení jednoho rozhodnutí. | Kontrola: výstupy odpovídají konkrétním vstupům a bez servisních účtů. |
 | H70 | rozšíření | Rozšíření: závěrečný offline projekt a reflexe | I-9-1-04, I-9-2-06, I-9-4-05 | Vstup: projektový soubor a checklist. Výstup: archiv, 3 testy a reflexe. | Případ: po znovuotevření běží 3 testy; žák popíše 1 bezpečnostní a 1 vývojovou poučku. |
 
-**Kontrola posloupnosti:** 70 řádků; H1–H35 povinně, H36–H70 rozšíření; žádné H0/H27b ani globální číslování.
+**Kontrola posloupnosti:** 70 řádků; H1–H35 povinně, H36–H70 rozšíření; žádné duplicitní označení ani globální číslování.

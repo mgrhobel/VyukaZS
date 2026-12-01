@@ -8,12 +8,16 @@ Přípravy na hodinu/
 ├── 6. ročník/
 │   ├── 00 - Tematický plán.md
 │   ├── 00 - Sekvence hodin.md
-│   ├── 00 - Testy a projekty/
-│   ├── 01 - Kódování dat/
-│   ├── 02 - Digitální bezpečnost/
-│   ├── 03 - Vývojové diagramy/
-│   ├── 04 - Scratch a algoritmizace/
-│   └── 05 - Tvorba prezentace/
+│   ├── 01 - Úvod a práce s daty/
+│   ├── 03 - Hardware a software/
+│   ├── 05 - Soubory a složky/
+│   ├── 07 - Digitální bezpečnost/
+│   ├── 10 - Informační systémy/
+│   ├── 11 - Kódování dat/
+│   ├── 17 - Vývojové diagramy/
+│   ├── 21 - Scratch a algoritmizace/
+│   ├── 29 - Testy a projekty/
+│   └── 34 - Tvorba prezentace/
 ├── 7. ročník/
 │   ├── 00 - Testy a projekty/
 │   ├── 01 - Python/
@@ -31,13 +35,13 @@ Přípravy na hodinu/
     └── 02 - Databáze – návrh a ER diagram.md
 ```
 
-Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy a dále podle tematického celku z tematického plánu. Číslo přípravy je pořadové číslo uvnitř tematického celku a začíná od `01`. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
+Soubory jsou rozdělené podle ročníku uvedeného v záhlaví přípravy a dále podle tematického celku z tematického plánu. Názvy hodinových příprav začínají označením hodiny s nulou (`H01`, `H02`, …), aby se řadily podle sekvence; v 6. ročníku má každá hodina povinného jádra H1–H35 vlastní soubor a propojuje je [sekvence hodin](<6. ročník/00 - Sekvence hodin.md>). U příprav pro více hodin v ostatních ročnících se použije první hodina z rozsahu. Plány, testy, archivní poznámky a doplňky bez jednoznačného označení hodiny si ponechávají dosavadní číslování. Číslování tematických složek se nemění. Šablona a toto klasifikační README zůstávají v kořeni; materiály přesahující RVP ZŠ zůstávají oddělené jako volitelný přesah na SŠ.
 
 ## Klasifikace všech příprav
 
 | Ročník | Čísla | Témata |
 |--------|--------|--------|
-| 6. r. | 01–06 | Scratch a podmínky; kódování a binární soustava; digitální bezpečnost; vývojové diagramy; debugging; prezentace |
+| 6. r. | 00–08 | Úvod a práce s daty; kódování; digitální bezpečnost; vývojové diagramy; Scratch; prezentace; hardware a software; soubory; informační systémy |
 | 7. r. | 01–06 | Python funkce; hardware a software; datová gramotnost; soubory a cloud; grafy a schémata; porovnání a ladění algoritmu |
 | 8. r. | 01–07 | Python soubory a chyby; Excel; fotografie; Micro:bit LED a tlačítka; Micro:bit senzory; Python proměnné a vstup; evidence dat |
 | 9. r. | 01–04 | Sítě a web; informační systémy; 3D modelování; typické závady digitálních zařízení |
